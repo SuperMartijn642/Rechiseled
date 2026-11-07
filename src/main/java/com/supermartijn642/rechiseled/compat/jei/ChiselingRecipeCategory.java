@@ -1,6 +1,5 @@
 package com.supermartijn642.rechiseled.compat.jei;
 
-import com.supermartijn642.core.ClientUtils;
 import com.supermartijn642.core.TextComponents;
 import com.supermartijn642.rechiseled.Rechiseled;
 import com.supermartijn642.rechiseled.api.chiseling.ChiselingBlockShape;
@@ -23,6 +22,7 @@ import mezz.jei.api.recipe.IRecipeWrapper;
 import mezz.jei.gui.ingredients.GuiIngredient;
 import mezz.jei.gui.ingredients.GuiIngredientGroup;
 import mezz.jei.gui.ingredients.GuiItemStackGroup;
+import net.minecraft.client.Minecraft;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.text.TextFormatting;
@@ -144,13 +144,10 @@ public class ChiselingRecipeCategory implements IRecipeCategory<ChiselingRecipeC
         return Collections.emptySet();
     }
 
-    public void draw(ChiselingRecipeWrapper wrapper, double mouseX, double mouseY){
+    @Override
+    public void drawExtras(Minecraft minecraft){
         // Arrow
-        this.arrow.draw(ClientUtils.getMinecraft(), 89, 0);
-        // Scrollable slots
-        JEIScrollableSlotsWidget scrollableSlotsWidget = wrapper.scrollBox;
-        if(scrollableSlotsWidget != null)
-            scrollableSlotsWidget.draw(mouseX, mouseY);
+        this.arrow.draw(minecraft, 89, 0);
     }
 
     public boolean mouseClicked(ChiselingRecipeWrapper wrapper, double mouseX, double mouseY, int button){
@@ -205,6 +202,13 @@ public class ChiselingRecipeCategory implements IRecipeCategory<ChiselingRecipeC
 
             ingredients.setInputLists(VanillaTypes.ITEM, Collections.singletonList(inputs));
             ingredients.setOutputLists(VanillaTypes.ITEM, outputs);
+        }
+
+        @Override
+        public void drawInfo(Minecraft minecraft, int recipeWidth, int recipeHeight, int mouseX, int mouseY){
+            // Scrollable slots
+            if(this.scrollBox != null)
+                this.scrollBox.draw(mouseX, mouseY);
         }
     }
 }
