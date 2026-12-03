@@ -32,7 +32,7 @@ import java.util.List;
 /**
  * Created 7/7/2020 by SuperMartijn642
  */
-@Mod(modid = Rechiseled.MODID, name = "@mod_name@", version = "@mod_version@", dependencies = "required-after:supermartijn642corelib@@core_library_dependency@;required-after-client:fusion@@fusion_dependency@")
+@Mod(modid = Rechiseled.MODID, name = Tags.MOD_NAME, version = Tags.MOD_VERSION, dependencies = "required-after:supermartijn642corelib@" + Tags.CORE_LIBRARY_DEPENDENCY + ";required-after-client:fusion@" + Tags.FUSION_DEPENDENCY)
 public class Rechiseled {
 
     public static final String MODID = "rechiseled";
