@@ -13,6 +13,7 @@ import net.minecraft.data.DataGenerator;
 import net.minecraft.data.DataProvider;
 import net.minecraft.resources.Identifier;
 import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.resources.Resource;
 import net.minecraft.util.Util;
 import net.minecraftforge.common.data.ExistingFileHelper;
 
@@ -70,7 +71,6 @@ public abstract class ChiseledTextureProvider implements DataProvider {
             boolean ignoreMissingColors = entry.getValue().ignoreMissingColors;
 
             Map<Integer,Integer> colorMap = TextureMappingTool.createPaletteMap(oldPalette.left(), newPalette.left());
-
             for(Map.Entry<String,Identifier> target : targets.entrySet()){
                 Pair<BufferedImage,JsonObject> targetTexture = this.loadTexture(target.getValue());
                 String outputLocation = target.getKey();
@@ -88,6 +88,21 @@ public abstract class ChiseledTextureProvider implements DataProvider {
         return CompletableFuture.allOf(tasks.toArray(CompletableFuture[]::new));
     }
 
+    /**
+     * Forge's {@link ExistingFileHelper} also contains the built-in vanilla packs (e.g. programmer art) on top of the vanilla pack,
+     * whose textures use different colors. Vanilla textures are always taken from the vanilla pack itself.
+     */
+    private Resource getResource(Identifier location, String suffix) throws IOException{
+        Identifier fullLocation = location.withPath(path -> "textures/" + path + suffix);
+        if(location.getNamespace().equals("minecraft")){
+            for(Resource resource : this.existingFileHelper.getResourceStack(fullLocation, PackType.CLIENT_RESOURCES)){
+                if(resource.sourcePackId().equals("vanilla"))
+                    return resource;
+            }
+        }
+        return this.existingFileHelper.getResource(location, PackType.CLIENT_RESOURCES, suffix, "textures");
+    }
+
     private Pair<BufferedImage,JsonObject> loadTexture(Identifier location){
         if(!this.existingFileHelper.exists(location, PackType.CLIENT_RESOURCES, ".png", "textures"))
             throw new IllegalStateException("Could not find existing texture: " + location);
@@ -96,7 +111,7 @@ public abstract class ChiseledTextureProvider implements DataProvider {
         boolean hasMetadata = this.existingFileHelper.exists(location, PackType.CLIENT_RESOURCES, ".png.mcmeta", "textures");
         JsonObject metadata = null;
         if(hasMetadata){
-            try(BufferedReader reader = this.existingFileHelper.getResource(location, PackType.CLIENT_RESOURCES, ".png.mcmeta", "textures").openAsReader()){
+            try(BufferedReader reader = this.getResource(location, ".png.mcmeta").openAsReader()){
                 metadata = GSON.fromJson(reader, JsonObject.class);
             }catch(Exception e){
                 throw new RuntimeException("Encountered an exception when trying to load texture metadata: " + location, e);
@@ -105,7 +120,7 @@ public abstract class ChiseledTextureProvider implements DataProvider {
 
         // Get the texture
         BufferedImage image;
-        try(InputStream stream = this.existingFileHelper.getResource(location, PackType.CLIENT_RESOURCES, ".png", "textures").open()){
+        try(InputStream stream = this.getResource(location, ".png").open()){
             image = ImageIO.read(stream);
         }catch(Exception e){
             throw new RuntimeException("Encountered an exception when trying to load texture: " + location, e);
