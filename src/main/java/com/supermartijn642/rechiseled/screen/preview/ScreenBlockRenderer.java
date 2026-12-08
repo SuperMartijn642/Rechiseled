@@ -3,36 +3,30 @@ package com.supermartijn642.rechiseled.screen.preview;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import com.supermartijn642.core.ClientUtils;
+import com.supermartijn642.core.render.RenderUtils;
 import com.supermartijn642.rechiseled.Rechiseled;
-import it.unimi.dsi.fastutil.ints.IntList;
-import net.minecraft.client.color.block.BlockTintSource;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.block.BlockAndTintGetter;
 import net.minecraft.client.renderer.block.BlockModelRenderState;
 import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
-import net.minecraft.client.renderer.block.dispatch.BlockStateModelPart;
 import net.minecraft.client.renderer.texture.OverlayTexture;
-import net.minecraft.client.resources.model.geometry.BakedQuad;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.util.LightCoordsUtil;
-import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.AABB;
-import org.joml.Matrix4f;
-import org.joml.Matrix4fc;
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.HashSet;
+import java.util.Map;
+import java.util.Set;
 
 /**
  * Created 25/12/2021 by SuperMartijn642
  */
 public class ScreenBlockRenderer {
-
-    private static final Matrix4fc IDENTITY_MATRIX = new Matrix4f().identity();
-    private static final RandomSource RANDOM_SOURCE = RandomSource.create();
 
     private static final Set<Block> erroredBlocks = new HashSet<>();
     private static BlockCaptureLevel fakeLevel;
@@ -76,13 +70,7 @@ public class ScreenBlockRenderer {
 
     private static void updateBlockState(BlockAndTintGetter level, BlockPos pos, BlockState blockState, BlockModelRenderState blockRenderState){
         BlockStateModel model = ClientUtils.getMinecraft().getModelManager().getBlockStateModelSet().get(blockState);
-        long seed = blockState.getSeed(pos);
-        List<BlockStateModelPart> parts = blockRenderState.setupModel(IDENTITY_MATRIX, model.hasMaterialFlag(level, pos, blockState, BakedQuad.FLAG_TRANSLUCENT));
-        RANDOM_SOURCE.setSeed(seed);
-        model.collectParts(level, pos, blockState, RANDOM_SOURCE, parts);
-        IntList tintLayers = blockRenderState.tintLayers();
-        for(BlockTintSource tintSource : ClientUtils.getMinecraft().getBlockColors().getTintSources(blockState))
-            tintLayers.add(tintSource.colorInWorld(blockState, level, pos));
+        RenderUtils.setupBlockModel(blockRenderState, model, level, pos, blockState, blockState.getSeed(pos));
     }
 
     public static void submit(SubmitNodeCollector output, PoseStack poseStack, RenderState state, double x, double y, double scale, float yaw, float pitch){
