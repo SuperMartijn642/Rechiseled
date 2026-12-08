@@ -1,3 +1,5 @@
+## Update to Minecraft 26.4
+
 ### Rechiseled 1.2.6a
 - Added all blocks to the `minecraft:blocks_motion_no_leaves` tag to prevent rain from going through them
 
@@ -6,8 +8,6 @@
 - Added Mexican Spanish translations (thanks to TheLegendofSaram!)
 - Updated Ukrainian translations (thanks to Tenwoc!)
 - Fixed crash with newer versions of Just Enough Items
-
-## Update to Minecraft 26.4
 
 ## Update to Minecraft 26.3
 
