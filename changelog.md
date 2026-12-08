@@ -7,6 +7,8 @@
 - Updated Ukrainian translations (thanks to Tenwoc!)
 - Fixed crash with newer versions of Just Enough Items
 
+## Update to Minecraft 26.4
+
 ## Update to Minecraft 26.3
 
 ## Update to Minecraft 26.2

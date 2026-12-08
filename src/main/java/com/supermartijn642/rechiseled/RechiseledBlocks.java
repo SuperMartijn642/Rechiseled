@@ -7,7 +7,7 @@ import com.supermartijn642.rechiseled.api.blocks.RechiseledBlockBuilder;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledBlockType;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 
@@ -20,7 +20,7 @@ import java.util.function.Consumer;
 public class RechiseledBlocks {
 
     // Amethyst block
-    private static final Consumer<BlockProperties> AMETHYST_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_PURPLE).destroyTime(1.5F).explosionResistance(1.5F).sound(SoundType.AMETHYST).requiresCorrectTool();
+    private static final Consumer<BlockProperties> AMETHYST_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_PURPLE).destroyTime(1.5F).explosionResistance(1.5F).sound(BlockSoundSets.AMETHYST_BLOCK).requiresCorrectTool();
     private static final Consumer<RechiseledBlockBuilder> AMETHYST_CONFIGURER = b -> b.properties(AMETHYST_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.AMETHYST_BLOCK).recipe(BaseChiselingRecipes.AMETHYST_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("amethyst_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("amethyst_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("amethyst_block_slabs")));
     public static final RechiseledBlockType AMETHYST_BLOCK_BEAMS = create("amethyst_block_beams", "Amethyst Beams").configure(AMETHYST_CONFIGURER).build();
     public static final RechiseledBlockType AMETHYST_BLOCK_BORDERED_DIAGONAL_TILES = create("amethyst_block_bordered_diagonal_tiles", "Bordered Diagonal Amethyst Tiles").configure(AMETHYST_CONFIGURER).build();
@@ -35,7 +35,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType AMETHYST_BLOCK_SMOOTH = create("amethyst_block_smooth", "Smooth Amethyst").configure(AMETHYST_CONFIGURER).noConnectingVariant().build();
     public static final RechiseledBlockType AMETHYST_BLOCK_TILES = create("amethyst_block_tiles", "Amethyst Tiles").configure(AMETHYST_CONFIGURER).build();
     // Acacia planks
-    private static final Consumer<BlockProperties> ACACIA_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_ORANGE).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> ACACIA_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_ORANGE).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> ACACIA_PLANKS_CONFIGURER = b -> b.properties(ACACIA_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.ACACIA_PLANKS).recipe(BaseChiselingRecipes.ACACIA_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("acacia_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("acacia_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("acacia_planks_slabs")));
     public static final RechiseledBlockType ACACIA_PLANKS_BEAMS = create("acacia_planks_beams", "Acacia Plank Beams").configure(ACACIA_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType ACACIA_PLANKS_BRICK_PATTERN = create("acacia_planks_brick_pattern", "Acacia Plank Brick Pattern").configure(ACACIA_PLANKS_CONFIGURER).build();
@@ -71,7 +71,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType ANDESITE_TILES = create("andesite_tiles", "Andesite Tiles").configure(ANDESITE_CONFIGURER).build();
     public static final RechiseledBlockType ANDESITE_WAVY = create("andesite_wavy", "Wavy Andesite").configure(ANDESITE_CONFIGURER).build();
     // Basalt
-    private static final Consumer<BlockProperties> BASALT_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(1.25F).explosionResistance(4.2F).sound(SoundType.BASALT);
+    private static final Consumer<BlockProperties> BASALT_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(1.25F).explosionResistance(4.2F).sound(BlockSoundSets.BASALT);
     private static final Consumer<RechiseledBlockBuilder> BASALT_CONFIGURER = b -> b.properties(BASALT_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.POLISHED_BASALT).recipe(BaseChiselingRecipes.BASALT).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("basalt")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("basalt_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("basalt_slabs")));
     public static final RechiseledBlockType BASALT_BEAMS = create("basalt_beams", "Basalt Beams").configure(BASALT_CONFIGURER).build();
     public static final RechiseledBlockType BASALT_BORDERED = create("basalt_bordered", "Bordered Basalt").configure(BASALT_CONFIGURER).build();
@@ -83,7 +83,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType BASALT_PATTERNED = create("basalt_patterned", "Patterned Basalt").configure(BASALT_CONFIGURER).build();
     public static final RechiseledBlockType BASALT_TILES = create("basalt_tiles", "Basalt Tiles").configure(BASALT_CONFIGURER).build();
     // Bamboo planks
-    private static final Consumer<BlockProperties> BAMBOO_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_YELLOW).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.BAMBOO_WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> BAMBOO_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_YELLOW).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.BAMBOO_WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> BAMBOO_PLANKS_CONFIGURER = b -> b.properties(BAMBOO_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.BAMBOO_PLANKS).recipe(BaseChiselingRecipes.BAMBOO_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("bamboo_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("bamboo_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("bamboo_planks_slabs")));
     public static final RechiseledBlockType BAMBOO_PLANKS_BEAMS = create("bamboo_planks_beams", "Bamboo Plank Beams").configure(BAMBOO_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType BAMBOO_PLANKS_BRICK_PATTERN = create("bamboo_planks_brick_pattern", "Bamboo Plank Brick Pattern").configure(BAMBOO_PLANKS_CONFIGURER).build();
@@ -104,7 +104,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType BAMBOO_PLANKS_WAVY = create("bamboo_planks_wavy", "Wavy Bamboo Planks").configure(BAMBOO_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType BAMBOO_PLANKS_WOVEN = create("bamboo_planks_woven", "Woven Bamboo Planks").configure(BAMBOO_PLANKS_CONFIGURER).build();
     // Birch planks
-    private static final Consumer<BlockProperties> BIRCH_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> BIRCH_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> BIRCH_PLANKS_CONFIGURER = b -> b.properties(BIRCH_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.BIRCH_PLANKS).recipe(BaseChiselingRecipes.BIRCH_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("birch_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("birch_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("birch_planks_slabs")));
     public static final RechiseledBlockType BIRCH_PLANKS_BEAMS = create("birch_planks_beams", "Birch Plank Beams").configure(BIRCH_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType BIRCH_PLANKS_BRICK_PATTERN = create("birch_planks_brick_pattern", "Birch Plank Brick Pattern").configure(BIRCH_PLANKS_CONFIGURER).build();
@@ -135,7 +135,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType BLACKSTONE_TILES = create("blackstone_tiles", "Blackstone Tiles").configure(BLACKSTONE_CONFIGURER).build();
     public static final RechiseledBlockType BLACKSTONE_ROTATED_BRICKS = create("blackstone_rotated_bricks", "Rotated Blackstone Bricks").configure(BLACKSTONE_CONFIGURER).build();
     // Blue ice
-    private static final Consumer<BlockProperties> BLUE_ICE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.ICE).strength(2.8F).friction(0.989F).sound(SoundType.GLASS);
+    private static final Consumer<BlockProperties> BLUE_ICE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.ICE).strength(2.8F).friction(0.989F).sound(BlockSoundSets.GLASS);
     private static final Consumer<RechiseledBlockBuilder> BLUE_ICE_CONFIGURER = b -> b.properties(BLUE_ICE_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.BLUE_ICE).recipe(BaseChiselingRecipes.BLUE_ICE).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("blue_ice")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("blue_ice_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("blue_ice_slabs")));
     public static final RechiseledBlockType BLUE_ICE_BORDERED = create("blue_ice_bordered", "Bordered Blue Ice").configure(BLUE_ICE_CONFIGURER).build();
     public static final RechiseledBlockType BLUE_ICE_BRICKS = create("blue_ice_bricks", "Blue Ice Bricks").configure(BLUE_ICE_CONFIGURER).build();
@@ -148,7 +148,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType BLUE_ICE_SLANTED_TILES = create("blue_ice_slanted_tiles", "Slanted Blue Ice Tiles").configure(BLUE_ICE_CONFIGURER).build();
     public static final RechiseledBlockType BLUE_ICE_TILES = create("blue_ice_tiles", "Blue Ice Tiles").configure(BLUE_ICE_CONFIGURER).build();
     // Bone block
-    private static final Consumer<BlockProperties> BONE_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.XYLOPHONE).requiresCorrectTool().strength(2.0F).sound(SoundType.BONE_BLOCK);
+    private static final Consumer<BlockProperties> BONE_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.XYLOPHONE).requiresCorrectTool().strength(2.0F).sound(BlockSoundSets.BONE_BLOCK);
     private static final Consumer<RechiseledBlockBuilder> BONE_BLOCK_CONFIGURER = b -> b.properties(BONE_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.BONE_BLOCK).recipe(BaseChiselingRecipes.BONE_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("bone_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("bone_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("bone_block_slabs")));
     public static final RechiseledBlockType BONE_BLOCK_BORDERED = create("bone_block_bordered", "Bordered Bone Block").configure(BONE_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType BONE_BLOCK_BUNDLED = create("bone_block_bundled", "Bundled Bone Block").configure(BONE_BLOCK_CONFIGURER).noConnectingVariant().build();
@@ -164,7 +164,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType BONE_BLOCK_SKULL = create("bone_block_skull", "Bone Block Skull").configure(BONE_BLOCK_CONFIGURER).noConnectingVariant().build();
     public static final RechiseledBlockType BONE_BLOCK_SMOOTH = create("bone_block_smooth", "Smooth Bone Block").configure(BONE_BLOCK_CONFIGURER).noConnectingVariant().build();
     // Cherry planks
-    private static final Consumer<BlockProperties> CHERRY_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.CHERRY_WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> CHERRY_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.CHERRY_WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> CHERRY_PLANKS_CONFIGURER = b -> b.properties(CHERRY_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.CHERRY_PLANKS).recipe(BaseChiselingRecipes.CHERRY_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("cherry_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("cherry_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("cherry_planks_slabs")));
     public static final RechiseledBlockType CHERRY_PLANKS_BEAMS = create("cherry_planks_beams", "Cherry Plank Beams").configure(CHERRY_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType CHERRY_PLANKS_BRICK_PATTERN = create("cherry_planks_brick_pattern", "Cherry Plank Brick Pattern").configure(CHERRY_PLANKS_CONFIGURER).build();
@@ -200,7 +200,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType COAL_BLOCK_SMALL_TILES = create("coal_block_small_tiles", "Small Coal Block Tiles").configure(COAL_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType COAL_BLOCK_STRIPES = create("coal_block_stripes", "Coal Block Stripes").configure(COAL_BLOCK_CONFIGURER).build();
     // Cobbled deepslate
-    private static final Consumer<BlockProperties> COBBLED_DEEPSLATE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(3.5F).explosionResistance(6.0F).sound(SoundType.DEEPSLATE);
+    private static final Consumer<BlockProperties> COBBLED_DEEPSLATE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(3.5F).explosionResistance(6.0F).sound(BlockSoundSets.DEEPSLATE);
     private static final Consumer<RechiseledBlockBuilder> COBBLED_DEEPSLATE_CONFIGURER = b -> b.properties(COBBLED_DEEPSLATE_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.COBBLED_DEEPSLATE).recipe(BaseChiselingRecipes.COBBLED_DEEPSLATE).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("cobbled_deepslate")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("cobbled_deepslate_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("cobbled_deepslate_slabs")));
     public static final RechiseledBlockType COBBLED_DEEPSLATE_BEAMS = create("cobbled_deepslate_beams", "Cobbled Deepslate Beams").configure(COBBLED_DEEPSLATE_CONFIGURER).build();
     public static final RechiseledBlockType COBBLED_DEEPSLATE_BRICK_PATTERN = create("cobbled_deepslate_brick_pattern", "Cobbled Deepslate Brick Pattern").configure(COBBLED_DEEPSLATE_CONFIGURER).build();
@@ -239,7 +239,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType COBBLESTONE_TILES = create("cobblestone_tiles", "Cobblestone Tiles").configure(COBBLESTONE_CONFIGURER).build();
     public static final RechiseledBlockType COBBLESTONE_WORN_STRIPES = create("cobblestone_worn_stripes", "Weathered Cobblestone Stripes").configure(COBBLESTONE_CONFIGURER).build();
     // Copper block
-    private static final Consumer<BlockProperties> COPPER_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_ORANGE).requiresCorrectTool().destroyTime(3.0F).explosionResistance(6.0F).sound(SoundType.COPPER);
+    private static final Consumer<BlockProperties> COPPER_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_ORANGE).requiresCorrectTool().destroyTime(3.0F).explosionResistance(6.0F).sound(BlockSoundSets.COPPER);
     private static final Consumer<RechiseledBlockBuilder> COPPER_BLOCK_CONFIGURER = b -> b.properties(COPPER_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.COPPER_BLOCK.weathering().unaffected()).recipe(BaseChiselingRecipes.COPPER_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("copper_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("copper_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("copper_block_slabs")));
     public static final RechiseledBlockType COPPER_BLOCK_BARS = create("copper_block_bars", "Copper Bars Block").configure(COPPER_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType COPPER_BLOCK_CIRCLES = create("copper_block_circles", "Copper Block Circles").configure(COPPER_BLOCK_CONFIGURER).build();
@@ -253,7 +253,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType COPPER_BLOCK_SMALL_BRICKS = create("copper_block_small_bricks", "Small Copper Bricks").configure(COPPER_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType COPPER_BLOCK_SMOOTH = create("copper_block_smooth", "Smooth Block of Copper").configure(COPPER_BLOCK_CONFIGURER).noConnectingVariant().build();
     // Crimson planks
-    private static final Consumer<BlockProperties> CRIMSON_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.CRIMSON_STEM).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.NETHER_WOOD);
+    private static final Consumer<BlockProperties> CRIMSON_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.CRIMSON_STEM).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.NETHER_WOOD);
     private static final Consumer<RechiseledBlockBuilder> CRIMSON_PLANKS_CONFIGURER = b -> b.properties(CRIMSON_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.CRIMSON_PLANKS).recipe(BaseChiselingRecipes.CRIMSON_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("crimson_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("crimson_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("crimson_planks_slabs")));
     public static final RechiseledBlockType CRIMSON_PLANKS_BEAMS = create("crimson_planks_beams", "Crimson Plank Beams").configure(CRIMSON_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType CRIMSON_PLANKS_BRICK_PATTERN = create("crimson_planks_brick_pattern", "Crimson Plank Brick Pattern").configure(CRIMSON_PLANKS_CONFIGURER).build();
@@ -275,7 +275,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType CRIMSON_PLANKS_WAVY = create("crimson_planks_wavy", "Wavy Crimson Planks").configure(CRIMSON_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType CRIMSON_PLANKS_WOVEN = create("crimson_planks_woven", "Woven Crimson Planks").configure(CRIMSON_PLANKS_CONFIGURER).build();
     // Dark oak planks
-    private static final Consumer<BlockProperties> DARK_OAK_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> DARK_OAK_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_BROWN).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> DARK_OAK_PLANKS_CONFIGURER = b -> b.properties(DARK_OAK_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.DARK_OAK_PLANKS).recipe(BaseChiselingRecipes.DARK_OAK_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("dark_oak_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("dark_oak_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("dark_oak_planks_slabs")));
     public static final RechiseledBlockType DARK_OAK_PLANKS_BEAMS = create("dark_oak_planks_beams", "Dark Oak Plank Beams").configure(DARK_OAK_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType DARK_OAK_PLANKS_BRICK_PATTERN = create("dark_oak_planks_brick_pattern", "Dark Oak Plank Brick Pattern").configure(DARK_OAK_PLANKS_CONFIGURER).build();
@@ -312,7 +312,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType DARK_PRISMARINE_WAVY = create("dark_prismarine_wavy", "Wavy Dark Prismarine").configure(DARK_PRISMARINE_CONFIGURER).build();
     public static final RechiseledBlockType DARK_PRISMARINE_WOVEN = create("dark_prismarine_woven", "Woven Dark Prismarine").configure(DARK_PRISMARINE_CONFIGURER).build();
     // Diamond block
-    private static final Consumer<BlockProperties> DIAMOND_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DIAMOND).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(SoundType.METAL);
+    private static final Consumer<BlockProperties> DIAMOND_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DIAMOND).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(BlockSoundSets.METAL);
     private static final Consumer<RechiseledBlockBuilder> DIAMOND_BLOCK_CONFIGURER = b -> b.properties(DIAMOND_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.DIAMOND_BLOCK).recipe(BaseChiselingRecipes.DIAMOND_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("diamond_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("diamond_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("diamond_block_slabs")));
     public static final RechiseledBlockType DIAMOND_BLOCK_CHISELED = create("diamond_block_chiseled", "Chiseled Block of Diamond").configure(DIAMOND_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType DIAMOND_BLOCK_CHISELED_CUBES = create("diamond_block_chiseled_cubes", "Chiseled Diamond Block Cubes").configure(DIAMOND_BLOCK_CONFIGURER).build();
@@ -341,7 +341,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType DIORITE_TILES = create("diorite_tiles", "Diorite Tiles").configure(DIORITE_CONFIGURER).build();
     public static final RechiseledBlockType DIORITE_WAVY = create("diorite_wavy", "Wavy Diorite").configure(DIORITE_CONFIGURER).build();
     // Dirt
-    private static final Consumer<BlockProperties> DIRT_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DIRT).strength(0.5F).sound(SoundType.GRAVEL);
+    private static final Consumer<BlockProperties> DIRT_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DIRT).strength(0.5F).sound(BlockSoundSets.GRAVEL);
     private static final Consumer<RechiseledBlockBuilder> DIRT_CONFIGURER = b -> b.properties(DIRT_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.DIRT).recipe(BaseChiselingRecipes.DIRT).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("dirt")).blockTag(BlockTags.DIRT.location(), true).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("dirt_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("dirt_slabs")));
     public static final RechiseledBlockType DIRT_BLOBS = create("dirt_blobs", "Dirt Blobs").configure(DIRT_CONFIGURER).build();
     public static final RechiseledBlockType DIRT_BRICKS = create("dirt_bricks", "Dirt Bricks").configure(DIRT_CONFIGURER).build();
@@ -359,7 +359,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType DIRT_TILES = create("dirt_tiles", "Dirt Tiles").configure(DIRT_CONFIGURER).build();
     public static final RechiseledBlockType DIRT_TILLED = create("dirt_tilled", "Tilled Dirt").configure(DIRT_CONFIGURER).build();
     // Emerald block
-    private static final Consumer<BlockProperties> EMERALD_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.EMERALD).instrument(NoteBlockInstrument.BIT).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(SoundType.METAL);
+    private static final Consumer<BlockProperties> EMERALD_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.EMERALD).instrument(NoteBlockInstrument.BIT).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(BlockSoundSets.METAL);
     private static final Consumer<RechiseledBlockBuilder> EMERALD_BLOCK_CONFIGURER = b -> b.properties(EMERALD_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.EMERALD_BLOCK).recipe(BaseChiselingRecipes.EMERALD_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("emerald_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("emerald_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("emerald_block_slabs")));
     public static final RechiseledBlockType EMERALD_BLOCK_BORDERED_CROSSES = create("emerald_block_bordered_crosses", "Bordered Emerald Crosses Block").configure(EMERALD_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType EMERALD_BLOCK_BORDERED_PLATING = create("emerald_block_bordered_plating", "Bordered Emerald Plating Block").configure(EMERALD_BLOCK_CONFIGURER).build();
@@ -394,7 +394,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType END_STONE_SQUARES = create("end_stone_squares", "End Stone Squares").configure(END_STONE_CONFIGURER).build();
     public static final RechiseledBlockType END_STONE_TILES = create("end_stone_tiles", "End Stone Tiles").configure(END_STONE_CONFIGURER).build();
     // Glowstone
-    private static final Consumer<BlockProperties> GLOWSTONE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.PLING).strength(0.3F).sound(SoundType.GLASS).lightLevel(p_50872_ -> 15).isRedstoneConductor(Blocks::never);
+    private static final Consumer<BlockProperties> GLOWSTONE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.SAND).instrument(NoteBlockInstrument.PLING).strength(0.3F).sound(BlockSoundSets.GLASS).lightLevel(p_50872_ -> 15).isRedstoneConductor(Blocks::never);
     private static final Consumer<RechiseledBlockBuilder> GLOWSTONE_CONFIGURER = b -> b.properties(GLOWSTONE_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.GLOWSTONE).recipe(BaseChiselingRecipes.GLOWSTONE).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("glowstone")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("glowstone_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("glowstone_slabs")));
     public static final RechiseledBlockType GLOWSTONE_BRICK_PATTERN = create("glowstone_brick_pattern", "Glowstone Brick Pattern").configure(GLOWSTONE_CONFIGURER).build();
     public static final RechiseledBlockType GLOWSTONE_BRICK_PAVING = create("glowstone_brick_paving", "Glowstone Brick Paving").configure(GLOWSTONE_CONFIGURER).build();
@@ -406,7 +406,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType GLOWSTONE_SMOOTH = create("glowstone_smooth", "Smooth Glowstone").configure(GLOWSTONE_CONFIGURER).build();
     public static final RechiseledBlockType GLOWSTONE_TILES = create("glowstone_tiles", "Glowstone Tiles").configure(GLOWSTONE_CONFIGURER).build();
     // Gold block
-    private static final Consumer<BlockProperties> GOLD_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.GOLD).instrument(NoteBlockInstrument.BELL).requiresCorrectTool().destroyTime(3.0F).explosionResistance(6.0F).sound(SoundType.METAL);
+    private static final Consumer<BlockProperties> GOLD_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.GOLD).instrument(NoteBlockInstrument.BELL).requiresCorrectTool().destroyTime(3.0F).explosionResistance(6.0F).sound(BlockSoundSets.METAL);
     private static final Consumer<RechiseledBlockBuilder> GOLD_BLOCK_CONFIGURER = b -> b.properties(GOLD_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.GOLD_BLOCK).recipe(BaseChiselingRecipes.GOLD_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("gold_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("gold_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("gold_block_slabs")));
     public static final RechiseledBlockType GOLD_BLOCK_BEAMS = create("gold_block_beams", "Gold Beams Block").configure(GOLD_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType GOLD_BLOCK_BORDERED = create("gold_block_bordered", "Bordered Block of Gold").configure(GOLD_BLOCK_CONFIGURER).build();
@@ -434,7 +434,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType GRANITE_TILES = create("granite_tiles", "Granite Tiles").configure(GRANITE_CONFIGURER).build();
     public static final RechiseledBlockType GRANITE_WAVY = create("granite_wavy", "Wavy Granite").configure(GRANITE_CONFIGURER).build();
     // Iron block
-    private static final Consumer<BlockProperties> IRON_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(SoundType.METAL);
+    private static final Consumer<BlockProperties> IRON_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.METAL).instrument(NoteBlockInstrument.IRON_XYLOPHONE).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(BlockSoundSets.METAL);
     private static final Consumer<RechiseledBlockBuilder> IRON_BLOCK_CONFIGURER = b -> b.properties(IRON_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.IRON_BLOCK).recipe(BaseChiselingRecipes.IRON_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("iron_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("iron_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("iron_block_slabs")));
     public static final RechiseledBlockType IRON_BLOCK_BORDERED = create("iron_block_bordered", "Bordered Block of Iron").configure(IRON_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType IRON_BLOCK_CHISELED = create("iron_block_chiseled", "Chiseled Block of Iron").configure(IRON_BLOCK_CONFIGURER).build();
@@ -453,7 +453,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType IRON_BLOCK_SMALL_BRICKS = create("iron_block_small_bricks", "Small Iron Block Tiles").configure(IRON_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType IRON_BLOCK_SMOOTH = create("iron_block_smooth", "Smooth Block of Iron").configure(IRON_BLOCK_CONFIGURER).noConnectingVariant().build();
     // Jungle planks
-    private static final Consumer<BlockProperties> JUNGLE_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DIRT).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> JUNGLE_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.DIRT).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> JUNGLE_PLANKS_CONFIGURER = b -> b.properties(JUNGLE_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.JUNGLE_PLANKS).recipe(BaseChiselingRecipes.JUNGLE_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("jungle_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("jungle_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("jungle_planks_slabs")));
     public static final RechiseledBlockType JUNGLE_PLANKS_BEAMS = create("jungle_planks_beams", "Jungle Plank Beams").configure(JUNGLE_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType JUNGLE_PLANKS_BRICK_PATTERN = create("jungle_planks_brick_pattern", "Jungle Plank Brick Pattern").configure(JUNGLE_PLANKS_CONFIGURER).build();
@@ -496,7 +496,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType LAPIS_BLOCK_SWIRLING = create("lapis_block_swirling", "Swirling Block of Lapis Lazuli").configure(LAPIS_BLOCK_CONFIGURER).noConnectingVariant().build();
     public static final RechiseledBlockType LAPIS_BLOCK_TILES = create("lapis_block_tiles", "Lapis Lazuli Block Tiles").configure(LAPIS_BLOCK_CONFIGURER).build();
     // Mangrove planks
-    private static final Consumer<BlockProperties> MANGROVE_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> MANGROVE_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> MANGROVE_PLANKS_CONFIGURER = b -> b.properties(MANGROVE_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.MANGROVE_PLANKS).recipe(BaseChiselingRecipes.MANGROVE_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("mangrove_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("mangrove_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("mangrove_planks_slabs")));
     public static final RechiseledBlockType MANGROVE_PLANKS_BEAMS = create("mangrove_planks_beams", "Mangrove Plank Beams").configure(MANGROVE_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType MANGROVE_PLANKS_BRICK_PATTERN = create("mangrove_planks_brick_pattern", "Mangrove Plank Brick Pattern").configure(MANGROVE_PLANKS_CONFIGURER).build();
@@ -529,7 +529,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType MOSSY_COBBLESTONE_STRIPES = create("mossy_cobblestone_stripes", "Mossy Cobblestone Stripes").configure(MOSSY_COBBLESTONE_CONFIGURER).build();
     public static final RechiseledBlockType MOSSY_COBBLESTONE_WORN_STRIPES = create("mossy_cobblestone_worn_stripes", "Weathered Mossy Cobblestone").configure(MOSSY_COBBLESTONE_CONFIGURER).build();
     // Netherrack
-    private static final Consumer<BlockProperties> NETHERRACK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().strength(0.4F).sound(SoundType.NETHERRACK);
+    private static final Consumer<BlockProperties> NETHERRACK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().strength(0.4F).sound(BlockSoundSets.NETHERRACK);
     private static final Consumer<RechiseledBlockBuilder> NETHERRACK_CONFIGURER = b -> b.properties(NETHERRACK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.NETHERRACK).recipe(BaseChiselingRecipes.NETHERRACK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("netherrack")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("netherrack_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("netherrack_slabs")));
     public static final RechiseledBlockType NETHERRACK_BEAMS = create("netherrack_beams", "Netherrack Beams").configure(NETHERRACK_CONFIGURER).build();
     public static final RechiseledBlockType NETHERRACK_BRICK_PATTERN = create("netherrack_brick_pattern", "Netherrack Brick Pattern").configure(NETHERRACK_CONFIGURER).build();
@@ -541,7 +541,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType NETHERRACK_STRIPES = create("netherrack_stripes", "Netherrack Stripes").configure(NETHERRACK_CONFIGURER).build();
     public static final RechiseledBlockType NETHERRACK_TILES = create("netherrack_tiles", "Netherrack Tiles").configure(NETHERRACK_CONFIGURER).build();
     // Nether bricks
-    private static final Consumer<BlockProperties> NETHER_BRICKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(2.0F).explosionResistance(6.0F).sound(SoundType.NETHER_BRICKS);
+    private static final Consumer<BlockProperties> NETHER_BRICKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(2.0F).explosionResistance(6.0F).sound(BlockSoundSets.NETHER_BRICKS);
     private static final Consumer<RechiseledBlockBuilder> NETHER_BRICKS_CONFIGURER = b -> b.properties(NETHER_BRICKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.NETHER_BRICKS).recipe(BaseChiselingRecipes.NETHER_BRICKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("nether_bricks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("nether_bricks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("nether_bricks_slabs")));
     public static final RechiseledBlockType NETHER_BRICKS_BEAMS = create("nether_bricks_beams", "Nether Brick Beams").configure(NETHER_BRICKS_CONFIGURER).build();
     public static final RechiseledBlockType NETHER_BRICKS_BRICK_PATTERN = create("nether_bricks_brick_pattern", "Nether Brick Pattern").configure(NETHER_BRICKS_CONFIGURER).build();
@@ -556,7 +556,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType NETHER_BRICKS_SQUARES = create("nether_bricks_squares", "Nether Brick Squares").configure(NETHER_BRICKS_CONFIGURER).build();
     public static final RechiseledBlockType NETHER_BRICKS_TILES = create("nether_bricks_tiles", "Nether Brick Tiles").configure(NETHER_BRICKS_CONFIGURER).build();
     // Netherite block
-    private static final Consumer<BlockProperties> NETHERITE_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_BLACK).requiresCorrectTool().destroyTime(50.0F).explosionResistance(1200.0F).sound(SoundType.NETHERITE_BLOCK);
+    private static final Consumer<BlockProperties> NETHERITE_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_BLACK).requiresCorrectTool().destroyTime(50.0F).explosionResistance(1200.0F).sound(BlockSoundSets.NETHERITE_BLOCK);
     private static final Consumer<RechiseledBlockBuilder> NETHERITE_BLOCK_CONFIGURER = b -> b.properties(NETHERITE_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.NETHERITE_BLOCK).recipe(BaseChiselingRecipes.NETHERITE_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("netherite_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("netherite_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("netherite_block_slabs")));
     public static final RechiseledBlockType NETHERITE_BLOCK_BEAMS = create("netherite_block_beams", "Netherite Block Beams").configure(NETHERITE_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType NETHERITE_BLOCK_BRICKS = create("netherite_block_bricks", "Netherite Block Bricks").configure(NETHERITE_BLOCK_CONFIGURER).build();
@@ -571,7 +571,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType NETHERITE_BLOCK_SMALL_TILES = create("netherite_block_small_tiles", "Small Netherite Block Tiles").configure(NETHERITE_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType NETHERITE_BLOCK_SMOOTH = create("netherite_block_smooth", "Smooth Block of Netherite").configure(NETHERITE_BLOCK_CONFIGURER).noConnectingVariant().build();
     // Oak planks
-    private static final Consumer<BlockProperties> OAK_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> OAK_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.WOOD).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> OAK_PLANKS_CONFIGURER = b -> b.properties(OAK_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.OAK_PLANKS).recipe(BaseChiselingRecipes.OAK_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("oak_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("oak_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("oak_planks_slabs")));
     public static final RechiseledBlockType OAK_PLANKS_BEAMS = create("oak_planks_beams", "Oak Plank Beams").configure(OAK_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType OAK_PLANKS_BRICK_PATTERN = create("oak_planks_brick_pattern", "Oak Plank Brick Pattern").configure(OAK_PLANKS_CONFIGURER).build();
@@ -612,7 +612,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType OBSIDIAN_STRIPES = create("obsidian_stripes", "Obsidian Stripes").configure(OBSIDIAN_CONFIGURER).build();
     public static final RechiseledBlockType OBSIDIAN_TILES = create("obsidian_tiles", "Obsidian Tiles").configure(OBSIDIAN_CONFIGURER).build();
     // Pale oak planks
-    private static final Consumer<BlockProperties> PALE_OAK_PLANKS_PROPERTIES = p -> p.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> PALE_OAK_PLANKS_PROPERTIES = p -> p.mapColor(MapColor.QUARTZ).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> PALE_OAK_PLANKS_CONFIGURER = b -> b.properties(PALE_OAK_PLANKS_PROPERTIES).miningTagsFrom(() -> Blocks.PALE_OAK_PLANKS).recipe(BaseChiselingRecipes.PALE_OAK_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("pale_oak_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("pale_oak_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("pale_oak_planks_slabs")));
     public static final RechiseledBlockType PALE_OAK_PLANKS_BEAMS = create("pale_oak_planks_beams", "Pale Oak Plank Beams").configure(PALE_OAK_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType PALE_OAK_PLANKS_BRICK_PATTERN = create("pale_oak_planks_brick_pattern", "Pale Oak Plank Brick Pattern").configure(PALE_OAK_PLANKS_CONFIGURER).build();
@@ -634,7 +634,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType PALE_OAK_PLANKS_WAVY = create("pale_oak_planks_wavy", "Wavy Pale Oak Planks").configure(PALE_OAK_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType PALE_OAK_PLANKS_WOVEN = create("pale_oak_planks_woven", "Woven Pale Oak Planks").configure(PALE_OAK_PLANKS_CONFIGURER).build();
     // Poplar planks
-    private static final Consumer<BlockProperties> POPLAR_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_LIGHT_GRAY).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> POPLAR_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_LIGHT_GRAY).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> POPLAR_PLANKS_CONFIGURER = b -> b.properties(POPLAR_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.POPLAR_PLANKS).recipe(BaseChiselingRecipes.POPLAR_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("poplar_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("poplar_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("poplar_planks_slabs")));
     public static final RechiseledBlockType POPLAR_PLANKS_BEAMS = create("poplar_planks_beams", "Poplar Plank Beams").configure(POPLAR_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType POPLAR_PLANKS_BRICK_PATTERN = create("poplar_planks_brick_pattern", "Poplar Plank Brick Pattern").configure(POPLAR_PLANKS_CONFIGURER).build();
@@ -716,7 +716,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType QUARTZ_BLOCK_STRIPES = create("quartz_block_stripes", "Quartz Block Stripes").configure(QUARTZ_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType QUARTZ_BLOCK_TILES = create("quartz_block_tiles", "Quartz Block Tiles").configure(QUARTZ_BLOCK_CONFIGURER).build();
     // Red nether bricks
-    private static final Consumer<BlockProperties> RED_NETHER_BRICKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(2.0F).explosionResistance(6.0F).sound(SoundType.NETHER_BRICKS);
+    private static final Consumer<BlockProperties> RED_NETHER_BRICKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectTool().destroyTime(2.0F).explosionResistance(6.0F).sound(BlockSoundSets.NETHER_BRICKS);
     private static final Consumer<RechiseledBlockBuilder> RED_NETHER_BRICKS_CONFIGURER = b -> b.properties(RED_NETHER_BRICKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.RED_NETHER_BRICKS).recipe(BaseChiselingRecipes.RED_NETHER_BRICKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("red_nether_bricks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("red_nether_bricks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("red_nether_bricks_slabs")));
     public static final RechiseledBlockType RED_NETHER_BRICKS_BEAMS = create("red_nether_bricks_beams", "Red Nether Brick Beams").configure(RED_NETHER_BRICKS_CONFIGURER).build();
     public static final RechiseledBlockType RED_NETHER_BRICKS_BRICK_PATTERN = create("red_nether_bricks_brick_pattern", "Red Nether Brick Pattern").configure(RED_NETHER_BRICKS_CONFIGURER).build();
@@ -742,7 +742,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType RED_SANDSTONE_ROTATED_BRICKS = create("red_sandstone_rotated_bricks", "Rotated Red Sandstone Bricks").configure(RED_SANDSTONE_CONFIGURER).build();
     public static final RechiseledBlockType RED_SANDSTONE_TILES = create("red_sandstone_tiles", "Red Sandstone Tiles").configure(RED_SANDSTONE_CONFIGURER).build();
     // Redstone block
-    private static final Consumer<BlockProperties> REDSTONE_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.FIRE).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(SoundType.METAL).isRedstoneConductor(Blocks::never);
+    private static final Consumer<BlockProperties> REDSTONE_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.FIRE).requiresCorrectTool().destroyTime(5.0F).explosionResistance(6.0F).sound(BlockSoundSets.METAL).isRedstoneConductor(Blocks::never);
     private static final Consumer<RechiseledBlockBuilder> REDSTONE_BLOCK_CONFIGURER = b -> b.properties(REDSTONE_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.REDSTONE_BLOCK).recipe(BaseChiselingRecipes.REDSTONE_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("redstone_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("redstone_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("redstone_block_slabs")));
     public static final RechiseledBlockType REDSTONE_BLOCK_BORDERED = create("redstone_block_bordered", "Bordered Block of Redstone").configure(REDSTONE_BLOCK_CONFIGURER).build();
     public static final RechiseledBlockType REDSTONE_BLOCK_BRICKS = create("redstone_block_bricks", "Redstone Block Bricks").configure(REDSTONE_BLOCK_CONFIGURER).build();
@@ -771,7 +771,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType SANDSTONE_ROTATED_BRICKS = create("sandstone_rotated_bricks", "Rotated Sandstone Bricks").configure(SANDSTONE_CONFIGURER).build();
     public static final RechiseledBlockType SANDSTONE_TILES = create("sandstone_tiles", "Sandstone Tiles").configure(SANDSTONE_CONFIGURER).build();
     // Spruce planks
-    private static final Consumer<BlockProperties> SPRUCE_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.PODZOL).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.WOOD).ignitedByLava();
+    private static final Consumer<BlockProperties> SPRUCE_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.PODZOL).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.WOOD).ignitedByLava();
     private static final Consumer<RechiseledBlockBuilder> SPRUCE_PLANKS_CONFIGURER = b -> b.properties(SPRUCE_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.SPRUCE_PLANKS).recipe(BaseChiselingRecipes.SPRUCE_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("spruce_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("spruce_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("spruce_planks_slabs")));
     public static final RechiseledBlockType SPRUCE_PLANKS_BEAMS = create("spruce_planks_beams", "Spruce Plank Beams").configure(SPRUCE_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType SPRUCE_PLANKS_BRICK_PATTERN = create("spruce_planks_brick_pattern", "Spruce Plank Brick Pattern").configure(SPRUCE_PLANKS_CONFIGURER).build();
@@ -817,7 +817,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType STONE_TILES = create("stone_tiles", "Stone Tiles").configure(STONE_CONFIGURER).build();
     public static final RechiseledBlockType STONE_WAVES = create("stone_waves", "Stone Waves").configure(STONE_CONFIGURER).build();
     // Warped planks
-    private static final Consumer<BlockProperties> WARPED_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.WARPED_STEM).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.NETHER_WOOD);
+    private static final Consumer<BlockProperties> WARPED_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.WARPED_STEM).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(BlockSoundSets.NETHER_WOOD);
     private static final Consumer<RechiseledBlockBuilder> WARPED_PLANKS_CONFIGURER = b -> b.properties(WARPED_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.WARPED_PLANKS).recipe(BaseChiselingRecipes.WARPED_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("warped_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("warped_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("warped_planks_slabs")));
     public static final RechiseledBlockType WARPED_PLANKS_BEAMS = create("warped_planks_beams", "Warped Plank Beams").configure(WARPED_PLANKS_CONFIGURER).build();
     public static final RechiseledBlockType WARPED_PLANKS_BRICK_PATTERN = create("warped_planks_brick_pattern", "Warped Plank Brick Pattern").configure(WARPED_PLANKS_CONFIGURER).build();

@@ -89,7 +89,7 @@ public class ChiselItem extends BaseItem {
             return false;
         if(level.isClientSide()){
             Rechiseled.CHANNEL.sendToServer(new PacketChiselBlocks(pos, side, isShift));
-            player.playSound(level.getBlockState(pos).getSoundType().getHitSound());
+            level.getBlockState(pos).getSounds(level).hitSound().ifPresent(sound -> player.playSound(sound));
         }else{
             for(Pair<BlockPos,BlockState> block : chiselableBlocks)
                 level.setBlock(block.left(), block.right(), Block.UPDATE_ALL);
