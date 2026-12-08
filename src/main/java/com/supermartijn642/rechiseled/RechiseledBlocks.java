@@ -135,7 +135,7 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType BLACKSTONE_TILES = create("blackstone_tiles", "Blackstone Tiles").configure(BLACKSTONE_CONFIGURER).build();
     public static final RechiseledBlockType BLACKSTONE_ROTATED_BRICKS = create("blackstone_rotated_bricks", "Rotated Blackstone Bricks").configure(BLACKSTONE_CONFIGURER).build();
     // Blue ice
-    private static final Consumer<BlockProperties> BLUE_ICE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.ICE).strength(2.8F).friction(0.989F).sound(BlockSoundSets.GLASS);
+    private static final Consumer<BlockProperties> BLUE_ICE_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.ICE).strength(2.8F).friction(0.989F).sound(BlockSoundSets.BLUE_ICE);
     private static final Consumer<RechiseledBlockBuilder> BLUE_ICE_CONFIGURER = b -> b.properties(BLUE_ICE_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.BLUE_ICE).recipe(BaseChiselingRecipes.BLUE_ICE).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("blue_ice")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("blue_ice_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("blue_ice_slabs")));
     public static final RechiseledBlockType BLUE_ICE_BORDERED = create("blue_ice_bordered", "Bordered Blue Ice").configure(BLUE_ICE_CONFIGURER).build();
     public static final RechiseledBlockType BLUE_ICE_BRICKS = create("blue_ice_bricks", "Blue Ice Bricks").configure(BLUE_ICE_CONFIGURER).build();
