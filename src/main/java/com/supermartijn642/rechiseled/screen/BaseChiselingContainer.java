@@ -317,7 +317,7 @@ public abstract class BaseChiselingContainer extends BaseContainer {
             InventoryPlayer inventory = player.inventory;
             if(!currentStack.isEmpty() && (currentStack.getCount() > currentStack.getMaxStackSize() || currentStack.getCount() > inventory.getInventoryStackLimit())){
                 ItemStack inventoryStack = inventory.getStackInSlot(inventoryIndex);
-                if(!inventoryStack.isEmpty() && currentStack.getItem() == inventoryStack.getItem() && (!currentStack.getHasSubtypes() || currentStack.getMetadata() == inventoryStack.getMetadata()) && ItemStack.areItemStackTagsEqual(currentStack, inventoryStack))
+                if(!inventoryStack.isEmpty() && !(currentStack.getItem() == inventoryStack.getItem() && (!currentStack.getHasSubtypes() || currentStack.getMetadata() == inventoryStack.getMetadata()) && ItemStack.areItemStackTagsEqual(currentStack, inventoryStack)))
                     return ItemStack.EMPTY;
                 int maxSize = Math.min(currentStack.getMaxStackSize(), inventory.getInventoryStackLimit());
                 int transfer = maxSize - inventoryStack.getCount();
