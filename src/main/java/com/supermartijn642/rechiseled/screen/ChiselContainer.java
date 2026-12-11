@@ -4,37 +4,36 @@ import com.supermartijn642.rechiseled.ChiselItem;
 import com.supermartijn642.rechiseled.Rechiseled;
 import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.item.ItemStack;
-import net.minecraft.util.Hand;
 
 /**
  * Created 25/12/2021 by SuperMartijn642
  */
 public class ChiselContainer extends BaseChiselingContainer {
 
-    public final Hand hand;
+    public final ChiselLocation location;
 
-    public ChiselContainer(PlayerEntity player, Hand hand){
+    public ChiselContainer(PlayerEntity player, ChiselLocation location){
         super(Rechiseled.chisel_container, player);
-        this.hand = hand;
+        this.location = location;
         super.findRecipe();
     }
 
     @Override
     public ItemStack getCurrentStack(){
-        ItemStack chisel = this.player.getItemInHand(this.hand);
+        ItemStack chisel = this.location.get(this.player);
         return chisel.getItem() == Rechiseled.chisel ? ChiselItem.getStoredStack(chisel) : ItemStack.EMPTY;
     }
 
     @Override
     public void setCurrentStack(ItemStack stack){
-        ItemStack chisel = this.player.getItemInHand(this.hand);
+        ItemStack chisel = this.location.get(this.player);
         if(chisel.getItem() == Rechiseled.chisel)
             ChiselItem.setStoredStack(chisel, stack);
     }
 
     @Override
     public boolean shouldBeClosed(){
-        ItemStack chisel = this.player.getItemInHand(this.hand);
+        ItemStack chisel = this.location.get(this.player);
         return chisel.getItem() != Rechiseled.chisel;
     }
 }
