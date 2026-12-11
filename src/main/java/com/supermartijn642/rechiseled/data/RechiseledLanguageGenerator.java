@@ -48,6 +48,11 @@ public class RechiseledLanguageGenerator extends LanguageGenerator {
 
         // Chisel item
         this.item(Rechiseled.chisel, "Chisel");
+        this.translation("rechiseled.chisel.keybind", "Press %s to open");
+
+        // Keybinds
+        this.translation("rechiseled.keys.category", "Rechiseled");
+        this.translation("rechiseled.keys.open_chisel", "Open Chisel");
 
         // Chiseling shapes
         this.translation("rechiseled.chiseling.shape.block", "Block");
