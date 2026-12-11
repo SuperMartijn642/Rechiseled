@@ -12,6 +12,7 @@ import com.supermartijn642.rechiseled.blocks.impl.SlabBlock;
 import com.supermartijn642.rechiseled.blocks.impl.SlabType;
 import com.supermartijn642.rechiseled.packet.PacketChiselBlocks;
 import com.supermartijn642.rechiseled.screen.ChiselContainer;
+import com.supermartijn642.rechiseled.screen.ChiselLocation;
 import net.minecraft.block.*;
 import net.minecraft.block.properties.IProperty;
 import net.minecraft.block.state.IBlockState;
@@ -29,6 +30,7 @@ import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
 import net.minecraftforge.common.ForgeHooks;
 import net.minecraftforge.common.util.Constants;
+import org.lwjgl.input.Keyboard;
 
 import javax.annotation.Nullable;
 import java.util.*;
@@ -68,7 +70,7 @@ public class ChiselItem extends BaseItem {
     @Override
     public ItemUseResult interact(ItemStack stack, EntityPlayer player, EnumHand hand, World level){
         if(!level.isRemote)
-            CommonUtils.openContainer(new ChiselContainer(player, hand));
+            CommonUtils.openContainer(new ChiselContainer(player, ChiselLocation.hand(hand)));
         return ItemUseResult.success(stack);
     }
 
@@ -77,6 +79,8 @@ public class ChiselItem extends BaseItem {
         ItemStack storedStack = getStoredStack(stack);
         if(!storedStack.isEmpty())
             info.accept(TextComponents.item(storedStack.getItem()).color(TextFormatting.GRAY).italic().get());
+        if(RechiseledClient.OPEN_CHISEL_KEY != null && RechiseledClient.OPEN_CHISEL_KEY.getKeyCode() != Keyboard.KEY_NONE)
+            info.accept(TextComponents.translation("rechiseled.chisel.keybind", TextComponents.string(RechiseledClient.OPEN_CHISEL_KEY.getDisplayName()).color(TextFormatting.GOLD).get()).color(TextFormatting.GRAY).get());
         super.appendItemInformation(stack, level, info, advanced);
     }
 
