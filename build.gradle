@@ -19,4 +19,6 @@ dependencies {
     runtimeOnly "mezz.jei:jei-${minecraft_version}-neoforge:${just_enough_items_version}"
     // Roughly Enough Items
     compileOnly "me.shedaniel:RoughlyEnoughItems-neoforge:${roughly_enough_items_version}"
+    // Curios API
+    compileOnly "curse.maven:curios-309927:${curios_api_file}"
 }
