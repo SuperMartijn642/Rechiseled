@@ -13,6 +13,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.network.chat.Component;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BlockItem;
@@ -25,6 +26,7 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.shapes.BooleanOp;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.minecraftforge.common.ForgeHooks;
 import org.jetbrains.annotations.Nullable;
 
 import java.util.ArrayList;
@@ -85,10 +87,22 @@ public class ChiselItem extends BaseItem {
             Rechiseled.CHANNEL.sendToServer(new PacketChiselBlocks(pos, side, isShift));
             player.playSound(level.getBlockState(pos).getSoundType().getHitSound(), 1, 1);
         }else{
-            for(Pair<BlockPos,BlockState> block : chiselableBlocks)
-                level.setBlock(block.left(), block.right(), Block.UPDATE_ALL);
+            if(ForgeHooks.onLeftClickBlock(player, pos, side).isCanceled())
+                return false;
+            for(Pair<BlockPos,BlockState> block : chiselableBlocks){
+                if(canChiselBlock(player, level, block.left(), level.getBlockState(block.left())))
+                    level.setBlock(block.left(), block.right(), Block.UPDATE_ALL);
+            }
         }
         return true;
+    }
+
+    private static boolean canChiselBlock(Player player, Level level, BlockPos pos, BlockState state){
+        if(player.isSpectator() || !player.mayBuild())
+            return false;
+        if(!level.mayInteract(player, pos) || !level.getWorldBorder().isWithinBounds(pos))
+            return false;
+        return ForgeHooks.onBlockBreakEvent(level, ((ServerPlayer)player).gameMode.getGameModeForPlayer(), (ServerPlayer)player, pos) != -1;
     }
 
     public static List<Pair<BlockPos,BlockState>> findChiselableBlocks(Level level, BlockPos targetedPos, Direction side, ItemStack filter, boolean isShiftDown){
