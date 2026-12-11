@@ -1,5 +1,6 @@
 package com.supermartijn642.rechiseled.compat.rei;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import com.supermartijn642.core.gui.CursorTypes;
 import com.supermartijn642.core.gui.GuiGraphicsHelper;
 import com.supermartijn642.rechiseled.Rechiseled;
@@ -153,7 +154,7 @@ public class REIScrollableSlotsWidget extends WidgetWithBounds implements Dragga
 
     @Override
     public boolean mouseClicked(MouseButtonEvent event, boolean doubleClick){
-        if(this.scrollable && event.button() == 0 && event.x() > this.x + BOX_WIDTH + 2 && event.x() < this.x + WIDTH && event.y() > this.y && event.y() < this.y + HEIGHT){
+        if(this.scrollable && event.button() == InputConstants.MOUSE_BUTTON_LEFT && event.x() > this.x + BOX_WIDTH + 2 && event.x() < this.x + WIDTH && event.y() > this.y && event.y() < this.y + HEIGHT){
             this.dragging = true;
             return true;
         }
@@ -166,7 +167,7 @@ public class REIScrollableSlotsWidget extends WidgetWithBounds implements Dragga
 
     @Override
     public boolean mouseReleased(MouseButtonEvent event){
-        if(event.button() == 0)
+        if(event.button() == InputConstants.MOUSE_BUTTON_LEFT)
             this.dragging = false;
         return this.getSlotMouseInteraction(
             (int)event.x(), (int)event.y(),
