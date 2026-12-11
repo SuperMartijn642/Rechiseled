@@ -14,6 +14,8 @@ dependencies {
     implementation "curse.maven:supermartijn642s-config-lib-438332:${config_library_file}"
     // Fusion
     implementation "maven.modrinth:fusion-connected-textures:${fusion_version}"
+    // Trinkets Updated
+    compileOnly "curse.maven:trinkets-updated-1509777:${trinkets_updated_file}"
     // Just Enough Items
     compileOnly "mezz.jei:jei-26.2-fabric-api:${just_enough_items_version}"
 //    runtimeOnly "mezz.jei:jei-26.2-fabric:${just_enough_items_version}"
