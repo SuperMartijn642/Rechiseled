@@ -1,64 +1,11 @@
 {
   "parent": "rechiseled:block/outer_stairs_top",
   "textures": {
+    "side": "rechiseled:block/andesite_paving",
     "top": "rechiseled:block/andesite_paving",
-    "bottom": "rechiseled:block/andesite_paving",
-    "side": "rechiseled:block/andesite_paving"
+    "bottom": "rechiseled:block/andesite_paving"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:andesite_paving_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:andesite_paving_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:andesite_paving_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:andesite_paving_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "block": "rechiseled:andesite_paving_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:andesite_paving_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:andesite_paving_slab_connecting",
-          "type": "fusion:match_block"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -128,6 +75,59 @@
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:andesite_paving_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:andesite_paving_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:andesite_paving_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:andesite_paving_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "block": "rechiseled:andesite_paving_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:andesite_paving_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:andesite_paving_slab_connecting",
+          "type": "fusion:match_block"
         }
       ],
       "type": "fusion:or"

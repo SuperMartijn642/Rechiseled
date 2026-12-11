@@ -1,64 +1,11 @@
 {
   "parent": "rechiseled:block/stairs_top",
   "textures": {
+    "side": "rechiseled:block/andesite_wavy",
     "top": "rechiseled:block/andesite_wavy",
-    "bottom": "rechiseled:block/andesite_wavy",
-    "side": "rechiseled:block/andesite_wavy"
+    "bottom": "rechiseled:block/andesite_wavy"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:andesite_wavy_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:andesite_wavy_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:andesite_wavy_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:andesite_wavy_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "block": "rechiseled:andesite_wavy_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:andesite_wavy_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:andesite_wavy_slab_connecting",
-          "type": "fusion:match_block"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -128,6 +75,59 @@
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:andesite_wavy_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:andesite_wavy_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:andesite_wavy_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:andesite_wavy_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "block": "rechiseled:andesite_wavy_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:andesite_wavy_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:andesite_wavy_slab_connecting",
+          "type": "fusion:match_block"
         }
       ],
       "type": "fusion:or"

@@ -142,6 +142,7 @@ public class RechiseledRegistrationImpl implements RechiseledRegistration {
         handler.addGenerator(cache -> new RegistrationLanguageGenerator(this, cache));
         handler.addGenerator(cache -> new RegistrationLootTableGenerator(this, cache));
         handler.addGenerator(cache -> new RegistrationTagsGenerator(this, cache));
+        handler.addGenerator(cache -> new RegistrationValkyrienSkiesMassGenerator(this, cache));
     }
 
     public String getModid(){

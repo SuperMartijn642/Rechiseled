@@ -1,89 +1,16 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "west": "#side",
+    "down": "rechiseled:block/netherrack_brick_paving",
     "north": "#side",
     "particle": "#side",
     "side": "rechiseled:block/netherrack_brick_paving",
     "up": "rechiseled:block/netherrack_brick_paving",
     "east": "#side",
-    "south": "#side",
-    "west": "#side",
-    "down": "rechiseled:block/netherrack_brick_paving"
+    "south": "#side"
   },
   "connections": {
-    "up": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:netherrack_brick_paving_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:netherrack_brick_paving_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:netherrack_brick_paving_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:netherrack_brick_paving_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "west": "#side",
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:netherrack_brick_paving_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:netherrack_brick_paving_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:netherrack_brick_paving_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:netherrack_brick_paving_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -157,7 +84,80 @@
     },
     "south": "#side",
     "east": "#side",
-    "north": "#side"
+    "north": "#side",
+    "up": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:netherrack_brick_paving_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:netherrack_brick_paving_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:netherrack_brick_paving_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:netherrack_brick_paving_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "west": "#side",
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:netherrack_brick_paving_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:netherrack_brick_paving_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:netherrack_brick_paving_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:netherrack_brick_paving_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"
