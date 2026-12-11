@@ -1,4 +1,4 @@
-// 1.19.2	2026-06-22T15:18:10.3785288	Core Lib Generators
+// 1.19.2	2026-12-12T06:55:56.0454772	Core Lib Generators
 6e360e1b0a77fa58f410338708454a83081843be assets/rechiseled/blockstates/acacia_planks_beams.json
 13ca1be21c1f1d13ceb05a96e2bdf9a33d866cda assets/rechiseled/blockstates/acacia_planks_beams_connecting.json
 ee8b7f04feab790f46f77654f67033bfa1751769 assets/rechiseled/blockstates/acacia_planks_beams_slab.json
@@ -14632,3 +14632,4 @@ e54ce6878717e8e81a57b0b59c2c1996a6d6d959 data/rechiseled/tags/items/stone_stairs
 336040e20b65bce14b53b857680788734460cd9c data/rechiseled/tags/items/warped_planks.json
 b7cbc623338723a3bb139ee63c2cf3133f6d3acf data/rechiseled/tags/items/warped_planks_slabs.json
 a29a53a547502a3deaa6294cdf902db5296805f2 data/rechiseled/tags/items/warped_planks_stairs.json
+a5275db77fc019323078c76865313d5bc49d76a7 data/rechiseled/vs_mass/rechiseled.json
