@@ -55,7 +55,7 @@ public class RechiseledChiselingRecipes {
         // Dark oak planks
         regularSet(DARK_OAK_PLANKS, () -> Items.DARK_OAK_PLANKS, () -> Items.DARK_OAK_STAIRS, () -> Items.DARK_OAK_SLAB);
         // Dark prismarine
-        regularBlockOnly(DARK_PRISMARINE, () -> Items.DARK_PRISMARINE);
+        regularSet(DARK_PRISMARINE, () -> Items.DARK_PRISMARINE, () -> Items.DARK_PRISMARINE_STAIRS, () -> Items.DARK_PRISMARINE_SLAB);
         // Diorite
         regularSet(DIORITE, () -> Items.DIORITE, () -> Items.DIORITE_STAIRS, () -> Items.DIORITE_SLAB);
         // Dirt
