@@ -5,6 +5,7 @@ plugins {
 repositories {
     maven { url "https://maven.shedaniel.me/" } // REI
     maven { url = "https://maven.blamejared.com/" } // JEI
+    maven { url = "https://maven.ladysnake.org/releases" } // Cardinal Components
 }
 
 dependencies {
@@ -14,6 +15,11 @@ dependencies {
     modImplementation "curse.maven:supermartijn642s-config-lib-438332:${config_library_file}"
     // Fusion
     modImplementation "maven.modrinth:fusion-connected-textures:${fusion_version}"
+    // Trinkets Updated
+    modCompileOnly "curse.maven:trinkets-updated-1509777:${trinkets_updated_file}"
+    // Cardinal Components
+    modCompileOnly "org.ladysnake.cardinal-components-api:cardinal-components-base:7.3.0"
+    modCompileOnly "org.ladysnake.cardinal-components-api:cardinal-components-entity:7.3.0"
     // Just Enough Items
     modCompileOnly "mezz.jei:jei-${minecraft_version}-fabric-api:${just_enough_items_version}"
     modRuntimeOnly "mezz.jei:jei-${minecraft_version}-fabric:${just_enough_items_version}"
