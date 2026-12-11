@@ -19,6 +19,7 @@ public class RechiseledStairBlock extends BlockStairs {
 
     public RechiseledStairBlock(boolean connecting, IBlockState parent){
         super(parent);
+        this.setCreativeTab(null);
         this.connecting = connecting;
     }
 
