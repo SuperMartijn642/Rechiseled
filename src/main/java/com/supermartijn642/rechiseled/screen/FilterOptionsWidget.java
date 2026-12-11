@@ -1,5 +1,6 @@
 package com.supermartijn642.rechiseled.screen;
 
+import com.mojang.blaze3d.platform.InputConstants;
 import com.mojang.blaze3d.platform.cursor.CursorType;
 import com.supermartijn642.core.TextComponents;
 import com.supermartijn642.core.gui.CursorTypes;
@@ -59,9 +60,9 @@ public class FilterOptionsWidget extends BaseWidget {
         if(canClickDropdown && hasBeenHandled)
             return true;
         if(!hasBeenHandled && mouseX >= this.x && mouseX < this.x + this.width && mouseY >= this.y && mouseY < this.y + this.height){
-            if(info.button() == 0)
+            if(info.button() == InputConstants.MOUSE_BUTTON_LEFT)
                 this.setExpanded(!this.dropdown.expanded);
-            else if(info.button() == 1)
+            else if(info.button() == InputConstants.MOUSE_BUTTON_RIGHT)
                 this.resetFilters.run();
             hasBeenHandled = true;
             AbstractButtonWidget.playClickSound();
