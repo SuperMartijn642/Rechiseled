@@ -14,6 +14,11 @@ dependencies {
     implementation "curse.maven:supermartijn642s-config-lib-438332:${config_library_file}"
     // Fusion
     implementation "maven.modrinth:fusion-connected-textures:${fusion_version}"
+    // Trinkets Updated
+    compileOnly "curse.maven:trinkets-updated-1509777:${trinkets_updated_file}"
+    // Curios API
+    // (no 26.4 build yet: the 26.3 build only compiles, it can't load on 26.4)
+    compileOnly "curse.maven:curios-309927:${curios_api_file}"
     // Just Enough Items
     compileOnly "mezz.jei:jei-26.2-neoforge-api:${just_enough_items_version}"
 //    runtimeOnly "mezz.jei:jei-26.2-neoforge:${just_enough_items_version}"
