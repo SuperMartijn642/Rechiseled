@@ -70,3 +70,17 @@ type = "required"
 versionRange = "${fusion_dependency}"
 ordering = "NONE"
 side = "CLIENT"
+# Add an optional dependency on Trinkets Updated
+[[dependencies.${ mod_id }]]
+modId = "trinkets_updated"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"
+# Add an optional dependency on Curios API
+[[dependencies.${ mod_id }]]
+modId = "curios"
+type = "optional"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"
