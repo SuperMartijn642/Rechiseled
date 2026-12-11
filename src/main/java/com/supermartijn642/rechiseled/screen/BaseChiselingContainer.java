@@ -140,7 +140,7 @@ public abstract class BaseChiselingContainer extends BaseContainer {
         // Find all space for overflow
         int availableSpace = 0;
         Inventory inventory = this.player.getInventory();
-        for(int index = 0; index < inventory.getContainerSize(); index++){
+        for(int index = 0; index < Inventory.INVENTORY_SIZE; index++){
             ItemStack stack = inventory.getItem(index);
             if(stack.isEmpty() || stack.getItem() == targetItem)
                 availableSpace += Math.max(0, targetItem.getMaxStackSize() - stack.getCount());
