@@ -1,4 +1,4 @@
-// 1.21.8	2026-06-20T17:39:15.5105495	Registration Chiseling Recipe Provider: rechiseled
+// 1.21.8	2026-12-12T07:58:05.3800553	Registration Chiseling Recipe Provider: rechiseled
 50fc7599d860e1fd07da29efed0d07d96124789d data/rechiseled/chiseling_recipes/acacia_planks.json
 7af756f967cfa6974aab23938971242bf5d1d8a6 data/rechiseled/chiseling_recipes/amethyst_block.json
 064ea9c64548d099ae18145bf66a22082993ef16 data/rechiseled/chiseling_recipes/andesite.json
@@ -15,7 +15,7 @@ d32505b18e4d812be16fd4d85a22f7438fecbd72 data/rechiseled/chiseling_recipes/cobbl
 588fcddfbd56e46add817c0cd532de31a5793a7c data/rechiseled/chiseling_recipes/copper_block.json
 f9dca51d6ccfa9600ecd0aa44c72cadc3a1c000e data/rechiseled/chiseling_recipes/crimson_planks.json
 1b964e72fe66544261bdc02862785b4f78e624f0 data/rechiseled/chiseling_recipes/dark_oak_planks.json
-054ddfa9fecae4a7ba10fa9da4b00446fe5a2523 data/rechiseled/chiseling_recipes/dark_prismarine.json
+22fe22e6e31ed1724077c5d824f6a97cf7623517 data/rechiseled/chiseling_recipes/dark_prismarine.json
 8592a0f19d138390e3c1202dee76bb2ea017806d data/rechiseled/chiseling_recipes/diamond_block.json
 5d6209e751fd7df02002bbfc75f8cebf10ce08ab data/rechiseled/chiseling_recipes/diorite.json
 8f92b7a87377d1cb66bbe9315518f7a363f72aa6 data/rechiseled/chiseling_recipes/dirt.json
