@@ -8,6 +8,7 @@ import com.supermartijn642.core.util.Pair;
 import com.supermartijn642.rechiseled.api.chiseling.*;
 import com.supermartijn642.rechiseled.packet.PacketChiselBlocks;
 import com.supermartijn642.rechiseled.screen.ChiselContainer;
+import com.supermartijn642.rechiseled.screen.ChiselLocation;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -66,7 +67,7 @@ public class ChiselItem extends BaseItem {
     @Override
     public ItemUseResult interact(ItemStack stack, Player player, InteractionHand hand, Level level){
         if(!level.isClientSide())
-            CommonUtils.openContainer(new ChiselContainer(player, hand));
+            CommonUtils.openContainer(new ChiselContainer(player, ChiselLocation.hand(hand)));
         return ItemUseResult.success(stack);
     }
 
@@ -75,6 +76,8 @@ public class ChiselItem extends BaseItem {
         ItemStack storedStack = getStoredStack(stack);
         if(!storedStack.isEmpty())
             info.accept(TextComponents.item(storedStack.getItem()).color(ChatFormatting.GRAY).italic().get());
+        if(RechiseledClient.OPEN_CHISEL_KEY != null && !RechiseledClient.OPEN_CHISEL_KEY.isUnbound())
+            info.accept(TextComponents.translation("rechiseled.chisel.keybind", TextComponents.fromTextComponent(RechiseledClient.OPEN_CHISEL_KEY.getTranslatedKeyMessage()).color(ChatFormatting.GOLD).get()).color(ChatFormatting.GRAY).get());
         super.appendItemInformation(stack, level, info, advanced);
     }
 
