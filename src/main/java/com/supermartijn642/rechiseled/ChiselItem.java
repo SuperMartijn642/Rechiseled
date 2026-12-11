@@ -16,6 +16,7 @@ import net.minecraft.block.*;
 import net.minecraft.block.properties.IProperty;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.player.EntityPlayer;
+import net.minecraft.entity.player.EntityPlayerMP;
 import net.minecraft.item.ItemBlock;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
@@ -26,6 +27,7 @@ import net.minecraft.util.text.ITextComponent;
 import net.minecraft.util.text.TextFormatting;
 import net.minecraft.world.IBlockAccess;
 import net.minecraft.world.World;
+import net.minecraftforge.common.ForgeHooks;
 import net.minecraftforge.common.util.Constants;
 
 import javax.annotation.Nullable;
@@ -88,10 +90,23 @@ public class ChiselItem extends BaseItem {
             IBlockState state = level.getBlockState(pos);
             player.playSound(state.getBlock().getSoundType(state, level, pos, player).getHitSound(), 1, 1);
         }else{
-            for(Pair<BlockPos,IBlockState> block : chiselableBlocks)
-                level.setBlockState(block.left(), block.right(), Constants.BlockFlags.DEFAULT);
+            if(ForgeHooks.onLeftClickBlock(player, pos, side, ForgeHooks.rayTraceEyeHitVec(player, 6)).isCanceled())
+                return false;
+            for(Pair<BlockPos,IBlockState> block : chiselableBlocks){
+                if(canChiselBlock(player, level, block.left(), level.getBlockState(block.left())))
+                    level.setBlockState(block.left(), block.right(), Constants.BlockFlags.DEFAULT);
+            }
         }
         return true;
+    }
+
+    private static boolean canChiselBlock(EntityPlayer player, World level, BlockPos pos, IBlockState state){
+        if(player.isSpectator() || !(player instanceof EntityPlayerMP))
+            return false;
+        EntityPlayerMP serverPlayer = (EntityPlayerMP)player;
+        if(serverPlayer.interactionManager.getGameType().hasLimitedInteractions() || !level.isBlockModifiable(player, pos) || !level.getWorldBorder().contains(pos))
+            return false;
+        return ForgeHooks.onBlockBreakEvent(level, serverPlayer.interactionManager.getGameType(), serverPlayer, pos) != -1;
     }
 
     public static List<Pair<BlockPos,IBlockState>> findChiselableBlocks(EntityPlayer player, World level, BlockPos targetedPos, EnumFacing side, ItemStack filter, boolean isShiftDown){
