@@ -8,6 +8,7 @@
     "MinecraftServerMixin",
     "PlayerListMixin",
     "ServerResourcesMixin",
+    "ServerPlayerGameModeMixin",
     "BushBlockMixin"
   ],
   "client": [
