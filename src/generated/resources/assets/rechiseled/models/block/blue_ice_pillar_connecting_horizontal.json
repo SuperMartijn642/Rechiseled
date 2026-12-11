@@ -1,7 +1,6 @@
 {
   "parent": "rechiseled:block/blue_ice_pillar_connecting",
   "connections": {
-    "south": "#all",
     "east": "#all",
     "north": "#all",
     "all": {
@@ -9,7 +8,8 @@
     },
     "up": "#all",
     "west": "#all",
-    "down": "#all"
+    "down": "#all",
+    "south": "#all"
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

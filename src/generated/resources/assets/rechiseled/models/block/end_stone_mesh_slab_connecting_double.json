@@ -1,88 +1,16 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "east": "#side",
-    "south": "#side",
-    "west": "#side",
     "down": "rechiseled:block/end_stone_mesh",
     "north": "#side",
     "particle": "#side",
     "side": "rechiseled:block/end_stone_mesh",
-    "up": "rechiseled:block/end_stone_mesh"
+    "up": "rechiseled:block/end_stone_mesh",
+    "east": "#side",
+    "south": "#side",
+    "west": "#side"
   },
   "connections": {
-    "side": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:end_stone_mesh_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:end_stone_mesh_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:end_stone_mesh_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "predicates": [
-            {
-              "directions": [
-                "top",
-                "top_left",
-                "top_right"
-              ],
-              "type": "fusion:is_direction"
-            },
-            {
-              "block": "rechiseled:end_stone_mesh_slab_connecting",
-              "properties": {
-                "type": [
-                  "bottom"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:and"
-        },
-        {
-          "predicates": [
-            {
-              "directions": [
-                "bottom",
-                "bottom_left",
-                "bottom_right"
-              ],
-              "type": "fusion:is_direction"
-            },
-            {
-              "block": "rechiseled:end_stone_mesh_slab_connecting",
-              "properties": {
-                "type": [
-                  "top"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:and"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "south": "#side",
     "east": "#side",
     "north": "#side",
     "up": {
@@ -157,7 +85,79 @@
         }
       ],
       "type": "fusion:or"
-    }
+    },
+    "side": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:end_stone_mesh_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:end_stone_mesh_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:end_stone_mesh_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "predicates": [
+            {
+              "directions": [
+                "top",
+                "top_left",
+                "top_right"
+              ],
+              "type": "fusion:is_direction"
+            },
+            {
+              "block": "rechiseled:end_stone_mesh_slab_connecting",
+              "properties": {
+                "type": [
+                  "bottom"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:and"
+        },
+        {
+          "predicates": [
+            {
+              "directions": [
+                "bottom",
+                "bottom_left",
+                "bottom_right"
+              ],
+              "type": "fusion:is_direction"
+            },
+            {
+              "block": "rechiseled:end_stone_mesh_slab_connecting",
+              "properties": {
+                "type": [
+                  "top"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "south": "#side"
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"
