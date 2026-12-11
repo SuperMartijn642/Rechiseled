@@ -2,7 +2,6 @@ package com.supermartijn642.rechiseled.screen;
 
 import com.supermartijn642.rechiseled.ChiselItem;
 import com.supermartijn642.rechiseled.Rechiseled;
-import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 
@@ -11,30 +10,32 @@ import net.minecraft.world.item.ItemStack;
  */
 public class ChiselContainer extends BaseChiselingContainer {
 
-    public final InteractionHand hand;
+    public final ChiselLocation location;
 
-    public ChiselContainer(Player player, InteractionHand hand){
+    public ChiselContainer(Player player, ChiselLocation location){
         super(Rechiseled.chisel_container, player);
-        this.hand = hand;
+        this.location = location;
         super.findRecipe();
     }
 
     @Override
     public ItemStack getCurrentStack(){
-        ItemStack chisel = this.player.getItemInHand(this.hand);
+        if(this.location == null) // Ledger accesses slot contents immediately when added, so the 'location' won't have been set yet
+            return ItemStack.EMPTY;
+        ItemStack chisel = this.location.get(this.player);
         return chisel.getItem() == Rechiseled.chisel ? ChiselItem.getStoredStack(chisel) : ItemStack.EMPTY;
     }
 
     @Override
     public void setCurrentStack(ItemStack stack){
-        ItemStack chisel = this.player.getItemInHand(this.hand);
+        ItemStack chisel = this.location.get(this.player);
         if(chisel.getItem() == Rechiseled.chisel)
             ChiselItem.setStoredStack(chisel, stack);
     }
 
     @Override
     public boolean shouldBeClosed(){
-        ItemStack chisel = this.player.getItemInHand(this.hand);
+        ItemStack chisel = this.location.get(this.player);
         return chisel.getItem() != Rechiseled.chisel;
     }
 }
