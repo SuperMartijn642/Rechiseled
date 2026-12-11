@@ -12,18 +12,22 @@ import com.supermartijn642.rechiseled.api.blocks.RechiseledBlockType;
 import com.supermartijn642.rechiseled.api.registration.RechiseledRegistration;
 import com.supermartijn642.rechiseled.chiseling.ChiselingRecipeDatapackPlugin;
 import com.supermartijn642.rechiseled.chiseling.PacketUpdateChiselingRecipes;
+import com.supermartijn642.rechiseled.compat.curios.CuriosApiIntegration;
 import com.supermartijn642.rechiseled.data.*;
 import com.supermartijn642.rechiseled.packet.PacketChiselAll;
 import com.supermartijn642.rechiseled.packet.PacketChiselBlocks;
+import com.supermartijn642.rechiseled.packet.PacketOpenChisel;
 import com.supermartijn642.rechiseled.packet.PacketSelectEntry;
 import com.supermartijn642.rechiseled.screen.ChiselContainer;
+import com.supermartijn642.rechiseled.screen.ChiselLocation;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.util.Hand;
 import net.minecraft.util.ResourceLocation;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.event.lifecycle.InterModEnqueueEvent;
 import net.minecraftforge.fml.event.server.FMLServerAboutToStartEvent;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
@@ -73,8 +77,13 @@ public class Rechiseled {
         CHANNEL.registerMessage(PacketChiselAll.class, PacketChiselAll::new, PacketDirection.CLIENT_TO_SERVER, true);
         CHANNEL.registerMessage(PacketUpdateChiselingRecipes.class, PacketUpdateChiselingRecipes::new, PacketDirection.SERVER_TO_CLIENT, false);
         CHANNEL.registerMessage(PacketChiselBlocks.class, PacketChiselBlocks::new, PacketDirection.CLIENT_TO_SERVER, true);
+        CHANNEL.registerMessage(PacketOpenChisel.class, PacketOpenChisel::new, PacketDirection.CLIENT_TO_SERVER, true);
 
         MinecraftForge.EVENT_BUS.addListener((Consumer<FMLServerAboutToStartEvent>)e -> e.getServer().getResources().registerReloadListener(ChiselingRecipeDatapackPlugin.INSTANCE));
+
+        // Register the belt slot type for Curios
+        if(CommonUtils.isModLoaded("curios"))
+            FMLJavaModLoadingContext.get().getModEventBus().addListener((Consumer<InterModEnqueueEvent>)e -> CuriosApiIntegration.registerSlot());
 
         register();
         if(CommonUtils.getEnvironmentSide().isClient())
@@ -89,7 +98,7 @@ public class Rechiseled {
         // Chisel item
         handler.registerItem("chisel", ChiselItem::new);
         // Container type
-        handler.registerMenuType("chisel_container", BaseContainerType.create((container, buffer) -> buffer.writeBoolean(container.hand == Hand.MAIN_HAND), ((player, buffer) -> new ChiselContainer(player, buffer.readBoolean() ? Hand.MAIN_HAND : Hand.OFF_HAND))));
+        handler.registerMenuType("chisel_container", BaseContainerType.create((container, buffer) -> container.location.write(buffer), ((player, buffer) -> new ChiselContainer(player, ChiselLocation.read(buffer)))));
     }
 
     private static void registerGenerators(){

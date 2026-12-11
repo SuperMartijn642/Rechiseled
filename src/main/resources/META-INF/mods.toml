@@ -66,3 +66,10 @@ description='''${mod_description}'''
     versionRange="${fusion_dependency}"
     ordering="NONE"
     side="CLIENT"
+# Add an optional dependency on Curios
+[[dependencies.${mod_id}]]
+    modId="curios"
+    mandatory=false
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"
