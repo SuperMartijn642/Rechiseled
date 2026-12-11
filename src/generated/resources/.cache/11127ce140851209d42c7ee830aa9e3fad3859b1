@@ -1,4 +1,4 @@
-// 1.21.11	2026-06-20T16:31:36.7142718	Core Lib Generators
+// 1.21.11	2026-12-12T08:34:41.1715601	Core Lib Generators
 2d4b8b5c659f75b1c92280f5ee8869ced4b4e7e9 assets/minecraft/atlases/blocks.json
 ac3f53650fb47acfd46b3d388545b4ff8b7bb2c9 assets/minecraft/atlases/gui.json
 6e360e1b0a77fa58f410338708454a83081843be assets/rechiseled/blockstates/acacia_planks_beams.json
@@ -16035,3 +16035,4 @@ e54ce6878717e8e81a57b0b59c2c1996a6d6d959 data/rechiseled/tags/item/stone_stairs.
 336040e20b65bce14b53b857680788734460cd9c data/rechiseled/tags/item/warped_planks.json
 b7cbc623338723a3bb139ee63c2cf3133f6d3acf data/rechiseled/tags/item/warped_planks_slabs.json
 a29a53a547502a3deaa6294cdf902db5296805f2 data/rechiseled/tags/item/warped_planks_stairs.json
+ab9cb42667cc3570854966be2ef2e62380d7ad43 data/rechiseled/vs_mass/rechiseled.json
