@@ -10,14 +10,19 @@ import com.supermartijn642.core.util.Pair;
 import com.supermartijn642.rechiseled.api.chiseling.*;
 import com.supermartijn642.rechiseled.packet.PacketChiselBlocks;
 import com.supermartijn642.rechiseled.screen.ChiselContainer;
+import net.fabricmc.fabric.api.event.player.AttackBlockCallback;
+import net.fabricmc.fabric.api.event.player.PlayerBlockBreakEvents;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.component.DataComponentPatch;
 import net.minecraft.core.component.DataComponentType;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.protocol.game.ClientboundBlockUpdatePacket;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.util.ExtraCodecs;
 import net.minecraft.world.InteractionHand;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionResultHolder;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.BlockItem;
@@ -93,8 +98,24 @@ public class ChiselItem extends BaseItem {
             Rechiseled.CHANNEL.sendToServer(new PacketChiselBlocks(pos, side, isShift));
             player.playSound(level.getBlockState(pos).getSoundType().getHitSound());
         }else{
-            for(Pair<BlockPos,BlockState> block : chiselableBlocks)
-                level.setBlock(block.left(), block.right(), Block.UPDATE_ALL);
+            if(AttackBlockCallback.EVENT.invoker().interact(player, level, InteractionHand.MAIN_HAND, pos, side) != InteractionResult.PASS)
+                return false;
+            for(Pair<BlockPos,BlockState> block : chiselableBlocks){
+                if(canChiselBlock(player, level, block.left(), level.getBlockState(block.left())))
+                    level.setBlock(block.left(), block.right(), Block.UPDATE_ALL);
+            }
+        }
+        return true;
+    }
+
+    private static boolean canChiselBlock(Player player, Level level, BlockPos pos, BlockState state){
+        if(player.isSpectator() || !player.mayBuild())
+            return false;
+        if(!level.mayInteract(player, pos) || !level.getWorldBorder().isWithinBounds(pos))
+            return false;
+        if(!PlayerBlockBreakEvents.BEFORE.invoker().beforeBlockBreak(level, player, pos, state, level.getBlockEntity(pos))){
+            ((ServerPlayer)player).connection.send(new ClientboundBlockUpdatePacket(pos, state));
+            return false;
         }
         return true;
     }
