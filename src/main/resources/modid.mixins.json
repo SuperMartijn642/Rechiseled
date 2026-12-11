@@ -6,6 +6,7 @@
   "refmap": "${mod_id}.mixins.refmap.json",
   "mixins": [
     "MinecraftServerMixin",
+    "PlayerInteractionManagerMixin",
     "PlayerListMixin"
   ],
   "client": [
