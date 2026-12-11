@@ -1,15 +1,53 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/quartz_block_rows",
+    "north": "rechiseled:block/quartz_block_rows",
+    "up": "rechiseled:block/quartz_block_rows",
     "west": "rechiseled:block/quartz_block_rows",
     "particle": "rechiseled:block/quartz_block_rows",
     "down": "rechiseled:block/quartz_block_rows",
-    "south": "rechiseled:block/quartz_block_rows",
-    "east": "rechiseled:block/quartz_block_rows",
-    "north": "rechiseled:block/quartz_block_rows",
-    "up": "rechiseled:block/quartz_block_rows"
+    "south": "rechiseled:block/quartz_block_rows"
   },
   "connections": {
+    "east": "#side",
+    "north": "#side",
+    "up": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:quartz_block_rows_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:quartz_block_rows_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:quartz_block_rows_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:quartz_block_rows_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "west": "#side",
     "down": {
       "predicates": [
@@ -118,45 +156,7 @@
       ],
       "type": "fusion:or"
     },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side",
-    "up": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:quartz_block_rows_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:quartz_block_rows_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:quartz_block_rows_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:quartz_block_rows_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    }
+    "south": "#side"
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

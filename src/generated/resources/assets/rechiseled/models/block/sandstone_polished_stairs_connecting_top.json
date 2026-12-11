@@ -1,64 +1,11 @@
 {
   "parent": "rechiseled:block/stairs_top",
   "textures": {
+    "side": "rechiseled:block/sandstone_polished",
     "top": "rechiseled:block/sandstone_polished",
-    "bottom": "rechiseled:block/sandstone_polished",
-    "side": "rechiseled:block/sandstone_polished"
+    "bottom": "rechiseled:block/sandstone_polished"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:sandstone_polished_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:sandstone_polished_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:sandstone_polished_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:sandstone_polished_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "block": "rechiseled:sandstone_polished_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:sandstone_polished_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:sandstone_polished_slab_connecting",
-          "type": "fusion:match_block"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -128,6 +75,59 @@
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:sandstone_polished_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:sandstone_polished_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:sandstone_polished_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:sandstone_polished_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "block": "rechiseled:sandstone_polished_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:sandstone_polished_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:sandstone_polished_slab_connecting",
+          "type": "fusion:match_block"
         }
       ],
       "type": "fusion:or"

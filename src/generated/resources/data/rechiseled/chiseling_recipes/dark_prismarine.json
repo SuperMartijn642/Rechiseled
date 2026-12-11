@@ -2,7 +2,12 @@
   "type": "rechiseled:chiseling",
   "overwrite": false,
   "entries": [
-    "minecraft:dark_prismarine",
+    {
+      "block": "minecraft:dark_prismarine",
+      "stairs": "minecraft:dark_prismarine_stairs",
+      "slab": "minecraft:dark_prismarine_slab",
+      "slab_worth": 0.5
+    },
     {
       "block": "rechiseled:dark_prismarine_beams",
       "stairs": "rechiseled:dark_prismarine_beams_stairs",

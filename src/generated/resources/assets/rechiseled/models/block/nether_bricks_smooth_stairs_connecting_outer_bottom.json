@@ -1,64 +1,11 @@
 {
   "parent": "minecraft:block/outer_stairs",
   "textures": {
+    "side": "rechiseled:block/nether_bricks_smooth",
     "top": "rechiseled:block/nether_bricks_smooth",
-    "bottom": "rechiseled:block/nether_bricks_smooth",
-    "side": "rechiseled:block/nether_bricks_smooth"
+    "bottom": "rechiseled:block/nether_bricks_smooth"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "block": "rechiseled:nether_bricks_smooth_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:nether_bricks_smooth_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:nether_bricks_smooth_slab_connecting",
-          "type": "fusion:match_block"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:nether_bricks_smooth_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:nether_bricks_smooth_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:nether_bricks_smooth_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:nether_bricks_smooth_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -128,6 +75,59 @@
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "block": "rechiseled:nether_bricks_smooth_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:nether_bricks_smooth_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:nether_bricks_smooth_slab_connecting",
+          "type": "fusion:match_block"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:nether_bricks_smooth_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:nether_bricks_smooth_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:nether_bricks_smooth_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:nether_bricks_smooth_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

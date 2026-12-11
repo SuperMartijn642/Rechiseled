@@ -1,64 +1,11 @@
 {
   "parent": "minecraft:block/outer_stairs",
   "textures": {
+    "side": "rechiseled:block/crimson_planks_pattern",
     "top": "rechiseled:block/crimson_planks_pattern",
-    "bottom": "rechiseled:block/crimson_planks_pattern",
-    "side": "rechiseled:block/crimson_planks_pattern"
+    "bottom": "rechiseled:block/crimson_planks_pattern"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "block": "rechiseled:crimson_planks_pattern_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:crimson_planks_pattern_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:crimson_planks_pattern_slab_connecting",
-          "type": "fusion:match_block"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:crimson_planks_pattern_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:crimson_planks_pattern_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:crimson_planks_pattern_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:crimson_planks_pattern_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -128,6 +75,59 @@
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "block": "rechiseled:crimson_planks_pattern_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:crimson_planks_pattern_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:crimson_planks_pattern_slab_connecting",
+          "type": "fusion:match_block"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:crimson_planks_pattern_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:crimson_planks_pattern_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:crimson_planks_pattern_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:crimson_planks_pattern_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
