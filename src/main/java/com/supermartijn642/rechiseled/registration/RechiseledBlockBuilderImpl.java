@@ -11,6 +11,7 @@ import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringPillarBlock;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.WeatheringCopper;
 
 import java.util.HashSet;
@@ -102,8 +103,12 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
                 return new RechiseledWeatheringPillarBlock(this.weatherState, connecting, properties);
             throw new IllegalStateException("Weathering is not supported for specification: " + specification);
         }
-        if(specification == BlockSpecification.BASIC)
-            return new RechiseledBlock(connecting, properties);
+        if(specification == BlockSpecification.BASIC){
+            RechiseledBlock block = new RechiseledBlock(connecting, properties);
+            // Chiseled obsidian can be used as a nether portal frame
+            block.setPortalFrame(this.getMiningTagsBlock() == Blocks.OBSIDIAN);
+            return block;
+        }
         if(specification == BlockSpecification.PILLAR)
             return new RechiseledPillarBlock(connecting, properties);
         if(specification == BlockSpecification.GLASS)
@@ -278,14 +283,20 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     @Override
     public RechiseledBlockBuilder blockTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsBlockTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsBlockTags.add(identifier);
+        else
+            this.noStairsSlabsBlockTags.add(identifier);
         return this.blockTag(identifier);
     }
 
     @Override
     public RechiseledBlockBuilder itemTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsItemTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsItemTags.add(identifier);
+        else
+            this.noStairsSlabsItemTags.add(identifier);
         return this.itemTag(identifier);
     }
 
