@@ -41,14 +41,14 @@ public class ChiselingRecipeManagerImpl implements ChiselingRecipeManager {
     @Override
     public List<ChiselingRecipe> getAllRecipes(){
         if(this.recipes == null)
-            throw new IllegalStateException("Recipes can only be queried when in a game!");
+            throw new IllegalStateException("Chiseling recipes were never loaded! Another mod probably replaced or cancelled 'ServerResources#loadResources'!");
         return this.recipes;
     }
 
     @Override
     public @Nullable ChiselingRecipe getRecipeForItem(ItemLike item){
         if(this.recipes == null)
-            throw new IllegalStateException("Recipes can only be queried when in a game!");
+            throw new IllegalStateException("Chiseling recipes were never loaded! Another mod probably replaced or cancelled 'ServerResources#loadResources'!");
         for(ChiselingRecipe recipe : this.recipes){
             if(recipe.contains(item))
                 return recipe;
@@ -168,6 +168,14 @@ public class ChiselingRecipeManagerImpl implements ChiselingRecipeManager {
         Rechiseled.LOGGER.info("Loaded {} chiseling recipes", mergedRecipes.size());
         // Update recipes
         SERVER.updateRecipes(mergedRecipes);
+    }
+
+    public static void ensureRecipesLoaded(){
+        if(SERVER.recipes != null)
+            return;
+
+        Rechiseled.LOGGER.error("Chiseling recipes were not loaded when the server resources finished loading! Another mod likely replaced or cancelled 'ServerResources#loadResources'. Loading chiseling recipes now instead!");
+        loadRecipes();
     }
 
     private static List<ChiselingRecipe> mergeRecipes(List<MutableChiselingRecipe> recipes){
