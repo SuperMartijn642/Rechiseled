@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "rechiseled:block/exposed_copper_block_pillar_end",
+    "down": "rechiseled:block/exposed_copper_block_pillar_end",
+    "north": "rechiseled:block/exposed_copper_block_pillar_side",
+    "east": "rechiseled:block/exposed_copper_block_pillar_side",
+    "south": "rechiseled:block/exposed_copper_block_pillar_side",
+    "west": "rechiseled:block/exposed_copper_block_pillar_side",
+    "particle": "rechiseled:block/exposed_copper_block_pillar_side"
+  }
+}
