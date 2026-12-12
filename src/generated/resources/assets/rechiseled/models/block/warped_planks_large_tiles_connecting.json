@@ -1,17 +1,15 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "east": "rechiseled:block/warped_planks_large_tiles",
-    "north": "rechiseled:block/warped_planks_large_tiles",
     "up": "rechiseled:block/warped_planks_large_tiles",
-    "west": "rechiseled:block/warped_planks_large_tiles",
-    "particle": "rechiseled:block/warped_planks_large_tiles",
+    "north": "rechiseled:block/warped_planks_large_tiles",
+    "east": "rechiseled:block/warped_planks_large_tiles",
+    "south": "rechiseled:block/warped_planks_large_tiles",
     "down": "rechiseled:block/warped_planks_large_tiles",
-    "south": "rechiseled:block/warped_planks_large_tiles"
+    "particle": "rechiseled:block/warped_planks_large_tiles",
+    "west": "rechiseled:block/warped_planks_large_tiles"
   },
   "connections": {
-    "east": "#side",
-    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -48,43 +46,9 @@
       ],
       "type": "fusion:or"
     },
-    "west": "#side",
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:warped_planks_large_tiles_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:warped_planks_large_tiles_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:warped_planks_large_tiles_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:warped_planks_large_tiles_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
+    "north": "#side",
+    "east": "#side",
+    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -156,7 +120,43 @@
       ],
       "type": "fusion:or"
     },
-    "south": "#side"
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:warped_planks_large_tiles_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:warped_planks_large_tiles_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:warped_planks_large_tiles_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:warped_planks_large_tiles_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "west": "#side"
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

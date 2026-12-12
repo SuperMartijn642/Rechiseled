@@ -2,17 +2,15 @@
   "parent": "minecraft:block/cube",
   "textures": {
     "down": "rechiseled:block/redstone_block_pillar_end",
-    "north": "#side",
-    "particle": "#side",
-    "side": "rechiseled:block/redstone_block_pillar_side",
-    "up": "rechiseled:block/redstone_block_pillar_end",
-    "east": "#side",
+    "west": "#side",
     "south": "#side",
-    "west": "#side"
+    "east": "#side",
+    "up": "rechiseled:block/redstone_block_pillar_end",
+    "side": "rechiseled:block/redstone_block_pillar_side",
+    "particle": "#side",
+    "north": "#side"
   },
   "connections": {
-    "east": "#side",
-    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -54,48 +52,9 @@
       ],
       "type": "fusion:or"
     },
-    "west": "#side",
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:redstone_block_pillar_connecting",
-              "properties": {
-                "axis": [
-                  "y"
-                ]
-              },
-              "type": "fusion:match_state"
-            },
-            {
-              "block": "rechiseled:redstone_block_pillar_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:redstone_block_pillar_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:redstone_block_pillar_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
+    "north": "#side",
+    "east": "#side",
+    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -172,7 +131,48 @@
       ],
       "type": "fusion:or"
     },
-    "south": "#side"
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:redstone_block_pillar_connecting",
+              "properties": {
+                "axis": [
+                  "y"
+                ]
+              },
+              "type": "fusion:match_state"
+            },
+            {
+              "block": "rechiseled:redstone_block_pillar_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:redstone_block_pillar_stairs_connecting",
+          "type": "fusion:match_block"
+        },
+        {
+          "block": "rechiseled:redstone_block_pillar_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "west": "#side"
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"
