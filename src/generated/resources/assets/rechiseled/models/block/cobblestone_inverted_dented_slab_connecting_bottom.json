@@ -9,8 +9,13 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:cobblestone_inverted_dented_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:cobblestone_inverted_dented_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -24,8 +29,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobblestone_inverted_dented_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobblestone_inverted_dented_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
@@ -94,8 +104,13 @@
                   "type": "fusion:or",
                   "predicates": [
                     {
-                      "type": "fusion:match_block",
-                      "block": "rechiseled:cobblestone_inverted_dented_connecting"
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:cobblestone_inverted_dented_connecting"
+                        }
+                      ]
                     },
                     {
                       "type": "fusion:match_state",
@@ -118,8 +133,13 @@
                   }
                 },
                 {
-                  "type": "fusion:match_block",
-                  "block": "rechiseled:cobblestone_inverted_dented_stairs_connecting"
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:cobblestone_inverted_dented_stairs_connecting"
+                    }
+                  ]
                 }
               ]
             }

@@ -19,11 +19,13 @@ import com.supermartijn642.rechiseled.packet.PacketSelectEntry;
 import com.supermartijn642.rechiseled.screen.ChiselContainer;
 import com.supermartijn642.rechiseled.screen.ChiselLocation;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.registry.OxidizableBlocksRegistry;
 import net.fabricmc.fabric.api.resource.ResourceManagerHelper;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Block;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -80,6 +82,38 @@ public class Rechiseled implements ModInitializer {
         registerGenerators();
         RechiseledBlocks.init();
         RechiseledChiselingRecipes.init();
+
+        // Register the oxidation and waxing pairs of the copper blocks
+        RegistrationHandler.get(MODID).registerBlockCallback(helper -> {
+            for(RechiseledBlockType[] types : RechiseledBlocks.COPPER_BLOCK_TYPES){
+                for(int stage = 0; stage < 3; stage++)
+                    registerCopperPairs(types[stage], types[stage + 1], false);
+                for(int stage = 0; stage < 4; stage++)
+                    registerCopperPairs(types[stage], types[stage + 4], true);
+            }
+        });
+    }
+
+    private static void registerCopperPairs(RechiseledBlockType from, RechiseledBlockType to, boolean waxing){
+        if(from.hasRegularVariant())
+            registerCopperPair(from.getRegularBlock(), to.getRegularBlock(), waxing);
+        if(from.hasConnectingVariant())
+            registerCopperPair(from.getConnectingBlock(), to.getConnectingBlock(), waxing);
+        if(from.hasRegularStairs())
+            registerCopperPair(from.getRegularStairs(), to.getRegularStairs(), waxing);
+        if(from.hasConnectingStairs())
+            registerCopperPair(from.getConnectingStairs(), to.getConnectingStairs(), waxing);
+        if(from.hasRegularSlab())
+            registerCopperPair(from.getRegularSlab(), to.getRegularSlab(), waxing);
+        if(from.hasConnectingSlab())
+            registerCopperPair(from.getConnectingSlab(), to.getConnectingSlab(), waxing);
+    }
+
+    private static void registerCopperPair(Block from, Block to, boolean waxing){
+        if(waxing)
+            OxidizableBlocksRegistry.registerWaxableBlockPair(from, to);
+        else
+            OxidizableBlocksRegistry.registerOxidizableBlockPair(from, to);
     }
 
     public static void register(){
@@ -95,6 +129,7 @@ public class Rechiseled implements ModInitializer {
     private static void registerGenerators(){
         GeneratorRegistrationHandler handler = GeneratorRegistrationHandler.get(MODID);
         handler.addProvider(RechiseledTextureProvider::new);
+        handler.addProvider(RechiseledCopperTextureProvider::new);
         handler.addGenerator(RechiseledItemModelGenerator::new);
         handler.addGenerator(RechiseledLanguageGenerator::new);
         handler.addGenerator(RechiseledRecipeGenerator::new);
