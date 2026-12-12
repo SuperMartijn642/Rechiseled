@@ -2,7 +2,10 @@ package com.supermartijn642.rechiseled.data;
 
 import com.supermartijn642.core.generator.RecipeGenerator;
 import com.supermartijn642.core.generator.ResourceCache;
+import com.supermartijn642.core.registry.Registries;
 import com.supermartijn642.rechiseled.Rechiseled;
+import com.supermartijn642.rechiseled.RechiseledBlocks;
+import net.minecraft.world.item.Items;
 import net.minecraftforge.common.Tags;
 
 /**
@@ -22,5 +25,12 @@ public class RechiseledRecipeGenerator extends RecipeGenerator {
             .input('A', Tags.Items.INGOTS_IRON)
             .input('B', Tags.Items.RODS_WOODEN)
             .unlockedBy(Tags.Items.INGOTS_IRON);
+
+        // Waxed copper blocks
+        RechiseledBlocks.forEachCopperWaxingPair((block, waxed) -> this.shapeless(Registries.ITEMS.getIdentifier(waxed.asItem()).withSuffix("_from_honeycomb"), waxed)
+            .input(block)
+            .input(Items.HONEYCOMB)
+            .unlockedBy(Items.HONEYCOMB)
+        );
     }
 }

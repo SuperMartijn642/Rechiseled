@@ -1,0 +1,34 @@
+{
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "functions": [
+        {
+          "conditions": [
+            {
+              "block": "rechiseled:waxed_exposed_copper_block_circles_slab",
+              "properties": {
+                "type": "double"
+              },
+              "condition": "minecraft:block_state_property"
+            }
+          ],
+          "count": 2.0,
+          "add": false,
+          "function": "minecraft:set_count"
+        }
+      ],
+      "entries": [
+        {
+          "name": "rechiseled:waxed_exposed_copper_block_circles_slab",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}
