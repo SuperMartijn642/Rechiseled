@@ -269,14 +269,20 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     @Override
     public RechiseledBlockBuilder blockTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsBlockTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsBlockTags.add(identifier);
+        else
+            this.noStairsSlabsBlockTags.add(identifier);
         return this.blockTag(identifier);
     }
 
     @Override
     public RechiseledBlockBuilder itemTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsItemTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsItemTags.add(identifier);
+        else
+            this.noStairsSlabsItemTags.add(identifier);
         return this.itemTag(identifier);
     }
 
