@@ -54,6 +54,13 @@ public class RechiseledChiselingRecipes {
         regularSet(COBBLESTONE, () -> Items.MOSSY_COBBLESTONE, () -> Items.MOSSY_COBBLESTONE_STAIRS, () -> Items.MOSSY_COBBLESTONE_SLAB);
         // Copper block
         regularBlockOnly(COPPER_BLOCK, () -> Items.COPPER_BLOCK);
+        regularBlockOnly(EXPOSED_COPPER_BLOCK, () -> Items.EXPOSED_COPPER);
+        regularBlockOnly(WEATHERED_COPPER_BLOCK, () -> Items.WEATHERED_COPPER);
+        regularBlockOnly(OXIDIZED_COPPER_BLOCK, () -> Items.OXIDIZED_COPPER);
+        regularBlockOnly(WAXED_COPPER_BLOCK, () -> Items.WAXED_COPPER_BLOCK);
+        regularBlockOnly(WAXED_EXPOSED_COPPER_BLOCK, () -> Items.WAXED_EXPOSED_COPPER);
+        regularBlockOnly(WAXED_WEATHERED_COPPER_BLOCK, () -> Items.WAXED_WEATHERED_COPPER);
+        regularBlockOnly(WAXED_OXIDIZED_COPPER_BLOCK, () -> Items.WAXED_OXIDIZED_COPPER);
         // Crimson planks
         regularSet(CRIMSON_PLANKS, () -> Items.CRIMSON_PLANKS, () -> Items.CRIMSON_STAIRS, () -> Items.CRIMSON_SLAB);
         // Dark oak planks

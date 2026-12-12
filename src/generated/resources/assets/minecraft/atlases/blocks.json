@@ -98,6 +98,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_gears"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/lapis_block_polished"
     },
     {
@@ -250,6 +254,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_pillar_end"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/crimson_planks_mosaic"
     },
     {
@@ -335,6 +343,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/crimson_planks_squares"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_pillar_side"
     },
     {
       "type": "minecraft:single",
@@ -442,6 +454,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_pillar_end"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/cobbled_deepslate_beams"
     },
     {
@@ -487,6 +503,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/end_stone_tiles"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_shafts"
     },
     {
       "type": "minecraft:single",
@@ -543,6 +563,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/copper_block_pillar_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_pillar_side"
     },
     {
       "type": "minecraft:single",
@@ -619,6 +643,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/blackstone_tiles"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_lines"
     },
     {
       "type": "minecraft:single",
@@ -706,6 +734,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_pattern"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/copper_block_polished"
     },
     {
@@ -763,6 +795,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/blue_ice_cracked"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_cone"
     },
     {
       "type": "minecraft:single",
@@ -882,6 +918,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_circles"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/lapis_block_pillar_side"
     },
     {
@@ -970,6 +1010,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_bars"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/stone_rotated_bricks"
     },
     {
@@ -994,6 +1038,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_small_bricks"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/lapis_block_scales"
     },
     {
@@ -1015,6 +1063,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/cobblestone_polished"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_bars"
     },
     {
       "type": "minecraft:single",
@@ -1106,6 +1158,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_small_bricks"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/amethyst_block_pillar_end"
     },
     {
@@ -1119,6 +1175,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/acacia_planks_woven"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_pillar_side"
     },
     {
       "type": "minecraft:single",
@@ -1155,6 +1215,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/birch_planks_pattern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_polished"
     },
     {
       "type": "minecraft:single",
@@ -1266,6 +1330,14 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_lines"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_cone"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/prismarine_bricks_brick_pattern"
     },
     {
@@ -1295,6 +1367,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/crimson_planks_pattern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_polished"
     },
     {
       "type": "minecraft:single",
@@ -1510,6 +1586,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_lines"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/birch_planks_wavy"
     },
     {
@@ -1523,6 +1603,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/glowstone_tiles"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_shafts"
     },
     {
       "type": "minecraft:single",
@@ -1558,11 +1642,11 @@
     },
     {
       "type": "minecraft:single",
-      "resource": "rechiseled:block/bone_block_smooth"
+      "resource": "rechiseled:block/copper_block_bars"
     },
     {
       "type": "minecraft:single",
-      "resource": "rechiseled:block/copper_block_bars"
+      "resource": "rechiseled:block/bone_block_smooth"
     },
     {
       "type": "minecraft:single",
@@ -1614,6 +1698,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_gears"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/emerald_block_striped"
     },
     {
@@ -1650,6 +1738,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_shafts"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/cherry_planks_small_bricks"
     },
     {
@@ -1682,6 +1774,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_smooth"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/emerald_block_patterned"
     },
     {
@@ -1695,6 +1791,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/redstone_block_crushed"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_pattern"
     },
     {
       "type": "minecraft:single",
@@ -1798,6 +1898,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_smooth"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/iron_block_reinforced"
     },
     {
@@ -1815,6 +1919,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/amethyst_block_bricks"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_small_bricks"
     },
     {
       "type": "minecraft:single",
@@ -1967,6 +2075,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/jungle_planks_brick_paving"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_polished"
     },
     {
       "type": "minecraft:single",
@@ -2206,6 +2318,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_bars"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/prismarine_bricks_brick_paving"
     },
     {
@@ -2230,6 +2346,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_gears"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/cobblestone_large_squares"
     },
     {
@@ -2247,6 +2367,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/oak_planks_wavy"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/weathered_copper_block_circles"
     },
     {
       "type": "minecraft:single",
@@ -2302,6 +2426,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_pillar_end"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/bamboo_planks_rotated_bricks"
     },
     {
@@ -2323,6 +2451,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/quartz_block_pattern"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_circles"
     },
     {
       "type": "minecraft:single",
@@ -2510,6 +2642,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_pattern"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/pale_oak_planks_diagonal_tiles"
     },
     {
@@ -2606,6 +2742,10 @@
     },
     {
       "type": "minecraft:single",
+      "resource": "rechiseled:block/oxidized_copper_block_smooth"
+    },
+    {
+      "type": "minecraft:single",
       "resource": "rechiseled:block/crimson_planks_diagonal_tiles"
     },
     {
@@ -2615,6 +2755,10 @@
     {
       "type": "minecraft:single",
       "resource": "rechiseled:block/gold_block_striped"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "rechiseled:block/exposed_copper_block_cone"
     },
     {
       "type": "minecraft:single",
