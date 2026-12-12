@@ -15,6 +15,7 @@ import com.supermartijn642.rechiseled.api.blocks.BlockSpecification;
 import com.supermartijn642.rechiseled.blocks.RechiseledPillarBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledSlabBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledStairBlock;
+import com.supermartijn642.rechiseled.registration.RechiseledBlockBuilderImpl;
 import com.supermartijn642.rechiseled.registration.RechiseledRegistrationImpl;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
 import net.minecraft.core.Direction;
@@ -23,6 +24,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.properties.Half;
 import net.minecraft.world.level.block.state.properties.SlabType;
 
+import java.util.ArrayList;
 import java.util.List;
 
 /**
@@ -50,20 +52,31 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                     Block stairs = hasStairs ? builder.getStairs().getConnectingBlock() : null;
                     boolean hasSlab = builder.hasSlabs() && builder.getSlabs().hasConnectingVariant();
                     Block slab = builder.hasSlabs() && builder.getSlabs().hasConnectingVariant() ? builder.getSlabs().getConnectingBlock() : null;
+                    // Get the blocks, stairs, and slabs this block connects to
+                    List<Block> blocks = new ArrayList<>(), stairsGroup = new ArrayList<>(), slabsGroup = new ArrayList<>();
+                    for(RechiseledBlockBuilderImpl member : builder.getConnectionGroup()){
+                        if(!member.hasConnectingVariant())
+                            continue;
+                        blocks.add(member.getConnectingBlock());
+                        if(member.hasStairs() && member.getStairs().hasConnectingVariant())
+                            stairsGroup.add(member.getStairs().getConnectingBlock());
+                        if(member.hasSlabs() && member.getSlabs().hasConnectingVariant())
+                            slabsGroup.add(member.getSlabs().getConnectingBlock());
+                    }
                     // Add models
                     BlockModelType modelType = builder.getModelType() == null ? builder.getSpecification().getDefaultModelType() : builder.getModelType();
-                    String texture = builder.getIdentifier();
-                    this.addBlockModel(modelType, block, stairs, slab, texture);
+                    String texture = builder.getTexture();
+                    this.addBlockModel(modelType, block, blocks, stairsGroup, slabsGroup, texture);
                     if(hasStairs)
-                        this.addStairsModels(modelType, block, stairs, slab, texture, builder.getSpecification());
+                        this.addStairsModels(modelType, stairs, blocks, stairsGroup, slabsGroup, texture, builder.getSpecification());
                     if(hasSlab)
-                        this.addSlabModels(modelType, block, stairs, slab, texture);
+                        this.addSlabModels(modelType, slab, blocks, stairsGroup, slabsGroup, texture);
                 }
             }
         );
     }
 
-    private void addBlockModel(BlockModelType modelType, Block block, Block stairs, Block slab, String texturePath){
+    private void addBlockModel(BlockModelType modelType, Block block, List<Block> blocks, List<Block> stairs, List<Block> slabs, String texturePath){
         ResourceLocation identifier = Registries.BLOCKS.getIdentifier(block);
         ResourceLocation texture = identifier.withPath("block/" + texturePath);
 
@@ -106,9 +119,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .connections("east", "side")
                 .connections("south", "side")
                 .connections("west", "side")
-                .connections("side", blockConnectionsSide(block, stairs, slab))
-                .connections("up", blockConnectionsTop(block, stairs, slab))
-                .connections("down", blockConnectionsBottom(block, stairs, slab))
+                .connections("side", blockConnectionsSide(blocks, stairs, slabs))
+                .connections("up", blockConnectionsTop(blocks, stairs, slabs))
+                .connections("down", blockConnectionsBottom(blocks, stairs, slabs))
                 .build()
         ));
 
@@ -130,8 +143,8 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         }
     }
 
-    private void addStairsModels(BlockModelType modelType, Block block, Block stairs, Block slab, String texturePath, BlockSpecification specification){
-        ResourceLocation identifier = Registries.BLOCKS.getIdentifier(stairs);
+    private void addStairsModels(BlockModelType modelType, Block stairsBlock, List<Block> blocks, List<Block> stairs, List<Block> slabs, String texturePath, BlockSpecification specification){
+        ResourceLocation identifier = Registries.BLOCKS.getIdentifier(stairsBlock);
         ResourceLocation texture = identifier.withPath("block/" + texturePath);
 
         // Get textures
@@ -157,9 +170,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", bottomStairConnectionsBottom(block, stairs, slab))
-                .connections("side", bottomStairConnectionsSide(block, stairs, slab))
-                .connections("top", bottomStairConnectionsTop(block, stairs, slab))
+                .connections("bottom", bottomStairConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", bottomStairConnectionsSide(blocks, stairs, slabs))
+                .connections("top", bottomStairConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
         parent = specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR ?
@@ -171,9 +184,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", bottomStairConnectionsBottom(block, stairs, slab))
-                .connections("side", bottomStairConnectionsSide(block, stairs, slab))
-                .connections("top", bottomStairConnectionsTop(block, stairs, slab))
+                .connections("bottom", bottomStairConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", bottomStairConnectionsSide(blocks, stairs, slabs))
+                .connections("top", bottomStairConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
         parent = specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR ?
@@ -185,9 +198,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", bottomStairConnectionsBottom(block, stairs, slab))
-                .connections("side", bottomStairConnectionsSide(block, stairs, slab))
-                .connections("top", bottomStairConnectionsTop(block, stairs, slab))
+                .connections("bottom", bottomStairConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", bottomStairConnectionsSide(blocks, stairs, slabs))
+                .connections("top", bottomStairConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
         parent = specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR ?
@@ -199,9 +212,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", topStairConnectionsBottom(block, stairs, slab))
-                .connections("side", topStairConnectionsSide(block, stairs, slab))
-                .connections("top", topStairConnectionsTop(block, stairs, slab))
+                .connections("bottom", topStairConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", topStairConnectionsSide(blocks, stairs, slabs))
+                .connections("top", topStairConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
         parent = specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR ?
@@ -213,9 +226,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", topStairConnectionsBottom(block, stairs, slab))
-                .connections("side", topStairConnectionsSide(block, stairs, slab))
-                .connections("top", topStairConnectionsTop(block, stairs, slab))
+                .connections("bottom", topStairConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", topStairConnectionsSide(blocks, stairs, slabs))
+                .connections("top", topStairConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
         parent = specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR ?
@@ -227,15 +240,15 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", topStairConnectionsBottom(block, stairs, slab))
-                .connections("side", topStairConnectionsSide(block, stairs, slab))
-                .connections("top", topStairConnectionsTop(block, stairs, slab))
+                .connections("bottom", topStairConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", topStairConnectionsSide(blocks, stairs, slabs))
+                .connections("top", topStairConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
     }
 
-    private void addSlabModels(BlockModelType modelType, Block block, Block stairs, Block slab, String texturePath){
-        ResourceLocation identifier = Registries.BLOCKS.getIdentifier(slab);
+    private void addSlabModels(BlockModelType modelType, Block slabBlock, List<Block> blocks, List<Block> stairs, List<Block> slabs, String texturePath){
+        ResourceLocation identifier = Registries.BLOCKS.getIdentifier(slabBlock);
         ResourceLocation texture = identifier.withPath("block/" + texturePath);
 
         // Get textures
@@ -268,9 +281,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .connections("east", "side")
                 .connections("south", "side")
                 .connections("west", "side")
-                .connections("side", blockConnectionsSide(block, stairs, slab))
-                .connections("up", blockConnectionsTop(block, stairs, slab))
-                .connections("down", blockConnectionsBottom(block, stairs, slab))
+                .connections("side", blockConnectionsSide(blocks, stairs, slabs))
+                .connections("up", blockConnectionsTop(blocks, stairs, slabs))
+                .connections("down", blockConnectionsBottom(blocks, stairs, slabs))
                 .build()
         ));
         this.addModel(modelIdentifier.withSuffix("_bottom"), ModelInstance.of(
@@ -280,9 +293,9 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", bottomSlabConnectionsBottom(block, stairs, slab))
-                .connections("side", bottomSlabConnectionsSide(block, stairs, slab))
-                .connections("top", bottomSlabConnectionsTop(block, stairs, slab))
+                .connections("bottom", bottomSlabConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", bottomSlabConnectionsSide(blocks, stairs, slabs))
+                .connections("top", bottomSlabConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
         this.addModel(modelIdentifier.withSuffix("_top"), ModelInstance.of(
@@ -292,56 +305,63 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
                 .material("bottom", bottom)
                 .material("side", side)
                 .material("top", top)
-                .connections("bottom", topSlabConnectionsBottom(block, stairs, slab))
-                .connections("side", topSlabConnectionsSide(block, stairs, slab))
-                .connections("top", topSlabConnectionsTop(block, stairs, slab))
+                .connections("bottom", topSlabConnectionsBottom(blocks, stairs, slabs))
+                .connections("side", topSlabConnectionsSide(blocks, stairs, slabs))
+                .connections("top", topSlabConnectionsTop(blocks, stairs, slabs))
                 .build()
         ));
     }
 
-    private static ConnectionPredicate isBlock(Block block){
-        if(block.getStateDefinition().getProperties().contains(RechiseledPillarBlock.AXIS_PROPERTY))
-            //noinspection unchecked,SuspiciousNameCombination
-            return DefaultConnectionPredicates.matchState(List.of(block), Pair.of(RechiseledPillarBlock.AXIS_PROPERTY, Direction.Axis.Y));
-        return DefaultConnectionPredicates.matchBlock(block);
+    private static ConnectionPredicate matchAnyBlock(List<Block> blocks){
+        ConnectionPredicate[] predicates = new ConnectionPredicate[blocks.size()];
+        for(int i = 0; i < predicates.length; i++)
+            predicates[i] = DefaultConnectionPredicates.matchBlock(blocks.get(i));
+        return DefaultConnectionPredicates.or(predicates);
     }
 
-    private static ConnectionPredicate isFullBlock(Block block, Block slab){
-        if(slab == null)
+    private static ConnectionPredicate isBlock(List<Block> block){
+        if(block.get(0).getStateDefinition().getProperties().contains(RechiseledPillarBlock.AXIS_PROPERTY))
+            //noinspection unchecked,SuspiciousNameCombination
+            return DefaultConnectionPredicates.matchState(block, Pair.of(RechiseledPillarBlock.AXIS_PROPERTY, Direction.Axis.Y));
+        return matchAnyBlock(block);
+    }
+
+    private static ConnectionPredicate isFullBlock(List<Block> block, List<Block> slab){
+        if(slab.isEmpty())
             return isBlock(block);
         //noinspection unchecked
-        return isBlock(block).or(DefaultConnectionPredicates.matchState(List.of(slab), Pair.of(RechiseledSlabBlock.TYPE, SlabType.DOUBLE)));
+        return isBlock(block).or(DefaultConnectionPredicates.matchState(slab, Pair.of(RechiseledSlabBlock.TYPE, SlabType.DOUBLE)));
     }
 
-    private static ConnectionPredicate isStairs(Block stairs){
-        return stairs == null ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchBlock(stairs);
+    private static ConnectionPredicate isStairs(List<Block> stairs){
+        return stairs.isEmpty() ? DefaultConnectionPredicates.or() : matchAnyBlock(stairs);
     }
 
-    private static ConnectionPredicate isTopStairs(Block stairs){
+    private static ConnectionPredicate isTopStairs(List<Block> stairs){
         //noinspection unchecked,SuspiciousNameCombination
-        return stairs == null ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(List.of(stairs), Pair.of(RechiseledStairBlock.HALF, Half.TOP));
+        return stairs.isEmpty() ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(stairs, Pair.of(RechiseledStairBlock.HALF, Half.TOP));
     }
 
-    private static ConnectionPredicate isBottomStairs(Block stairs){
+    private static ConnectionPredicate isBottomStairs(List<Block> stairs){
         //noinspection unchecked,SuspiciousNameCombination
-        return stairs == null ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(List.of(stairs), Pair.of(RechiseledStairBlock.HALF, Half.BOTTOM));
+        return stairs.isEmpty() ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(stairs, Pair.of(RechiseledStairBlock.HALF, Half.BOTTOM));
     }
 
-    private static ConnectionPredicate isSlab(Block slab){
-        return slab == null ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchBlock(slab);
+    private static ConnectionPredicate isSlab(List<Block> slab){
+        return slab.isEmpty() ? DefaultConnectionPredicates.or() : matchAnyBlock(slab);
     }
 
-    private static ConnectionPredicate isTopSlab(Block slab){
+    private static ConnectionPredicate isTopSlab(List<Block> slab){
         //noinspection unchecked,SuspiciousNameCombination
-        return slab == null ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(List.of(slab), Pair.of(RechiseledSlabBlock.TYPE, SlabType.TOP));
+        return slab.isEmpty() ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(slab, Pair.of(RechiseledSlabBlock.TYPE, SlabType.TOP));
     }
 
-    private static ConnectionPredicate isBottomSlab(Block slab){
+    private static ConnectionPredicate isBottomSlab(List<Block> slab){
         //noinspection unchecked,SuspiciousNameCombination
-        return slab == null ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(List.of(slab), Pair.of(RechiseledSlabBlock.TYPE, SlabType.BOTTOM));
+        return slab.isEmpty() ? DefaultConnectionPredicates.or() : DefaultConnectionPredicates.matchState(slab, Pair.of(RechiseledSlabBlock.TYPE, SlabType.BOTTOM));
     }
 
-    private static ConnectionPredicate blockConnectionsSide(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate blockConnectionsSide(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isFullBlock(block, slab),
             isStairs(stairs),
@@ -352,7 +372,7 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate blockConnectionsTop(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate blockConnectionsTop(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isFullBlock(block, slab),
             isStairs(stairs),
@@ -360,7 +380,7 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate blockConnectionsBottom(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate blockConnectionsBottom(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isFullBlock(block, slab),
             isStairs(stairs),
@@ -368,7 +388,7 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate bottomSlabConnectionsSide(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate bottomSlabConnectionsSide(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             DefaultConnectionPredicates.isDirection(ConnectionDirection.LEFT, ConnectionDirection.RIGHT)
                 .and(isBottomSlab(slab).or(isBottomStairs(stairs))),
@@ -377,18 +397,18 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate bottomSlabConnectionsTop(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate bottomSlabConnectionsTop(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isBottomSlab(slab),
             isBottomStairs(stairs)
         );
     }
 
-    private static ConnectionPredicate bottomSlabConnectionsBottom(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate bottomSlabConnectionsBottom(List<Block> block, List<Block> stairs, List<Block> slab){
         return blockConnectionsBottom(block, stairs, slab);
     }
 
-    private static ConnectionPredicate topSlabConnectionsSide(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate topSlabConnectionsSide(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             DefaultConnectionPredicates.isDirection(ConnectionDirection.LEFT, ConnectionDirection.RIGHT)
                 .and(isTopSlab(slab).or(isTopStairs(stairs))),
@@ -397,18 +417,18 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate topSlabConnectionsTop(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate topSlabConnectionsTop(List<Block> block, List<Block> stairs, List<Block> slab){
         return blockConnectionsTop(block, stairs, slab);
     }
 
-    private static ConnectionPredicate topSlabConnectionsBottom(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate topSlabConnectionsBottom(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isTopSlab(slab),
             isTopStairs(stairs)
         );
     }
 
-    private static ConnectionPredicate bottomStairConnectionsSide(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate bottomStairConnectionsSide(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isFullBlock(block, slab),
             isStairs(stairs),
@@ -419,7 +439,7 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate bottomStairConnectionsTop(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate bottomStairConnectionsTop(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isBlock(block),
             isStairs(stairs),
@@ -427,11 +447,11 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate bottomStairConnectionsBottom(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate bottomStairConnectionsBottom(List<Block> block, List<Block> stairs, List<Block> slab){
         return blockConnectionsBottom(block, stairs, slab);
     }
 
-    private static ConnectionPredicate topStairConnectionsSide(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate topStairConnectionsSide(List<Block> block, List<Block> stairs, List<Block> slab){
         return DefaultConnectionPredicates.or(
             isFullBlock(block, slab),
             isStairs(stairs),
@@ -442,11 +462,11 @@ public class RegistrationFusionModelProvider extends FusionModelProvider {
         );
     }
 
-    private static ConnectionPredicate topStairConnectionsTop(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate topStairConnectionsTop(List<Block> block, List<Block> stairs, List<Block> slab){
         return blockConnectionsTop(block, stairs, slab);
     }
 
-    private static ConnectionPredicate topStairConnectionsBottom(Block block, Block stairs, Block slab){
+    private static ConnectionPredicate topStairConnectionsBottom(List<Block> block, List<Block> stairs, List<Block> slab){
         return bottomStairConnectionsTop(block, stairs, slab);
     }
 

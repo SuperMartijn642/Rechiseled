@@ -5,6 +5,7 @@ import com.supermartijn642.rechiseled.api.blocks.BlockSpecification;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledStairsBuilder;
 import com.supermartijn642.rechiseled.blocks.RechiseledGlassStairBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledStairBlock;
+import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringStairBlock;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -13,14 +14,19 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
  * Created 11/01/2026 by SuperMartijn642
  */
 public class RechiseledStairsBuilderImpl extends RechiseledCommonBlockBuilderImpl<RechiseledStairsBuilder> implements RechiseledStairsBuilder {
+    private final RechiseledBlockBuilderImpl parentBuilder;
+
     RechiseledStairsBuilderImpl(RechiseledBlockBuilderImpl parent){
         super(parent, "_stairs", " Stairs");
+        this.parentBuilder = parent;
     }
 
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, ResourceLocation identifier){
         //noinspection deprecation
         BlockBehaviour.Properties vanillaProperties = properties.toUnderlying();
+        if(this.parentBuilder.getWeatherState() != null && (specification == BlockSpecification.BASIC || specification == BlockSpecification.PILLAR))
+            return new RechiseledWeatheringStairBlock(this.parentBuilder.getWeatherState(), connecting, parent.defaultBlockState(), vanillaProperties);
         if(specification == BlockSpecification.BASIC || specification == BlockSpecification.PILLAR)
             return new RechiseledStairBlock(connecting, parent.defaultBlockState(), vanillaProperties);
         if(specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR)
