@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "display": {
+    "icon": {
+      "id": "rechiseled:waxed_copper_block_smooth_stairs"
+    },
+    "title": {
+      "translate": "rechiseled.advancement.recipes/misc/waxed_copper_block_smooth_stairs_from_honeycomb.title"
+    },
+    "description": {
+      "translate": "rechiseled.advancement.recipes/misc/waxed_copper_block_smooth_stairs_from_honeycomb.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "rechiseled:waxed_copper_block_smooth_stairs_from_honeycomb"
+      }
+    },
+    "recipe_condition": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:honeycomb"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "recipe_condition"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "rechiseled:waxed_copper_block_smooth_stairs_from_honeycomb"
+    ]
+  }
+}
