@@ -15,12 +15,22 @@
           }
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobbled_deepslate_pillar_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobbled_deepslate_pillar_stairs_connecting"
+            }
+          ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobbled_deepslate_pillar_slab_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobbled_deepslate_pillar_slab_connecting"
+            }
+          ]
         }
       ]
     },
@@ -51,8 +61,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobbled_deepslate_pillar_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobbled_deepslate_pillar_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:and",
@@ -129,8 +144,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobbled_deepslate_pillar_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobbled_deepslate_pillar_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",

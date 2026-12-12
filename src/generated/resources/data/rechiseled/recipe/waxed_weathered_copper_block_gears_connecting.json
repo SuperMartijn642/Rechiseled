@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "rechiseled:weathered_copper_block_gears_connecting",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "rechiseled:waxed_weathered_copper_block_gears_connecting"
+  }
+}

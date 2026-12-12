@@ -3,14 +3,13 @@ package com.supermartijn642.rechiseled.registration;
 import com.supermartijn642.core.block.BlockProperties;
 import com.supermartijn642.core.registry.RegistrationHandler;
 import com.supermartijn642.rechiseled.api.blocks.*;
-import com.supermartijn642.rechiseled.blocks.RechiseledBlock;
-import com.supermartijn642.rechiseled.blocks.RechiseledGlassBlock;
-import com.supermartijn642.rechiseled.blocks.RechiseledGlassPillarBlock;
-import com.supermartijn642.rechiseled.blocks.RechiseledPillarBlock;
+import com.supermartijn642.rechiseled.blocks.*;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.WeatheringCopper;
 
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
@@ -26,6 +25,10 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     private Identifier recipe;
     private BlockModelType modelType;
     private final Set<Identifier> stairsSlabsBlockTags = new HashSet<>(), stairsSlabsItemTags = new HashSet<>();
+    private WeatheringCopper.WeatherState weatherState;
+    private boolean waxed;
+    private String texture;
+    private List<RechiseledBlockBuilderImpl> connectionGroup;
 
     public RechiseledBlockBuilderImpl(RechiseledRegistrationImpl registration, String identifier){
         super(registration, identifier);
@@ -59,12 +62,54 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
         return this.modelType;
     }
 
+    public WeatheringCopper.WeatherState getWeatherState(){
+        return this.weatherState;
+    }
+
+    public boolean isWaxed(){
+        return this.waxed;
+    }
+
+    public String getTexture(){
+        return this.texture == null ? this.identifier : this.texture;
+    }
+
+    public List<RechiseledBlockBuilderImpl> getConnectionGroup(){
+        return this.connectionGroup == null ? List.of(this) : this.connectionGroup;
+    }
+
+    public void setWeatherState(WeatheringCopper.WeatherState weatherState){
+        this.checkMutable();
+        this.weatherState = weatherState;
+    }
+
+    public void setWaxed(boolean waxed){
+        this.checkMutable();
+        this.waxed = waxed;
+    }
+
+    public void setTexture(String texture){
+        this.checkMutable();
+        this.texture = texture;
+    }
+
+    public void setConnectionGroup(List<RechiseledBlockBuilderImpl> connectionGroup){
+        this.checkMutable();
+        this.connectionGroup = connectionGroup;
+    }
+
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, Identifier identifier){
-        if(specification == BlockSpecification.BASIC)
-            return new RechiseledBlock(connecting, properties);
-        if(specification == BlockSpecification.PILLAR)
-            return new RechiseledPillarBlock(connecting, properties);
+        if(specification == BlockSpecification.BASIC){
+            if(this.weatherState != null)
+                return new RechiseledWeatheringBlock(this.weatherState, connecting, properties);
+            return this.waxed ? new RechiseledWaxedBlock(connecting, properties) : new RechiseledBlock(connecting, properties);
+        }
+        if(specification == BlockSpecification.PILLAR){
+            if(this.weatherState != null)
+                return new RechiseledWeatheringPillarBlock(this.weatherState, connecting, properties);
+            return this.waxed ? new RechiseledWaxedPillarBlock(connecting, properties) : new RechiseledPillarBlock(connecting, properties);
+        }
         if(specification == BlockSpecification.GLASS)
             return new RechiseledGlassBlock(connecting, properties);
         if(specification == BlockSpecification.GLASS_PILLAR)
