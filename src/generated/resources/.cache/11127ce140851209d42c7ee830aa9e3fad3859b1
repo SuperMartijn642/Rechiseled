@@ -1,4 +1,4 @@
-// 1.21.3	2026-06-20T16:00:37.6522803	Core Lib Generators
+// 1.21.3	2026-12-13T07:40:37.1638831	Core Lib Generators
 ac556c3e7813227e003c41bb6f20e34b6f32aeba assets/minecraft/atlases/blocks.json
 6e360e1b0a77fa58f410338708454a83081843be assets/rechiseled/blockstates/acacia_planks_beams.json
 13ca1be21c1f1d13ceb05a96e2bdf9a33d866cda assets/rechiseled/blockstates/acacia_planks_beams_connecting.json
@@ -3627,7 +3627,7 @@ abf46f0dd9dfd7544ffbe0834bb47eb91bf667a1 assets/rechiseled/blockstates/warped_pl
 05a23439fda4dbbef2b6b16bc62b4be450d557ca assets/rechiseled/blockstates/warped_planks_woven_slab_connecting.json
 81b952671dd88b1d906d4cdfbab2802565e1121c assets/rechiseled/blockstates/warped_planks_woven_stairs.json
 06ea6512d12865e45f18ccd0bd12821061499143 assets/rechiseled/blockstates/warped_planks_woven_stairs_connecting.json
-cd4a3a2fde87d9308ddd9e876bc738b2b530576d assets/rechiseled/lang/en_us.json
+6fa7940661453cf5523af5d9b5c188d6cdaa223e assets/rechiseled/lang/en_us.json
 ac8da272523d91cbc378bae85432c3616305ef70 assets/rechiseled/models/block/acacia_planks_beams.json
 f33c62c6b431aac492d71fe2310b626069a47c07 assets/rechiseled/models/block/acacia_planks_beams_slab_bottom.json
 ac8da272523d91cbc378bae85432c3616305ef70 assets/rechiseled/models/block/acacia_planks_beams_slab_double.json
@@ -15561,3 +15561,4 @@ e54ce6878717e8e81a57b0b59c2c1996a6d6d959 data/rechiseled/tags/item/stone_stairs.
 336040e20b65bce14b53b857680788734460cd9c data/rechiseled/tags/item/warped_planks.json
 b7cbc623338723a3bb139ee63c2cf3133f6d3acf data/rechiseled/tags/item/warped_planks_slabs.json
 a29a53a547502a3deaa6294cdf902db5296805f2 data/rechiseled/tags/item/warped_planks_stairs.json
+ab9cb42667cc3570854966be2ef2e62380d7ad43 data/rechiseled/vs_mass/rechiseled.json
