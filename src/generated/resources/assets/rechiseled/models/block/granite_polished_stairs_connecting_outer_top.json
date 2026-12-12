@@ -6,16 +6,31 @@
       "type": "fusion:or",
       "predicates": [
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:granite_polished_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:granite_polished_connecting"
+            }
+          ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:granite_polished_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:granite_polished_stairs_connecting"
+            }
+          ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:granite_polished_slab_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:granite_polished_slab_connecting"
+            }
+          ]
         }
       ]
     },
@@ -26,8 +41,13 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:granite_polished_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:granite_polished_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -41,8 +61,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:granite_polished_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:granite_polished_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:and",
@@ -99,8 +124,13 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:granite_polished_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:granite_polished_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -114,8 +144,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:granite_polished_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:granite_polished_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
