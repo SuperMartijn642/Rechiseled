@@ -5,6 +5,7 @@ import com.supermartijn642.rechiseled.api.blocks.BlockSpecification;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledSlabBuilder;
 import com.supermartijn642.rechiseled.blocks.RechiseledGlassSlabBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledSlabBlock;
+import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringSlabBlock;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -13,8 +14,11 @@ import net.minecraft.world.level.block.state.BlockBehaviour;
  * Created 11/01/2026 by SuperMartijn642
  */
 public class RechiseledSlabBuilderImpl extends RechiseledCommonBlockBuilderImpl<RechiseledSlabBuilder> implements RechiseledSlabBuilder {
+    private final RechiseledBlockBuilderImpl parentBuilder;
+
     RechiseledSlabBuilderImpl(RechiseledBlockBuilderImpl parent){
         super(parent, "_slab", " Slab");
+        this.parentBuilder = parent;
     }
 
     @Override
@@ -22,7 +26,7 @@ public class RechiseledSlabBuilderImpl extends RechiseledCommonBlockBuilderImpl<
         //noinspection deprecation
         BlockBehaviour.Properties vanillaProperties = properties.toUnderlying();
         if(specification == BlockSpecification.BASIC || specification == BlockSpecification.PILLAR)
-            return new RechiseledSlabBlock(connecting, vanillaProperties);
+            return this.parentBuilder.weatherState == null ? new RechiseledSlabBlock(connecting, vanillaProperties) : new RechiseledWeatheringSlabBlock(this.parentBuilder.weatherState, connecting, vanillaProperties);
         if(specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR)
             return new RechiseledGlassSlabBlock(connecting, vanillaProperties);
         throw new IllegalStateException("Unknown specification: " + specification);

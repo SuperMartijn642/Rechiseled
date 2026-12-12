@@ -3,14 +3,13 @@ package com.supermartijn642.rechiseled.registration;
 import com.supermartijn642.core.block.BlockProperties;
 import com.supermartijn642.core.registry.RegistrationHandler;
 import com.supermartijn642.rechiseled.api.blocks.*;
-import com.supermartijn642.rechiseled.blocks.RechiseledBlock;
-import com.supermartijn642.rechiseled.blocks.RechiseledGlassBlock;
-import com.supermartijn642.rechiseled.blocks.RechiseledGlassPillarBlock;
-import com.supermartijn642.rechiseled.blocks.RechiseledPillarBlock;
+import com.supermartijn642.rechiseled.blocks.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.WeatheringCopper;
 
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
@@ -26,9 +25,35 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     private ResourceLocation recipe;
     private BlockModelType modelType;
     private final Set<ResourceLocation> stairsSlabsBlockTags = new HashSet<>(), stairsSlabsItemTags = new HashSet<>();
+    WeatheringCopper.WeatherState weatherState;
+    String texture = this.identifier;
+    List<RechiseledBlockBuilderImpl> connectionGroup = List.of(this);
 
     public RechiseledBlockBuilderImpl(RechiseledRegistrationImpl registration, String identifier){
         super(registration, identifier);
+    }
+
+    public void setWeatherState(WeatheringCopper.WeatherState weatherState){
+        this.checkMutable();
+        this.weatherState = weatherState;
+    }
+
+    public String getTexture(){
+        return this.texture;
+    }
+
+    public void setTexture(String texture){
+        this.checkMutable();
+        this.texture = texture;
+    }
+
+    public List<RechiseledBlockBuilderImpl> getConnectionGroup(){
+        return this.connectionGroup;
+    }
+
+    public void setConnectionGroup(List<RechiseledBlockBuilderImpl> connectionGroup){
+        this.checkMutable();
+        this.connectionGroup = connectionGroup;
     }
 
     public boolean hasStairs(){
@@ -62,9 +87,9 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, ResourceLocation identifier){
         if(specification == BlockSpecification.BASIC)
-            return new RechiseledBlock(connecting, properties);
+            return this.weatherState == null ? new RechiseledBlock(connecting, properties) : new RechiseledWeatheringBlock(this.weatherState, connecting, properties);
         if(specification == BlockSpecification.PILLAR)
-            return new RechiseledPillarBlock(connecting, properties);
+            return this.weatherState == null ? new RechiseledPillarBlock(connecting, properties) : new RechiseledWeatheringPillarBlock(this.weatherState, connecting, properties);
         if(specification == BlockSpecification.GLASS)
             return new RechiseledGlassBlock(connecting, properties);
         if(specification == BlockSpecification.GLASS_PILLAR)
