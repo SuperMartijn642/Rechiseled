@@ -32,6 +32,7 @@ public final class BaseChiselingRecipes {
     public static final ResourceLocation DIRT = location("dirt");
     public static final ResourceLocation EMERALD_BLOCK = location("emerald_block");
     public static final ResourceLocation END_STONE = location("end_stone");
+    public static final ResourceLocation EXPOSED_COPPER_BLOCK = location("exposed_copper_block");
     public static final ResourceLocation GLOWSTONE = location("glowstone");
     public static final ResourceLocation GOLD_BLOCK = location("gold_block");
     public static final ResourceLocation GRANITE = location("granite");
@@ -44,6 +45,7 @@ public final class BaseChiselingRecipes {
     public static final ResourceLocation NETHERITE_BLOCK = location("netherite_block");
     public static final ResourceLocation OAK_PLANKS = location("oak_planks");
     public static final ResourceLocation OBSIDIAN = location("obsidian");
+    public static final ResourceLocation OXIDIZED_COPPER_BLOCK = location("oxidized_copper_block");
     public static final ResourceLocation PALE_OAK_PLANKS = location("pale_oak_planks");
     public static final ResourceLocation PRISMARINE_BRICKS = location("prismarine_bricks");
     public static final ResourceLocation PURPUR_BLOCK = location("purpur_block");
@@ -55,6 +57,11 @@ public final class BaseChiselingRecipes {
     public static final ResourceLocation SPRUCE_PLANKS = location("spruce_planks");
     public static final ResourceLocation STONE = location("stone");
     public static final ResourceLocation WARPED_PLANKS = location("warped_planks");
+    public static final ResourceLocation WAXED_COPPER_BLOCK = location("waxed_copper_block");
+    public static final ResourceLocation WAXED_EXPOSED_COPPER_BLOCK = location("waxed_exposed_copper_block");
+    public static final ResourceLocation WAXED_OXIDIZED_COPPER_BLOCK = location("waxed_oxidized_copper_block");
+    public static final ResourceLocation WAXED_WEATHERED_COPPER_BLOCK = location("waxed_weathered_copper_block");
+    public static final ResourceLocation WEATHERED_COPPER_BLOCK = location("weathered_copper_block");
 
     private static ResourceLocation location(String name){
         return Rechiseled.identifier(name);
