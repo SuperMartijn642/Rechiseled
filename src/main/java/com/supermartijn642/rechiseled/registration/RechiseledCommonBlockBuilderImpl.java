@@ -37,6 +37,7 @@ public abstract class RechiseledCommonBlockBuilderImpl<T extends RechiseledCommo
     private Supplier<Block> customRegularVariant, customConnectingVariant;
     private Set<CreativeModeTab> itemGroups;
     private final Set<Identifier> blockTags = new HashSet<>(), itemTags = new HashSet<>();
+    protected final Set<Identifier> noStairsSlabsBlockTags = new HashSet<>(), noStairsSlabsItemTags = new HashSet<>();
     private Supplier<Block> miningTagsFromBlock;
     private String translation;
     private boolean completed;
@@ -110,8 +111,16 @@ public abstract class RechiseledCommonBlockBuilderImpl<T extends RechiseledCommo
             this.customConnectingVariant = null;
         if(this.itemGroups == null)
             this.itemGroups = this.parent.itemGroups;
-        this.blockTags.addAll(this.parent.blockTags);
-        this.itemTags.addAll(this.parent.itemTags);
+        if(this.parent != this){
+            for(Identifier tag : this.parent.blockTags){
+                if(!this.parent.noStairsSlabsBlockTags.contains(tag))
+                    this.blockTags.add(tag);
+            }
+            for(Identifier tag : this.parent.itemTags){
+                if(!this.parent.noStairsSlabsItemTags.contains(tag))
+                    this.itemTags.add(tag);
+            }
+        }
         if(this.miningTagsFromBlock == null)
             this.miningTagsFromBlock = this.parent.miningTagsFromBlock;
         if(this.translation == null && this.parent.translation != null)
