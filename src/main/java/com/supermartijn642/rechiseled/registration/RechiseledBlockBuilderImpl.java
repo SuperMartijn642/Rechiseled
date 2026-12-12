@@ -61,15 +61,19 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
 
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, ResourceLocation identifier){
+        RechiseledBlock block;
         if(specification == BlockSpecification.BASIC)
-            return new RechiseledBlock(connecting, properties);
-        if(specification == BlockSpecification.PILLAR)
-            return new RechiseledPillarBlock(connecting, properties);
-        if(specification == BlockSpecification.GLASS)
-            return new RechiseledGlassBlock(connecting, properties);
-        if(specification == BlockSpecification.GLASS_PILLAR)
-            return new RechiseledGlassPillarBlock(connecting, properties);
-        throw new IllegalStateException("Unknown specification: " + specification);
+            block = new RechiseledBlock(connecting, properties);
+        else if(specification == BlockSpecification.PILLAR)
+            block = new RechiseledPillarBlock(connecting, properties);
+        else if(specification == BlockSpecification.GLASS)
+            block = new RechiseledGlassBlock(connecting, properties);
+        else if(specification == BlockSpecification.GLASS_PILLAR)
+            block = new RechiseledGlassPillarBlock(connecting, properties);
+        else
+            throw new IllegalStateException("Unknown specification: " + specification);
+        block.sourceBlock = this::getMiningTagsBlock;
+        return block;
     }
 
     @Override
@@ -237,14 +241,20 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     @Override
     public RechiseledBlockBuilder blockTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsBlockTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsBlockTags.add(identifier);
+        else
+            this.noStairsSlabsBlockTags.add(identifier);
         return this.blockTag(identifier);
     }
 
     @Override
     public RechiseledBlockBuilder itemTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsItemTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsItemTags.add(identifier);
+        else
+            this.noStairsSlabsItemTags.add(identifier);
         return this.itemTag(identifier);
     }
 
