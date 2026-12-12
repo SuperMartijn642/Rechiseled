@@ -88,8 +88,13 @@
                   "type": "fusion:match_state"
                 },
                 {
-                  "block": "rechiseled:netherite_block_pillar_stairs_connecting",
-                  "type": "fusion:match_block"
+                  "predicates": [
+                    {
+                      "block": "rechiseled:netherite_block_pillar_stairs_connecting",
+                      "type": "fusion:match_block"
+                    }
+                  ],
+                  "type": "fusion:or"
                 }
               ],
               "type": "fusion:or"
@@ -149,8 +154,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:netherite_block_pillar_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:netherite_block_pillar_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "block": "rechiseled:netherite_block_pillar_slab_connecting",

@@ -58,8 +58,13 @@
                 {
                   "predicates": [
                     {
-                      "block": "rechiseled:jungle_planks_diagonal_stripes_connecting",
-                      "type": "fusion:match_block"
+                      "predicates": [
+                        {
+                          "block": "rechiseled:jungle_planks_diagonal_stripes_connecting",
+                          "type": "fusion:match_block"
+                        }
+                      ],
+                      "type": "fusion:or"
                     },
                     {
                       "block": "rechiseled:jungle_planks_diagonal_stripes_slab_connecting",
@@ -83,8 +88,13 @@
                   "type": "fusion:match_state"
                 },
                 {
-                  "block": "rechiseled:jungle_planks_diagonal_stripes_stairs_connecting",
-                  "type": "fusion:match_block"
+                  "predicates": [
+                    {
+                      "block": "rechiseled:jungle_planks_diagonal_stripes_stairs_connecting",
+                      "type": "fusion:match_block"
+                    }
+                  ],
+                  "type": "fusion:or"
                 }
               ],
               "type": "fusion:or"
@@ -100,8 +110,13 @@
         {
           "predicates": [
             {
-              "block": "rechiseled:jungle_planks_diagonal_stripes_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:jungle_planks_diagonal_stripes_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:jungle_planks_diagonal_stripes_slab_connecting",
@@ -116,8 +131,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:jungle_planks_diagonal_stripes_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:jungle_planks_diagonal_stripes_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "block": "rechiseled:jungle_planks_diagonal_stripes_slab_connecting",

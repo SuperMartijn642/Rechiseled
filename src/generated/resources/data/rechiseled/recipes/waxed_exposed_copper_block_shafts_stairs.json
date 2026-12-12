@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "rechiseled:exposed_copper_block_shafts_stairs"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "result": {
+    "item": "rechiseled:waxed_exposed_copper_block_shafts_stairs"
+  }
+}

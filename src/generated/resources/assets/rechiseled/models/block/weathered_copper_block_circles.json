@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "rechiseled:block/weathered_copper_block_circles",
+    "down": "rechiseled:block/weathered_copper_block_circles",
+    "north": "rechiseled:block/weathered_copper_block_circles",
+    "east": "rechiseled:block/weathered_copper_block_circles",
+    "south": "rechiseled:block/weathered_copper_block_circles",
+    "west": "rechiseled:block/weathered_copper_block_circles",
+    "particle": "rechiseled:block/weathered_copper_block_circles"
+  }
+}

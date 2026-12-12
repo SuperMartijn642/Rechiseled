@@ -58,8 +58,13 @@
                 {
                   "predicates": [
                     {
-                      "block": "rechiseled:cobblestone_worn_stripes_connecting",
-                      "type": "fusion:match_block"
+                      "predicates": [
+                        {
+                          "block": "rechiseled:cobblestone_worn_stripes_connecting",
+                          "type": "fusion:match_block"
+                        }
+                      ],
+                      "type": "fusion:or"
                     },
                     {
                       "block": "rechiseled:cobblestone_worn_stripes_slab_connecting",
@@ -83,8 +88,13 @@
                   "type": "fusion:match_state"
                 },
                 {
-                  "block": "rechiseled:cobblestone_worn_stripes_stairs_connecting",
-                  "type": "fusion:match_block"
+                  "predicates": [
+                    {
+                      "block": "rechiseled:cobblestone_worn_stripes_stairs_connecting",
+                      "type": "fusion:match_block"
+                    }
+                  ],
+                  "type": "fusion:or"
                 }
               ],
               "type": "fusion:or"
@@ -123,8 +133,13 @@
         {
           "predicates": [
             {
-              "block": "rechiseled:cobblestone_worn_stripes_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:cobblestone_worn_stripes_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:cobblestone_worn_stripes_slab_connecting",
@@ -139,8 +154,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:cobblestone_worn_stripes_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:cobblestone_worn_stripes_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "block": "rechiseled:cobblestone_worn_stripes_slab_connecting",

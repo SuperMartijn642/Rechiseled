@@ -11,8 +11,13 @@
         {
           "predicates": [
             {
-              "block": "rechiseled:amethyst_block_beams_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:amethyst_block_beams_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:amethyst_block_beams_slab_connecting",
@@ -27,8 +32,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:amethyst_block_beams_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_beams_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "predicates": [
@@ -82,16 +92,31 @@
     "top": {
       "predicates": [
         {
-          "block": "rechiseled:amethyst_block_beams_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_beams_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
-          "block": "rechiseled:amethyst_block_beams_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_beams_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
-          "block": "rechiseled:amethyst_block_beams_slab_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_beams_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"
@@ -101,8 +126,13 @@
         {
           "predicates": [
             {
-              "block": "rechiseled:amethyst_block_beams_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:amethyst_block_beams_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:amethyst_block_beams_slab_connecting",
@@ -117,8 +147,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:amethyst_block_beams_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_beams_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "block": "rechiseled:amethyst_block_beams_slab_connecting",

@@ -1,0 +1,109 @@
+{
+  "type": "rechiseled:chiseling",
+  "overwrite": false,
+  "entries": [
+    "minecraft:waxed_exposed_copper",
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_bars",
+      "stairs": "rechiseled:waxed_exposed_copper_block_bars_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_bars_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_bars_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_bars_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_circles",
+      "stairs": "rechiseled:waxed_exposed_copper_block_circles_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_circles_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_circles_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_circles_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_circles_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_cone",
+      "stairs": "rechiseled:waxed_exposed_copper_block_cone_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_cone_slab",
+      "slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_gears",
+      "stairs": "rechiseled:waxed_exposed_copper_block_gears_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_gears_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_gears_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_gears_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_gears_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_lines",
+      "stairs": "rechiseled:waxed_exposed_copper_block_lines_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_lines_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_lines_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_lines_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_lines_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_pattern",
+      "stairs": "rechiseled:waxed_exposed_copper_block_pattern_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_pattern_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_pattern_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_pattern_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_pattern_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_pillar",
+      "stairs": "rechiseled:waxed_exposed_copper_block_pillar_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_pillar_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_pillar_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_pillar_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_pillar_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_polished",
+      "stairs": "rechiseled:waxed_exposed_copper_block_polished_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_polished_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_polished_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_polished_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_polished_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_shafts",
+      "stairs": "rechiseled:waxed_exposed_copper_block_shafts_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_shafts_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_shafts_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_shafts_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_shafts_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_small_bricks",
+      "stairs": "rechiseled:waxed_exposed_copper_block_small_bricks_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_small_bricks_slab",
+      "slab_worth": 0.5,
+      "connecting_block": "rechiseled:waxed_exposed_copper_block_small_bricks_connecting",
+      "connecting_stairs": "rechiseled:waxed_exposed_copper_block_small_bricks_stairs_connecting",
+      "connecting_slab": "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
+      "connecting_slab_worth": 0.5
+    },
+    {
+      "block": "rechiseled:waxed_exposed_copper_block_smooth",
+      "stairs": "rechiseled:waxed_exposed_copper_block_smooth_stairs",
+      "slab": "rechiseled:waxed_exposed_copper_block_smooth_slab",
+      "slab_worth": 0.5
+    }
+  ]
+}

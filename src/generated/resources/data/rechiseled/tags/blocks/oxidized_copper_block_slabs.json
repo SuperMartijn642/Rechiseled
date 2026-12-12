@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "rechiseled:oxidized_copper_block_bars_slab",
+    "rechiseled:oxidized_copper_block_bars_slab_connecting",
+    "rechiseled:oxidized_copper_block_circles_slab",
+    "rechiseled:oxidized_copper_block_circles_slab_connecting",
+    "rechiseled:oxidized_copper_block_cone_slab",
+    "rechiseled:oxidized_copper_block_gears_slab",
+    "rechiseled:oxidized_copper_block_gears_slab_connecting",
+    "rechiseled:oxidized_copper_block_lines_slab",
+    "rechiseled:oxidized_copper_block_lines_slab_connecting",
+    "rechiseled:oxidized_copper_block_pattern_slab",
+    "rechiseled:oxidized_copper_block_pattern_slab_connecting",
+    "rechiseled:oxidized_copper_block_pillar_slab",
+    "rechiseled:oxidized_copper_block_pillar_slab_connecting",
+    "rechiseled:oxidized_copper_block_polished_slab",
+    "rechiseled:oxidized_copper_block_polished_slab_connecting",
+    "rechiseled:oxidized_copper_block_shafts_slab",
+    "rechiseled:oxidized_copper_block_shafts_slab_connecting",
+    "rechiseled:oxidized_copper_block_small_bricks_slab",
+    "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
+    "rechiseled:oxidized_copper_block_smooth_slab"
+  ]
+}

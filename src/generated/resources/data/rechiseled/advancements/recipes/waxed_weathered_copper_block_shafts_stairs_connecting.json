@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:recipes/root",
+  "display": {
+    "icon": {
+      "item": "rechiseled:waxed_weathered_copper_block_shafts_stairs_connecting"
+    },
+    "title": {
+      "translate": "rechiseled.advancement.recipes/waxed_weathered_copper_block_shafts_stairs_connecting.title"
+    },
+    "description": {
+      "translate": "rechiseled.advancement.recipes/waxed_weathered_copper_block_shafts_stairs_connecting.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "rechiseled:waxed_weathered_copper_block_shafts_stairs_connecting"
+      }
+    },
+    "recipe_condition": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rechiseled:weathered_copper_block_shafts_stairs_connecting"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "recipe_condition"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "rechiseled:waxed_weathered_copper_block_shafts_stairs_connecting"
+    ]
+  }
+}

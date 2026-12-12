@@ -1,0 +1,16 @@
+{
+  "parent": "rechiseled:block/waxed_oxidized_copper_block_pillar_connecting",
+  "connections": {
+    "all": {
+      "type": "fusion:is_same_state"
+    },
+    "up": "#all",
+    "west": "#all",
+    "down": "#all",
+    "south": "#all",
+    "east": "#all",
+    "north": "#all"
+  },
+  "loader": "fusion:model",
+  "type": "fusion:connecting"
+}
