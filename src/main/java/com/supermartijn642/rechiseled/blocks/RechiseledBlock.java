@@ -2,12 +2,19 @@ package com.supermartijn642.rechiseled.blocks;
 
 import com.supermartijn642.core.block.BaseBlock;
 import com.supermartijn642.core.block.BlockProperties;
+import net.minecraft.core.BlockPos;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 
 /**
  * Created 22/12/2021 by SuperMartijn642
  */
 public class RechiseledBlock extends BaseBlock {
+
+    private static final ResourceLocation NETHER_PORTAL_FRAME = new ResourceLocation("minecraft", "nether_portal_frame");
 
     private final boolean connecting;
 
@@ -23,5 +30,10 @@ public class RechiseledBlock extends BaseBlock {
 
     public boolean isConnecting(){
         return this.connecting;
+    }
+
+    @Override
+    public boolean isPortalFrame(BlockState state, BlockGetter level, BlockPos pos){
+        return state.is(BlockTags.getAllTags().getTagOrEmpty(NETHER_PORTAL_FRAME));
     }
 }
