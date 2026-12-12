@@ -30,7 +30,7 @@ public class RegistrationModelGenerator extends ModelGenerator {
             builder -> {
                 if(builder.hasRegularVariant()){
                     BlockModelType modelType = builder.getModelType() == null ? builder.getSpecification().getDefaultModelType() : builder.getModelType();
-                    String texture = builder.getIdentifier();
+                    String texture = builder.getTexture();
                     this.addBlockModel(modelType, builder.getRegularBlock(), texture);
                     if(builder.hasStairs() && builder.getStairs().hasRegularVariant())
                         this.addStairsModels(modelType, builder.getStairs().getRegularBlock(), texture, builder.getSpecification());
