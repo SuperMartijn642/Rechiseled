@@ -1,0 +1,85 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rechiseled:copper_block_bars",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_bars_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_circles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_circles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_cone",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_gears",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_gears_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_lines",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_lines_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_shafts",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_shafts_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_smooth",
+      "required": false
+    }
+  ]
+}
