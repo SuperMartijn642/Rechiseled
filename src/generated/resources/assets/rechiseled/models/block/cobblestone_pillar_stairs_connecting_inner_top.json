@@ -6,28 +6,6 @@
       "type": "fusion:or",
       "predicates": [
         {
-          "type": "fusion:match_state",
-          "block": "rechiseled:cobblestone_pillar_connecting",
-          "properties": {
-            "axis": [
-              "y"
-            ]
-          }
-        },
-        {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobblestone_pillar_stairs_connecting"
-        },
-        {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobblestone_pillar_slab_connecting"
-        }
-      ]
-    },
-    "side": {
-      "type": "fusion:or",
-      "predicates": [
-        {
           "type": "fusion:or",
           "predicates": [
             {
@@ -38,6 +16,48 @@
                   "y"
                 ]
               }
+            }
+          ]
+        },
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobblestone_pillar_stairs_connecting"
+            }
+          ]
+        },
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobblestone_pillar_slab_connecting"
+            }
+          ]
+        }
+      ]
+    },
+    "side": {
+      "type": "fusion:or",
+      "predicates": [
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_state",
+                  "block": "rechiseled:cobblestone_pillar_connecting",
+                  "properties": {
+                    "axis": [
+                      "y"
+                    ]
+                  }
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -51,8 +71,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobblestone_pillar_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobblestone_pillar_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:and",
@@ -109,13 +134,18 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_state",
-              "block": "rechiseled:cobblestone_pillar_connecting",
-              "properties": {
-                "axis": [
-                  "y"
-                ]
-              }
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_state",
+                  "block": "rechiseled:cobblestone_pillar_connecting",
+                  "properties": {
+                    "axis": [
+                      "y"
+                    ]
+                  }
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -129,8 +159,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:cobblestone_pillar_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:cobblestone_pillar_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
