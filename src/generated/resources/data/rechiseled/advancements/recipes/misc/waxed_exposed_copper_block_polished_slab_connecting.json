@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:recipes/root",
+  "display": {
+    "icon": {
+      "item": "rechiseled:waxed_exposed_copper_block_polished_slab_connecting"
+    },
+    "title": {
+      "translate": "rechiseled.advancement.recipes/misc/waxed_exposed_copper_block_polished_slab_connecting.title"
+    },
+    "description": {
+      "translate": "rechiseled.advancement.recipes/misc/waxed_exposed_copper_block_polished_slab_connecting.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "rechiseled:waxed_exposed_copper_block_polished_slab_connecting"
+      }
+    },
+    "recipe_condition": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rechiseled:exposed_copper_block_polished_slab_connecting"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "recipe_condition"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "rechiseled:waxed_exposed_copper_block_polished_slab_connecting"
+    ]
+  }
+}

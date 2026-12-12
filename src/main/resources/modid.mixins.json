@@ -9,7 +9,9 @@
     "PlayerListMixin",
     "ReloadableServerResourcesMixin",
     "ServerPlayerGameModeMixin",
-    "BushBlockMixin"
+    "BushBlockMixin",
+    "HoneycombItemMixin",
+    "LightningBoltMixin"
   ],
   "client": [
     "jei.RecipesGuiMixin",
