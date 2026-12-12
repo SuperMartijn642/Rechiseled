@@ -1,0 +1,659 @@
+{
+  "type": "fusion:connecting",
+  "parent": "minecraft:block/cube",
+  "connections": {
+    "down": {
+      "type": "fusion:or",
+      "predicates": [
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:or",
+                          "predicates": [
+                            {
+                              "type": "fusion:or",
+                              "predicates": [
+                                {
+                                  "type": "fusion:or",
+                                  "predicates": [
+                                    {
+                                      "type": "fusion:or",
+                                      "predicates": [
+                                        {
+                                          "type": "fusion:or",
+                                          "predicates": [
+                                            {
+                                              "type": "fusion:or",
+                                              "predicates": []
+                                            },
+                                            {
+                                              "type": "fusion:match_block",
+                                              "block": "rechiseled:copper_block_bars_connecting"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "fusion:match_block",
+                                          "block": "rechiseled:exposed_copper_block_bars_connecting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "fusion:match_block",
+                                      "block": "rechiseled:weathered_copper_block_bars_connecting"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "fusion:match_block",
+                                  "block": "rechiseled:oxidized_copper_block_bars_connecting"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "fusion:match_block",
+                              "block": "rechiseled:waxed_copper_block_bars_connecting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:waxed_exposed_copper_block_bars_connecting"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:waxed_weathered_copper_block_bars_connecting"
+                    }
+                  ]
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:waxed_oxidized_copper_block_bars_connecting"
+                }
+              ]
+            },
+            {
+              "type": "fusion:match_state",
+              "blocks": [
+                "rechiseled:copper_block_bars_slab_connecting",
+                "rechiseled:exposed_copper_block_bars_slab_connecting",
+                "rechiseled:oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+                "rechiseled:weathered_copper_block_bars_slab_connecting"
+              ],
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:or",
+                          "predicates": [
+                            {
+                              "type": "fusion:or",
+                              "predicates": [
+                                {
+                                  "type": "fusion:or",
+                                  "predicates": [
+                                    {
+                                      "type": "fusion:or",
+                                      "predicates": [
+                                        {
+                                          "type": "fusion:or",
+                                          "predicates": []
+                                        },
+                                        {
+                                          "type": "fusion:match_block",
+                                          "block": "rechiseled:copper_block_bars_stairs_connecting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "fusion:match_block",
+                                      "block": "rechiseled:exposed_copper_block_bars_stairs_connecting"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "fusion:match_block",
+                                  "block": "rechiseled:weathered_copper_block_bars_stairs_connecting"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "fusion:match_block",
+                              "block": "rechiseled:oxidized_copper_block_bars_stairs_connecting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:waxed_copper_block_bars_stairs_connecting"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:waxed_exposed_copper_block_bars_stairs_connecting"
+                    }
+                  ]
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:waxed_weathered_copper_block_bars_stairs_connecting"
+                }
+              ]
+            },
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:waxed_oxidized_copper_block_bars_stairs_connecting"
+            }
+          ]
+        },
+        {
+          "type": "fusion:match_state",
+          "blocks": [
+            "rechiseled:copper_block_bars_slab_connecting",
+            "rechiseled:exposed_copper_block_bars_slab_connecting",
+            "rechiseled:oxidized_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+            "rechiseled:weathered_copper_block_bars_slab_connecting"
+          ],
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          }
+        }
+      ]
+    },
+    "east": "#side",
+    "north": "#side",
+    "side": {
+      "type": "fusion:or",
+      "predicates": [
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:or",
+                          "predicates": [
+                            {
+                              "type": "fusion:or",
+                              "predicates": [
+                                {
+                                  "type": "fusion:or",
+                                  "predicates": [
+                                    {
+                                      "type": "fusion:or",
+                                      "predicates": [
+                                        {
+                                          "type": "fusion:or",
+                                          "predicates": [
+                                            {
+                                              "type": "fusion:or",
+                                              "predicates": []
+                                            },
+                                            {
+                                              "type": "fusion:match_block",
+                                              "block": "rechiseled:copper_block_bars_connecting"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "fusion:match_block",
+                                          "block": "rechiseled:exposed_copper_block_bars_connecting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "fusion:match_block",
+                                      "block": "rechiseled:weathered_copper_block_bars_connecting"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "fusion:match_block",
+                                  "block": "rechiseled:oxidized_copper_block_bars_connecting"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "fusion:match_block",
+                              "block": "rechiseled:waxed_copper_block_bars_connecting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:waxed_exposed_copper_block_bars_connecting"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:waxed_weathered_copper_block_bars_connecting"
+                    }
+                  ]
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:waxed_oxidized_copper_block_bars_connecting"
+                }
+              ]
+            },
+            {
+              "type": "fusion:match_state",
+              "blocks": [
+                "rechiseled:copper_block_bars_slab_connecting",
+                "rechiseled:exposed_copper_block_bars_slab_connecting",
+                "rechiseled:oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+                "rechiseled:weathered_copper_block_bars_slab_connecting"
+              ],
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:or",
+                          "predicates": [
+                            {
+                              "type": "fusion:or",
+                              "predicates": [
+                                {
+                                  "type": "fusion:or",
+                                  "predicates": [
+                                    {
+                                      "type": "fusion:or",
+                                      "predicates": [
+                                        {
+                                          "type": "fusion:or",
+                                          "predicates": []
+                                        },
+                                        {
+                                          "type": "fusion:match_block",
+                                          "block": "rechiseled:copper_block_bars_stairs_connecting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "fusion:match_block",
+                                      "block": "rechiseled:exposed_copper_block_bars_stairs_connecting"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "fusion:match_block",
+                                  "block": "rechiseled:weathered_copper_block_bars_stairs_connecting"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "fusion:match_block",
+                              "block": "rechiseled:oxidized_copper_block_bars_stairs_connecting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:waxed_copper_block_bars_stairs_connecting"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:waxed_exposed_copper_block_bars_stairs_connecting"
+                    }
+                  ]
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:waxed_weathered_copper_block_bars_stairs_connecting"
+                }
+              ]
+            },
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:waxed_oxidized_copper_block_bars_stairs_connecting"
+            }
+          ]
+        },
+        {
+          "type": "fusion:and",
+          "predicates": [
+            {
+              "type": "fusion:is_direction",
+              "directions": [
+                "top",
+                "top_left",
+                "top_right"
+              ]
+            },
+            {
+              "type": "fusion:match_state",
+              "blocks": [
+                "rechiseled:copper_block_bars_slab_connecting",
+                "rechiseled:exposed_copper_block_bars_slab_connecting",
+                "rechiseled:oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+                "rechiseled:weathered_copper_block_bars_slab_connecting"
+              ],
+              "properties": {
+                "type": [
+                  "bottom"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "fusion:and",
+          "predicates": [
+            {
+              "type": "fusion:is_direction",
+              "directions": [
+                "bottom",
+                "bottom_left",
+                "bottom_right"
+              ]
+            },
+            {
+              "type": "fusion:match_state",
+              "blocks": [
+                "rechiseled:copper_block_bars_slab_connecting",
+                "rechiseled:exposed_copper_block_bars_slab_connecting",
+                "rechiseled:oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+                "rechiseled:weathered_copper_block_bars_slab_connecting"
+              ],
+              "properties": {
+                "type": [
+                  "top"
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "south": "#side",
+    "up": {
+      "type": "fusion:or",
+      "predicates": [
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:or",
+                          "predicates": [
+                            {
+                              "type": "fusion:or",
+                              "predicates": [
+                                {
+                                  "type": "fusion:or",
+                                  "predicates": [
+                                    {
+                                      "type": "fusion:or",
+                                      "predicates": [
+                                        {
+                                          "type": "fusion:or",
+                                          "predicates": [
+                                            {
+                                              "type": "fusion:or",
+                                              "predicates": []
+                                            },
+                                            {
+                                              "type": "fusion:match_block",
+                                              "block": "rechiseled:copper_block_bars_connecting"
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "fusion:match_block",
+                                          "block": "rechiseled:exposed_copper_block_bars_connecting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "fusion:match_block",
+                                      "block": "rechiseled:weathered_copper_block_bars_connecting"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "fusion:match_block",
+                                  "block": "rechiseled:oxidized_copper_block_bars_connecting"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "fusion:match_block",
+                              "block": "rechiseled:waxed_copper_block_bars_connecting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:waxed_exposed_copper_block_bars_connecting"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:waxed_weathered_copper_block_bars_connecting"
+                    }
+                  ]
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:waxed_oxidized_copper_block_bars_connecting"
+                }
+              ]
+            },
+            {
+              "type": "fusion:match_state",
+              "blocks": [
+                "rechiseled:copper_block_bars_slab_connecting",
+                "rechiseled:exposed_copper_block_bars_slab_connecting",
+                "rechiseled:oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+                "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+                "rechiseled:weathered_copper_block_bars_slab_connecting"
+              ],
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:or",
+                          "predicates": [
+                            {
+                              "type": "fusion:or",
+                              "predicates": [
+                                {
+                                  "type": "fusion:or",
+                                  "predicates": [
+                                    {
+                                      "type": "fusion:or",
+                                      "predicates": [
+                                        {
+                                          "type": "fusion:or",
+                                          "predicates": []
+                                        },
+                                        {
+                                          "type": "fusion:match_block",
+                                          "block": "rechiseled:copper_block_bars_stairs_connecting"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "fusion:match_block",
+                                      "block": "rechiseled:exposed_copper_block_bars_stairs_connecting"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "fusion:match_block",
+                                  "block": "rechiseled:weathered_copper_block_bars_stairs_connecting"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "fusion:match_block",
+                              "block": "rechiseled:oxidized_copper_block_bars_stairs_connecting"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:waxed_copper_block_bars_stairs_connecting"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:waxed_exposed_copper_block_bars_stairs_connecting"
+                    }
+                  ]
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:waxed_weathered_copper_block_bars_stairs_connecting"
+                }
+              ]
+            },
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:waxed_oxidized_copper_block_bars_stairs_connecting"
+            }
+          ]
+        },
+        {
+          "type": "fusion:match_state",
+          "blocks": [
+            "rechiseled:copper_block_bars_slab_connecting",
+            "rechiseled:exposed_copper_block_bars_slab_connecting",
+            "rechiseled:oxidized_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+            "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+            "rechiseled:weathered_copper_block_bars_slab_connecting"
+          ],
+          "properties": {
+            "type": [
+              "top"
+            ]
+          }
+        }
+      ]
+    },
+    "west": "#side"
+  },
+  "loader": "fusion:model",
+  "textures": {
+    "down": "rechiseled:block/oxidized_copper_block_bars",
+    "east": "#side",
+    "north": "#side",
+    "particle": "#side",
+    "side": "rechiseled:block/oxidized_copper_block_bars",
+    "south": "#side",
+    "up": "rechiseled:block/oxidized_copper_block_bars",
+    "west": "#side"
+  }
+}

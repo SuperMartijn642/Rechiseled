@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "rechiseled:block/oxidized_copper_block_bars",
+    "down": "rechiseled:block/oxidized_copper_block_bars",
+    "north": "rechiseled:block/oxidized_copper_block_bars",
+    "east": "rechiseled:block/oxidized_copper_block_bars",
+    "south": "rechiseled:block/oxidized_copper_block_bars",
+    "west": "rechiseled:block/oxidized_copper_block_bars",
+    "particle": "rechiseled:block/oxidized_copper_block_bars"
+  }
+}
