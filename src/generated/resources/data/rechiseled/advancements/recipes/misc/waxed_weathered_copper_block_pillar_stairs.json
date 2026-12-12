@@ -1,0 +1,49 @@
+{
+  "parent": "minecraft:recipes/root",
+  "display": {
+    "icon": {
+      "item": "rechiseled:waxed_weathered_copper_block_pillar_stairs"
+    },
+    "title": {
+      "translate": "rechiseled.advancement.recipes/misc/waxed_weathered_copper_block_pillar_stairs.title"
+    },
+    "description": {
+      "translate": "rechiseled.advancement.recipes/misc/waxed_weathered_copper_block_pillar_stairs.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "rechiseled:waxed_weathered_copper_block_pillar_stairs"
+      }
+    },
+    "recipe_condition": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rechiseled:weathered_copper_block_pillar_stairs"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "recipe_condition"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "rechiseled:waxed_weathered_copper_block_pillar_stairs"
+    ]
+  }
+}
