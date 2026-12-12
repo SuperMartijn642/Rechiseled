@@ -110,8 +110,13 @@
                   }
                 },
                 {
-                  "type": "fusion:match_block",
-                  "block": "rechiseled:bone_block_pillar_stairs_connecting"
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:bone_block_pillar_stairs_connecting"
+                    }
+                  ]
                 }
               ]
             }
@@ -146,8 +151,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:bone_block_pillar_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:bone_block_pillar_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
