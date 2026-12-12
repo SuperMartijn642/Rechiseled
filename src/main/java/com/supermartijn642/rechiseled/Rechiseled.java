@@ -19,16 +19,19 @@ import com.supermartijn642.rechiseled.packet.PacketSelectEntry;
 import com.supermartijn642.rechiseled.screen.ChiselContainer;
 import com.supermartijn642.rechiseled.screen.ChiselLocation;
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.registry.OxidizableBlocksRegistry;
 import net.fabricmc.fabric.api.resource.v1.ResourceLoader;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.level.block.Block;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import java.util.LinkedList;
 import java.util.List;
+import java.util.function.BiConsumer;
 
 /**
  * Created 7/7/2020 by SuperMartijn642
@@ -90,11 +93,37 @@ public class Rechiseled implements ModInitializer {
         handler.registerMenuType("chisel_container", BaseContainerType.create((container, buffer) -> container.location.write(buffer), ((player, buffer) -> new ChiselContainer(player, ChiselLocation.read(buffer)))));
         // Chisel item held stack data component
         handler.registerDataComponentType("chisel_held_stack", ChiselItem.HELD_STACK);
+        // Copper blocks weathering and waxing
+        handler.registerBlockCallback(helper -> {
+            for(RechiseledBlockType[] types : RechiseledBlocks.COPPER_BLOCK_TYPES){
+                for(int stage = 0; stage < 4; stage++){
+                    if(stage < 3)
+                        registerCopperBlockPairs(types[stage], types[stage + 1], OxidizableBlocksRegistry::registerOxidizableBlockPair);
+                    registerCopperBlockPairs(types[stage], types[stage + 4], OxidizableBlocksRegistry::registerWaxableBlockPair);
+                }
+            }
+        });
+    }
+
+    private static void registerCopperBlockPairs(RechiseledBlockType from, RechiseledBlockType to, BiConsumer<Block,Block> registerer){
+        if(from.hasRegularVariant())
+            registerer.accept(from.getRegularBlock(), to.getRegularBlock());
+        if(from.hasConnectingVariant())
+            registerer.accept(from.getConnectingBlock(), to.getConnectingBlock());
+        if(from.hasRegularStairs())
+            registerer.accept(from.getRegularStairs(), to.getRegularStairs());
+        if(from.hasConnectingStairs())
+            registerer.accept(from.getConnectingStairs(), to.getConnectingStairs());
+        if(from.hasRegularSlab())
+            registerer.accept(from.getRegularSlab(), to.getRegularSlab());
+        if(from.hasConnectingSlab())
+            registerer.accept(from.getConnectingSlab(), to.getConnectingSlab());
     }
 
     private static void registerGenerators(){
         GeneratorRegistrationHandler handler = GeneratorRegistrationHandler.get(MODID);
         handler.addProvider(RechiseledTextureProvider::new);
+        handler.addProvider(RechiseledCopperTextureProvider::new);
         handler.addGenerator(RechiseledAtlasSourceGenerator::new);
         //noinspection Convert2MethodRef
         handler.addGenerator(cache -> new RechiseledItemInfoGenerator(cache));

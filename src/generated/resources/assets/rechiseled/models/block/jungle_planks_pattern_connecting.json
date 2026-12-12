@@ -9,8 +9,17 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:jungle_planks_pattern_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": []
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:jungle_planks_pattern_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -24,8 +33,17 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:jungle_planks_pattern_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": []
+            },
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:jungle_planks_pattern_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
@@ -47,8 +65,17 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:jungle_planks_pattern_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": []
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:jungle_planks_pattern_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -62,8 +89,17 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:jungle_planks_pattern_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": []
+            },
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:jungle_planks_pattern_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:and",
@@ -119,8 +155,17 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:jungle_planks_pattern_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": []
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:jungle_planks_pattern_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -134,8 +179,17 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:jungle_planks_pattern_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": []
+            },
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:jungle_planks_pattern_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",

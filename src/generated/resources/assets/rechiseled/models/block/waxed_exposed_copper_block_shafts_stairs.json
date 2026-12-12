@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "rechiseled:block/exposed_copper_block_shafts",
+    "side": "rechiseled:block/exposed_copper_block_shafts",
+    "top": "rechiseled:block/exposed_copper_block_shafts"
+  }
+}
