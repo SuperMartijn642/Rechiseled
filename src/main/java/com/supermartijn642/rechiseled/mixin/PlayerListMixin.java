@@ -2,6 +2,7 @@ package com.supermartijn642.rechiseled.mixin;
 
 import com.supermartijn642.rechiseled.Rechiseled;
 import com.supermartijn642.rechiseled.api.chiseling.ChiselingRecipeManager;
+import com.supermartijn642.rechiseled.chiseling.ChiselingRecipeManagerImpl;
 import com.supermartijn642.rechiseled.chiseling.PacketUpdateChiselingRecipes;
 import net.minecraft.network.Connection;
 import net.minecraft.server.level.ServerPlayer;
@@ -26,6 +27,7 @@ public class PlayerListMixin {
         )
     )
     public void placeNewPlayer(Connection connection, ServerPlayer player, CallbackInfo ci){
+        ChiselingRecipeManagerImpl.ensureRecipesLoaded();
         Rechiseled.CHANNEL.sendToPlayer(player, new PacketUpdateChiselingRecipes(ChiselingRecipeManager.get(false).getAllRecipes()));
     }
 
