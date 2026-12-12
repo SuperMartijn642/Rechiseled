@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "waxed_copper_block_small_bricks_slab_connecting",
+  "ingredients": [
+    "rechiseled:copper_block_small_bricks_slab_connecting",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "rechiseled:waxed_copper_block_small_bricks_slab_connecting"
+  }
+}

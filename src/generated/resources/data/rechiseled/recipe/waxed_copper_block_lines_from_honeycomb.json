@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "waxed_copper_block_lines",
+  "ingredients": [
+    "rechiseled:copper_block_lines",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "rechiseled:waxed_copper_block_lines"
+  }
+}

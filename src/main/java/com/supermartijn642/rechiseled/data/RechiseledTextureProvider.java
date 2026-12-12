@@ -2,17 +2,23 @@ package com.supermartijn642.rechiseled.data;
 
 import com.supermartijn642.rechiseled.Rechiseled;
 import com.supermartijn642.rechiseled.api.ChiseledTextureProvider;
+import com.supermartijn642.rechiseled.texture.TextureMappingTool;
 import net.minecraft.data.DataGenerator;
 import net.minecraft.resources.Identifier;
 import net.minecraftforge.common.data.ExistingFileHelper;
+
+import java.util.List;
 
 /**
  * Created 24/01/2022 by SuperMartijn642
  */
 public class RechiseledTextureProvider extends ChiseledTextureProvider {
 
+    private final List<String> copperBlockSuffixes;
+
     public RechiseledTextureProvider(DataGenerator generator, ExistingFileHelper existingFileHelper){
         super(Rechiseled.MODID, generator, existingFileHelper);
+        this.copperBlockSuffixes = TextureMappingTool.getSuffixes("copper_block", existingFileHelper);
     }
 
     @Override
@@ -28,5 +34,11 @@ public class RechiseledTextureProvider extends ChiseledTextureProvider {
         this.createPlankTextures(Identifier.fromNamespaceAndPath("minecraft", "block/bamboo_planks"), "block/bamboo_planks");
         this.createPlankTextures(Identifier.fromNamespaceAndPath("minecraft", "block/cherry_planks"), "block/cherry_planks");
         this.createPlankTextures(Identifier.fromNamespaceAndPath("minecraft", "block/pale_oak_planks"), "block/pale_oak_planks");
+
+        // Exposed, weathered, and oxidized copper blocks
+        for(String suffix : this.copperBlockSuffixes){
+            for(String stage : List.of("exposed", "weathered", "oxidized"))
+                this.recolorTexture(Rechiseled.identifier("block/copper_block" + suffix), Identifier.fromNamespaceAndPath("minecraft", "block/" + stage + "_cut_copper"), "642:copper_block" + suffix + ":" + stage + ":a", "block/" + stage + "_copper_block" + suffix);
+        }
     }
 }

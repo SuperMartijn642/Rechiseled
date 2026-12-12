@@ -1,0 +1,52 @@
+package com.supermartijn642.rechiseled.blocks;
+
+import com.supermartijn642.rechiseled.RechiseledBlocks;
+import net.minecraft.core.BlockPos;
+import net.minecraft.server.level.ServerLevel;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.item.context.UseOnContext;
+import net.minecraft.world.level.block.WeatheringCopper;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraftforge.common.ToolAction;
+import net.minecraftforge.common.ToolActions;
+import org.jetbrains.annotations.Nullable;
+
+import java.util.Optional;
+
+public class RechiseledWeatheringStairBlock extends RechiseledStairBlock implements WeatheringCopper {
+
+    private final WeatheringCopper.WeatherState weatherState;
+
+    public RechiseledWeatheringStairBlock(WeatheringCopper.WeatherState weatherState, boolean connecting, BlockState parent, Properties properties){
+        super(connecting, parent, properties);
+        this.weatherState = weatherState;
+    }
+
+    @Override
+    protected void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random){
+        this.changeOverTime(state, level, pos, random);
+    }
+
+    @Override
+    protected boolean isRandomlyTicking(BlockState state){
+        return RechiseledBlocks.getNextOxidation(state.getBlock()).isPresent();
+    }
+
+    @Override
+    public Optional<BlockState> getNext(BlockState state){
+        return RechiseledBlocks.getNextOxidation(state.getBlock()).map(block -> block.withPropertiesOf(state));
+    }
+
+    @Nullable
+    @Override
+    public BlockState getToolModifiedState(BlockState state, UseOnContext context, ToolAction toolAction, boolean simulate){
+        if(toolAction == ToolActions.AXE_SCRAPE && context.getItemInHand().canPerformAction(toolAction))
+            return RechiseledBlocks.getPreviousOxidation(state.getBlock()).map(block -> block.withPropertiesOf(state)).orElse(null);
+        return super.getToolModifiedState(state, context, toolAction, simulate);
+    }
+
+    @Override
+    public WeatheringCopper.WeatherState getAge(){
+        return this.weatherState;
+    }
+}

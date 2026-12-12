@@ -5,26 +5,34 @@ import com.supermartijn642.rechiseled.api.blocks.BlockSpecification;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledSlabBuilder;
 import com.supermartijn642.rechiseled.blocks.RechiseledGlassSlabBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledSlabBlock;
+import com.supermartijn642.rechiseled.blocks.RechiseledWaxedSlabBlock;
+import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringSlabBlock;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.WeatheringCopper;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 /**
  * Created 11/01/2026 by SuperMartijn642
  */
 public class RechiseledSlabBuilderImpl extends RechiseledCommonBlockBuilderImpl<RechiseledSlabBuilder> implements RechiseledSlabBuilder {
+
+    private final RechiseledBlockBuilderImpl blockBuilder;
+
     RechiseledSlabBuilderImpl(RechiseledBlockBuilderImpl parent){
         super(parent, "_slab", " Slab");
+        this.blockBuilder = parent;
     }
 
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, Identifier identifier){
         //noinspection deprecation
         BlockBehaviour.Properties vanillaProperties = properties.toUnderlying().setId(ResourceKey.create(Registries.BLOCK, identifier));
+        WeatheringCopper.WeatherState weatherState = this.blockBuilder.getWeatherState();
         if(specification == BlockSpecification.BASIC || specification == BlockSpecification.PILLAR)
-            return new RechiseledSlabBlock(connecting, vanillaProperties);
+            return weatherState != null ? new RechiseledWeatheringSlabBlock(weatherState, connecting, vanillaProperties) : this.blockBuilder.isWaxed() ? new RechiseledWaxedSlabBlock(connecting, vanillaProperties) : new RechiseledSlabBlock(connecting, vanillaProperties);
         if(specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR)
             return new RechiseledGlassSlabBlock(connecting, vanillaProperties);
         throw new IllegalStateException("Unknown specification: " + specification);
