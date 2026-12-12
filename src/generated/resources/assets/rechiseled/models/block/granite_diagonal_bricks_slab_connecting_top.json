@@ -1,11 +1,34 @@
 {
   "parent": "minecraft:block/slab_top",
   "textures": {
+    "bottom": "rechiseled:block/granite_diagonal_bricks",
     "side": "rechiseled:block/granite_diagonal_bricks",
-    "top": "rechiseled:block/granite_diagonal_bricks",
-    "bottom": "rechiseled:block/granite_diagonal_bricks"
+    "top": "rechiseled:block/granite_diagonal_bricks"
   },
   "connections": {
+    "bottom": {
+      "predicates": [
+        {
+          "block": "rechiseled:granite_diagonal_bricks_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "block": "rechiseled:granite_diagonal_bricks_stairs_connecting",
+          "properties": {
+            "half": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -143,29 +166,6 @@
           "block": "rechiseled:granite_diagonal_bricks_slab_connecting",
           "properties": {
             "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "block": "rechiseled:granite_diagonal_bricks_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "block": "rechiseled:granite_diagonal_bricks_stairs_connecting",
-          "properties": {
-            "half": [
               "top"
             ]
           },

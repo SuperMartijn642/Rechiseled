@@ -1,11 +1,34 @@
 {
   "parent": "minecraft:block/slab_top",
   "textures": {
+    "bottom": "rechiseled:block/cobbled_deepslate_worn_stripes",
     "side": "rechiseled:block/cobbled_deepslate_worn_stripes",
-    "top": "rechiseled:block/cobbled_deepslate_worn_stripes",
-    "bottom": "rechiseled:block/cobbled_deepslate_worn_stripes"
+    "top": "rechiseled:block/cobbled_deepslate_worn_stripes"
   },
   "connections": {
+    "bottom": {
+      "predicates": [
+        {
+          "block": "rechiseled:cobbled_deepslate_worn_stripes_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "block": "rechiseled:cobbled_deepslate_worn_stripes_stairs_connecting",
+          "properties": {
+            "half": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -143,29 +166,6 @@
           "block": "rechiseled:cobbled_deepslate_worn_stripes_slab_connecting",
           "properties": {
             "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "block": "rechiseled:cobbled_deepslate_worn_stripes_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "block": "rechiseled:cobbled_deepslate_worn_stripes_stairs_connecting",
-          "properties": {
-            "half": [
               "top"
             ]
           },

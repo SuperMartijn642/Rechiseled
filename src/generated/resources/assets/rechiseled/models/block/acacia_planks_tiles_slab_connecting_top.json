@@ -1,11 +1,34 @@
 {
   "parent": "minecraft:block/slab_top",
   "textures": {
+    "bottom": "rechiseled:block/acacia_planks_tiles",
     "side": "rechiseled:block/acacia_planks_tiles",
-    "top": "rechiseled:block/acacia_planks_tiles",
-    "bottom": "rechiseled:block/acacia_planks_tiles"
+    "top": "rechiseled:block/acacia_planks_tiles"
   },
   "connections": {
+    "bottom": {
+      "predicates": [
+        {
+          "block": "rechiseled:acacia_planks_tiles_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "block": "rechiseled:acacia_planks_tiles_stairs_connecting",
+          "properties": {
+            "half": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -143,29 +166,6 @@
           "block": "rechiseled:acacia_planks_tiles_slab_connecting",
           "properties": {
             "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "block": "rechiseled:acacia_planks_tiles_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "block": "rechiseled:acacia_planks_tiles_stairs_connecting",
-          "properties": {
-            "half": [
               "top"
             ]
           },
