@@ -90,11 +90,14 @@ public class Rechiseled implements ModInitializer {
         handler.registerMenuType("chisel_container", BaseContainerType.create((container, buffer) -> container.location.write(buffer), ((player, buffer) -> new ChiselContainer(player, ChiselLocation.read(buffer)))));
         // Chisel item held stack data component
         handler.registerDataComponentType("chisel_held_stack", ChiselItem.HELD_STACK);
+        // Copper block oxidation and waxing pairs
+        handler.registerBlockCallback(helper -> RechiseledBlocks.registerCopperPairs());
     }
 
     private static void registerGenerators(){
         GeneratorRegistrationHandler handler = GeneratorRegistrationHandler.get(MODID);
         handler.addProvider(RechiseledTextureProvider::new);
+        handler.addProvider(RechiseledCopperTextureProvider::new);
         handler.addGenerator(RechiseledItemModelGenerator::new);
         handler.addGenerator(RechiseledLanguageGenerator::new);
         handler.addGenerator(RechiseledRecipeGenerator::new);
