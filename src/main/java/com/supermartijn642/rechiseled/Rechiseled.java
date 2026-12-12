@@ -24,7 +24,9 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.common.ToolActions;
 import net.minecraftforge.event.AddReloadListenerEvent;
+import net.minecraftforge.event.level.BlockEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.event.lifecycle.InterModEnqueueEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -81,6 +83,15 @@ public class Rechiseled {
 
         FMLJavaModLoadingContext.get().getModEventBus().addListener((Consumer<InterModEnqueueEvent>)e -> RechiseledAccessories.registerSlots());
         MinecraftForge.EVENT_BUS.addListener((Consumer<AddReloadListenerEvent>)e -> e.addListener(ChiselingRecipeDatapackPlugin.INSTANCE));
+        MinecraftForge.EVENT_BUS.addListener((Consumer<BlockEvent.BlockToolModificationEvent>)e -> {
+            // Forge has no registry for scraping and removing wax from copper, so handle the copper blocks from this mod here
+            if(!e.getHeldItemStack().canPerformAction(e.getToolAction()))
+                return;
+            if(e.getToolAction() == ToolActions.AXE_SCRAPE)
+                RechiseledBlocks.getPreviousState(e.getState()).ifPresent(e::setFinalState);
+            else if(e.getToolAction() == ToolActions.AXE_WAX_OFF)
+                RechiseledBlocks.getUnwaxed(e.getState()).ifPresent(e::setFinalState);
+        });
 
         register();
         if(CommonUtils.getEnvironmentSide().isClient())
@@ -101,6 +112,7 @@ public class Rechiseled {
     private static void registerGenerators(){
         GeneratorRegistrationHandler handler = GeneratorRegistrationHandler.get(MODID);
         handler.addProvider(RechiseledTextureProvider::new);
+        handler.addProvider(RechiseledCopperTextureProvider::new);
         handler.addGenerator(RechiseledItemModelGenerator::new);
         handler.addGenerator(RechiseledLanguageGenerator::new);
         handler.addGenerator(RechiseledRecipeGenerator::new);
