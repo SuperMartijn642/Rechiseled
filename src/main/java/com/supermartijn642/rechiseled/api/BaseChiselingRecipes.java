@@ -24,6 +24,13 @@ public final class BaseChiselingRecipes {
     public static final Identifier COBBLED_DEEPSLATE = location("cobbled_deepslate");
     public static final Identifier COBBLESTONE = location("cobblestone");
     public static final Identifier COPPER_BLOCK = location("copper_block");
+    public static final Identifier EXPOSED_COPPER_BLOCK = location("exposed_copper_block");
+    public static final Identifier WEATHERED_COPPER_BLOCK = location("weathered_copper_block");
+    public static final Identifier OXIDIZED_COPPER_BLOCK = location("oxidized_copper_block");
+    public static final Identifier WAXED_COPPER_BLOCK = location("waxed_copper_block");
+    public static final Identifier WAXED_EXPOSED_COPPER_BLOCK = location("waxed_exposed_copper_block");
+    public static final Identifier WAXED_WEATHERED_COPPER_BLOCK = location("waxed_weathered_copper_block");
+    public static final Identifier WAXED_OXIDIZED_COPPER_BLOCK = location("waxed_oxidized_copper_block");
     public static final Identifier CRIMSON_PLANKS = location("crimson_planks");
     public static final Identifier DARK_OAK_PLANKS = location("dark_oak_planks");
     public static final Identifier DARK_PRISMARINE = location("dark_prismarine");

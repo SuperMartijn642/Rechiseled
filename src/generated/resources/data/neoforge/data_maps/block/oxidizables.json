@@ -1,0 +1,544 @@
+{
+  "values": {
+    "rechiseled:copper_block_bars": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_bars"
+    },
+    "rechiseled:exposed_copper_block_bars": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_bars"
+    },
+    "rechiseled:weathered_copper_block_bars": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_bars"
+    },
+    "rechiseled:copper_block_bars_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_bars_connecting"
+    },
+    "rechiseled:exposed_copper_block_bars_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_bars_connecting"
+    },
+    "rechiseled:weathered_copper_block_bars_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_bars_connecting"
+    },
+    "rechiseled:copper_block_bars_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_bars_stairs"
+    },
+    "rechiseled:exposed_copper_block_bars_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_bars_stairs"
+    },
+    "rechiseled:weathered_copper_block_bars_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_bars_stairs"
+    },
+    "rechiseled:copper_block_bars_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_bars_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_bars_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_bars_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_bars_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_bars_stairs_connecting"
+    },
+    "rechiseled:copper_block_bars_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_bars_slab"
+    },
+    "rechiseled:exposed_copper_block_bars_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_bars_slab"
+    },
+    "rechiseled:weathered_copper_block_bars_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_bars_slab"
+    },
+    "rechiseled:copper_block_bars_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_bars_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_bars_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_bars_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_bars_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_bars_slab_connecting"
+    },
+    "rechiseled:copper_block_circles": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_circles"
+    },
+    "rechiseled:exposed_copper_block_circles": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_circles"
+    },
+    "rechiseled:weathered_copper_block_circles": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_circles"
+    },
+    "rechiseled:copper_block_circles_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_circles_connecting"
+    },
+    "rechiseled:exposed_copper_block_circles_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_circles_connecting"
+    },
+    "rechiseled:weathered_copper_block_circles_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_circles_connecting"
+    },
+    "rechiseled:copper_block_circles_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_circles_stairs"
+    },
+    "rechiseled:exposed_copper_block_circles_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_circles_stairs"
+    },
+    "rechiseled:weathered_copper_block_circles_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_circles_stairs"
+    },
+    "rechiseled:copper_block_circles_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_circles_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_circles_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_circles_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_circles_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_circles_stairs_connecting"
+    },
+    "rechiseled:copper_block_circles_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_circles_slab"
+    },
+    "rechiseled:exposed_copper_block_circles_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_circles_slab"
+    },
+    "rechiseled:weathered_copper_block_circles_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_circles_slab"
+    },
+    "rechiseled:copper_block_circles_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_circles_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_circles_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_circles_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_circles_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_circles_slab_connecting"
+    },
+    "rechiseled:copper_block_cone": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_cone"
+    },
+    "rechiseled:exposed_copper_block_cone": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_cone"
+    },
+    "rechiseled:weathered_copper_block_cone": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_cone"
+    },
+    "rechiseled:copper_block_cone_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_cone_stairs"
+    },
+    "rechiseled:exposed_copper_block_cone_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_cone_stairs"
+    },
+    "rechiseled:weathered_copper_block_cone_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_cone_stairs"
+    },
+    "rechiseled:copper_block_cone_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_cone_slab"
+    },
+    "rechiseled:exposed_copper_block_cone_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_cone_slab"
+    },
+    "rechiseled:weathered_copper_block_cone_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_cone_slab"
+    },
+    "rechiseled:copper_block_gears": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_gears"
+    },
+    "rechiseled:exposed_copper_block_gears": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_gears"
+    },
+    "rechiseled:weathered_copper_block_gears": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_gears"
+    },
+    "rechiseled:copper_block_gears_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_gears_connecting"
+    },
+    "rechiseled:exposed_copper_block_gears_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_gears_connecting"
+    },
+    "rechiseled:weathered_copper_block_gears_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_gears_connecting"
+    },
+    "rechiseled:copper_block_gears_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_gears_stairs"
+    },
+    "rechiseled:exposed_copper_block_gears_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_gears_stairs"
+    },
+    "rechiseled:weathered_copper_block_gears_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_gears_stairs"
+    },
+    "rechiseled:copper_block_gears_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_gears_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_gears_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_gears_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_gears_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_gears_stairs_connecting"
+    },
+    "rechiseled:copper_block_gears_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_gears_slab"
+    },
+    "rechiseled:exposed_copper_block_gears_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_gears_slab"
+    },
+    "rechiseled:weathered_copper_block_gears_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_gears_slab"
+    },
+    "rechiseled:copper_block_gears_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_gears_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_gears_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_gears_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_gears_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_gears_slab_connecting"
+    },
+    "rechiseled:copper_block_lines": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_lines"
+    },
+    "rechiseled:exposed_copper_block_lines": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_lines"
+    },
+    "rechiseled:weathered_copper_block_lines": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_lines"
+    },
+    "rechiseled:copper_block_lines_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_lines_connecting"
+    },
+    "rechiseled:exposed_copper_block_lines_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_lines_connecting"
+    },
+    "rechiseled:weathered_copper_block_lines_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_lines_connecting"
+    },
+    "rechiseled:copper_block_lines_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_lines_stairs"
+    },
+    "rechiseled:exposed_copper_block_lines_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_lines_stairs"
+    },
+    "rechiseled:weathered_copper_block_lines_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_lines_stairs"
+    },
+    "rechiseled:copper_block_lines_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_lines_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_lines_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_lines_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_lines_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_lines_stairs_connecting"
+    },
+    "rechiseled:copper_block_lines_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_lines_slab"
+    },
+    "rechiseled:exposed_copper_block_lines_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_lines_slab"
+    },
+    "rechiseled:weathered_copper_block_lines_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_lines_slab"
+    },
+    "rechiseled:copper_block_lines_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_lines_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_lines_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_lines_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_lines_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_lines_slab_connecting"
+    },
+    "rechiseled:copper_block_pattern": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pattern"
+    },
+    "rechiseled:exposed_copper_block_pattern": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pattern"
+    },
+    "rechiseled:weathered_copper_block_pattern": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pattern"
+    },
+    "rechiseled:copper_block_pattern_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pattern_connecting"
+    },
+    "rechiseled:exposed_copper_block_pattern_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pattern_connecting"
+    },
+    "rechiseled:weathered_copper_block_pattern_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pattern_connecting"
+    },
+    "rechiseled:copper_block_pattern_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pattern_stairs"
+    },
+    "rechiseled:exposed_copper_block_pattern_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pattern_stairs"
+    },
+    "rechiseled:weathered_copper_block_pattern_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pattern_stairs"
+    },
+    "rechiseled:copper_block_pattern_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pattern_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_pattern_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pattern_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_pattern_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pattern_stairs_connecting"
+    },
+    "rechiseled:copper_block_pattern_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pattern_slab"
+    },
+    "rechiseled:exposed_copper_block_pattern_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pattern_slab"
+    },
+    "rechiseled:weathered_copper_block_pattern_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pattern_slab"
+    },
+    "rechiseled:copper_block_pattern_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pattern_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_pattern_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pattern_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_pattern_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pattern_slab_connecting"
+    },
+    "rechiseled:copper_block_pillar": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pillar"
+    },
+    "rechiseled:exposed_copper_block_pillar": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pillar"
+    },
+    "rechiseled:weathered_copper_block_pillar": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pillar"
+    },
+    "rechiseled:copper_block_pillar_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pillar_connecting"
+    },
+    "rechiseled:exposed_copper_block_pillar_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pillar_connecting"
+    },
+    "rechiseled:weathered_copper_block_pillar_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pillar_connecting"
+    },
+    "rechiseled:copper_block_pillar_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pillar_stairs"
+    },
+    "rechiseled:exposed_copper_block_pillar_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pillar_stairs"
+    },
+    "rechiseled:weathered_copper_block_pillar_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pillar_stairs"
+    },
+    "rechiseled:copper_block_pillar_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pillar_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_pillar_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pillar_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_pillar_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pillar_stairs_connecting"
+    },
+    "rechiseled:copper_block_pillar_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pillar_slab"
+    },
+    "rechiseled:exposed_copper_block_pillar_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pillar_slab"
+    },
+    "rechiseled:weathered_copper_block_pillar_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pillar_slab"
+    },
+    "rechiseled:copper_block_pillar_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_pillar_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_pillar_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_pillar_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_pillar_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_pillar_slab_connecting"
+    },
+    "rechiseled:copper_block_polished": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_polished"
+    },
+    "rechiseled:exposed_copper_block_polished": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_polished"
+    },
+    "rechiseled:weathered_copper_block_polished": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_polished"
+    },
+    "rechiseled:copper_block_polished_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_polished_connecting"
+    },
+    "rechiseled:exposed_copper_block_polished_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_polished_connecting"
+    },
+    "rechiseled:weathered_copper_block_polished_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_polished_connecting"
+    },
+    "rechiseled:copper_block_polished_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_polished_stairs"
+    },
+    "rechiseled:exposed_copper_block_polished_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_polished_stairs"
+    },
+    "rechiseled:weathered_copper_block_polished_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_polished_stairs"
+    },
+    "rechiseled:copper_block_polished_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_polished_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_polished_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_polished_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_polished_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_polished_stairs_connecting"
+    },
+    "rechiseled:copper_block_polished_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_polished_slab"
+    },
+    "rechiseled:exposed_copper_block_polished_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_polished_slab"
+    },
+    "rechiseled:weathered_copper_block_polished_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_polished_slab"
+    },
+    "rechiseled:copper_block_polished_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_polished_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_polished_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_polished_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_polished_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_polished_slab_connecting"
+    },
+    "rechiseled:copper_block_shafts": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_shafts"
+    },
+    "rechiseled:exposed_copper_block_shafts": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_shafts"
+    },
+    "rechiseled:weathered_copper_block_shafts": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_shafts"
+    },
+    "rechiseled:copper_block_shafts_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_shafts_connecting"
+    },
+    "rechiseled:exposed_copper_block_shafts_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_shafts_connecting"
+    },
+    "rechiseled:weathered_copper_block_shafts_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_shafts_connecting"
+    },
+    "rechiseled:copper_block_shafts_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_shafts_stairs"
+    },
+    "rechiseled:exposed_copper_block_shafts_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_shafts_stairs"
+    },
+    "rechiseled:weathered_copper_block_shafts_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_shafts_stairs"
+    },
+    "rechiseled:copper_block_shafts_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_shafts_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_shafts_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_shafts_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_shafts_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_shafts_stairs_connecting"
+    },
+    "rechiseled:copper_block_shafts_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_shafts_slab"
+    },
+    "rechiseled:exposed_copper_block_shafts_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_shafts_slab"
+    },
+    "rechiseled:weathered_copper_block_shafts_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_shafts_slab"
+    },
+    "rechiseled:copper_block_shafts_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_shafts_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_shafts_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_shafts_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_shafts_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_shafts_slab_connecting"
+    },
+    "rechiseled:copper_block_small_bricks": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_small_bricks"
+    },
+    "rechiseled:exposed_copper_block_small_bricks": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_small_bricks"
+    },
+    "rechiseled:weathered_copper_block_small_bricks": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_small_bricks"
+    },
+    "rechiseled:copper_block_small_bricks_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_small_bricks_connecting"
+    },
+    "rechiseled:exposed_copper_block_small_bricks_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_small_bricks_connecting"
+    },
+    "rechiseled:weathered_copper_block_small_bricks_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_small_bricks_connecting"
+    },
+    "rechiseled:copper_block_small_bricks_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_small_bricks_stairs"
+    },
+    "rechiseled:exposed_copper_block_small_bricks_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_small_bricks_stairs"
+    },
+    "rechiseled:weathered_copper_block_small_bricks_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_small_bricks_stairs"
+    },
+    "rechiseled:copper_block_small_bricks_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_small_bricks_stairs_connecting"
+    },
+    "rechiseled:exposed_copper_block_small_bricks_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_small_bricks_stairs_connecting"
+    },
+    "rechiseled:weathered_copper_block_small_bricks_stairs_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_small_bricks_stairs_connecting"
+    },
+    "rechiseled:copper_block_small_bricks_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_small_bricks_slab"
+    },
+    "rechiseled:exposed_copper_block_small_bricks_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_small_bricks_slab"
+    },
+    "rechiseled:weathered_copper_block_small_bricks_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_small_bricks_slab"
+    },
+    "rechiseled:copper_block_small_bricks_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_small_bricks_slab_connecting"
+    },
+    "rechiseled:exposed_copper_block_small_bricks_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_small_bricks_slab_connecting"
+    },
+    "rechiseled:weathered_copper_block_small_bricks_slab_connecting": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_small_bricks_slab_connecting"
+    },
+    "rechiseled:copper_block_smooth": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_smooth"
+    },
+    "rechiseled:exposed_copper_block_smooth": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_smooth"
+    },
+    "rechiseled:weathered_copper_block_smooth": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_smooth"
+    },
+    "rechiseled:copper_block_smooth_stairs": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_smooth_stairs"
+    },
+    "rechiseled:exposed_copper_block_smooth_stairs": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_smooth_stairs"
+    },
+    "rechiseled:weathered_copper_block_smooth_stairs": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_smooth_stairs"
+    },
+    "rechiseled:copper_block_smooth_slab": {
+      "next_oxidation_stage": "rechiseled:exposed_copper_block_smooth_slab"
+    },
+    "rechiseled:exposed_copper_block_smooth_slab": {
+      "next_oxidation_stage": "rechiseled:weathered_copper_block_smooth_slab"
+    },
+    "rechiseled:weathered_copper_block_smooth_slab": {
+      "next_oxidation_stage": "rechiseled:oxidized_copper_block_smooth_slab"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "rechiseled:block/oxidized_copper_block_lines",
+    "side": "rechiseled:block/oxidized_copper_block_lines",
+    "top": "rechiseled:block/oxidized_copper_block_lines"
+  }
+}
