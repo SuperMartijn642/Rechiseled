@@ -4,6 +4,8 @@
   "package": "${mod_package}.${mixin_package}",
   "compatibilityLevel": "${mixin_compatibility_level}",
   "mixins": [
+    "HoneycombItemMixin",
+    "LightningBoltMixin",
     "MinecraftServerMixin",
     "PlayerListMixin",
     "ReloadableServerResourcesMixin",

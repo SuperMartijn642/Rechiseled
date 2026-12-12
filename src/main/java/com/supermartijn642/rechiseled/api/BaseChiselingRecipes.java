@@ -32,6 +32,7 @@ public final class BaseChiselingRecipes {
     public static final Identifier DIRT = location("dirt");
     public static final Identifier EMERALD_BLOCK = location("emerald_block");
     public static final Identifier END_STONE = location("end_stone");
+    public static final Identifier EXPOSED_COPPER_BLOCK = location("exposed_copper_block");
     public static final Identifier GLOWSTONE = location("glowstone");
     public static final Identifier GOLD_BLOCK = location("gold_block");
     public static final Identifier GRANITE = location("granite");
@@ -44,6 +45,7 @@ public final class BaseChiselingRecipes {
     public static final Identifier NETHERITE_BLOCK = location("netherite_block");
     public static final Identifier OAK_PLANKS = location("oak_planks");
     public static final Identifier OBSIDIAN = location("obsidian");
+    public static final Identifier OXIDIZED_COPPER_BLOCK = location("oxidized_copper_block");
     public static final Identifier PALE_OAK_PLANKS = location("pale_oak_planks");
     public static final Identifier PRISMARINE_BRICKS = location("prismarine_bricks");
     public static final Identifier PURPUR_BLOCK = location("purpur_block");
@@ -55,6 +57,11 @@ public final class BaseChiselingRecipes {
     public static final Identifier SPRUCE_PLANKS = location("spruce_planks");
     public static final Identifier STONE = location("stone");
     public static final Identifier WARPED_PLANKS = location("warped_planks");
+    public static final Identifier WAXED_COPPER_BLOCK = location("waxed_copper_block");
+    public static final Identifier WAXED_EXPOSED_COPPER_BLOCK = location("waxed_exposed_copper_block");
+    public static final Identifier WAXED_OXIDIZED_COPPER_BLOCK = location("waxed_oxidized_copper_block");
+    public static final Identifier WAXED_WEATHERED_COPPER_BLOCK = location("waxed_weathered_copper_block");
+    public static final Identifier WEATHERED_COPPER_BLOCK = location("weathered_copper_block");
 
     private static Identifier location(String name){
         return Rechiseled.identifier(name);

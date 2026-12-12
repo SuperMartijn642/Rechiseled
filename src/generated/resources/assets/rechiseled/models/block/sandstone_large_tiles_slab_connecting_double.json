@@ -9,8 +9,13 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:sandstone_large_tiles_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:sandstone_large_tiles_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -24,8 +29,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:sandstone_large_tiles_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:sandstone_large_tiles_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
@@ -47,8 +57,13 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:sandstone_large_tiles_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:sandstone_large_tiles_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -62,8 +77,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:sandstone_large_tiles_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:sandstone_large_tiles_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:and",
@@ -119,8 +139,13 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:sandstone_large_tiles_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:sandstone_large_tiles_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -134,8 +159,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:sandstone_large_tiles_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:sandstone_large_tiles_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
