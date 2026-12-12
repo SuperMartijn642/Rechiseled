@@ -38,14 +38,14 @@ public class ChiselingRecipeManagerImpl implements ChiselingRecipeManager {
     @Override
     public List<ChiselingRecipe> getAllRecipes(){
         if(this.recipes == null)
-            throw new IllegalStateException("Recipes can only be queried when in a game!");
+            throw new IllegalStateException("Chiseling recipes were never loaded! Another mod probably replaced or cancelled 'GameData#fireRegistryEvents'!");
         return this.recipes;
     }
 
     @Override
     public @Nullable ChiselingRecipe getRecipeForItem(ItemWithMeta item){
         if(this.recipes == null)
-            throw new IllegalStateException("Recipes can only be queried when in a game!");
+            throw new IllegalStateException("Chiseling recipes were never loaded! Another mod probably replaced or cancelled 'GameData#fireRegistryEvents'!");
         for(ChiselingRecipe recipe : this.recipes){
             if(recipe.contains(item))
                 return recipe;
