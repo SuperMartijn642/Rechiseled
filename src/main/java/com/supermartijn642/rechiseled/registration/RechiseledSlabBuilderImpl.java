@@ -5,8 +5,10 @@ import com.supermartijn642.rechiseled.api.blocks.BlockSpecification;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledSlabBuilder;
 import com.supermartijn642.rechiseled.blocks.RechiseledGlassSlabBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledSlabBlock;
+import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringSlabBlock;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.WeatheringCopper;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 /**
@@ -21,6 +23,9 @@ public class RechiseledSlabBuilderImpl extends RechiseledCommonBlockBuilderImpl<
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, ResourceLocation identifier){
         //noinspection deprecation
         BlockBehaviour.Properties vanillaProperties = properties.toUnderlying();
+        WeatheringCopper.WeatherState weatherState = ((RechiseledBlockBuilderImpl)this.parent).getWeatherState();
+        if(weatherState != null)
+            return new RechiseledWeatheringSlabBlock(weatherState, connecting, vanillaProperties);
         if(specification == BlockSpecification.BASIC || specification == BlockSpecification.PILLAR)
             return new RechiseledSlabBlock(connecting, vanillaProperties);
         if(specification == BlockSpecification.GLASS || specification == BlockSpecification.GLASS_PILLAR)

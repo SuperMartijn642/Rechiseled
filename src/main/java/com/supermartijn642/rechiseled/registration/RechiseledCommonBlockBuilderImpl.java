@@ -29,7 +29,7 @@ import java.util.function.Supplier;
  */
 public abstract class RechiseledCommonBlockBuilderImpl<T extends RechiseledCommonBlockBuilder<?>> implements RechiseledCommonBlockBuilder<T> {
 
-    private final RechiseledCommonBlockBuilderImpl<?> parent;
+    protected final RechiseledCommonBlockBuilderImpl<?> parent;
     protected final RechiseledRegistrationImpl registration;
     protected final String identifier;
     private final String translationSuffix;
