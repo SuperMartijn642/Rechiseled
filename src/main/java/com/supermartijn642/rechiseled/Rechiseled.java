@@ -107,6 +107,7 @@ public class Rechiseled {
         handler.addGenerator(RechiseledLanguageGenerator::new);
         handler.addGenerator(RechiseledRecipeGenerator::new);
         handler.addGenerator(RechiseledBlockModelGenerator::new);
+        handler.addGenerator(RechiseledDataMapGenerator::new);
         REGISTRATION.registerDataProviders();
     }
 }
