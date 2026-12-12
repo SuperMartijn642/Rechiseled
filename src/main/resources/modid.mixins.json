@@ -8,6 +8,7 @@
     "LightningBoltMixin",
     "MinecraftServerMixin",
     "PlayerListMixin",
+    "PortalShapeMixin",
     "ReloadableServerResourcesMixin",
     "ServerPlayerGameModeMixin",
     "VegetationBlockMixin"
