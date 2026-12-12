@@ -7,10 +7,14 @@ import com.supermartijn642.rechiseled.blocks.RechiseledBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledGlassBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledGlassPillarBlock;
 import com.supermartijn642.rechiseled.blocks.RechiseledPillarBlock;
+import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringBlock;
+import com.supermartijn642.rechiseled.blocks.RechiseledWeatheringPillarBlock;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.WeatheringCopper;
 
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
@@ -26,9 +30,49 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     private ResourceLocation recipe;
     private BlockModelType modelType;
     private final Set<ResourceLocation> stairsSlabsBlockTags = new HashSet<>(), stairsSlabsItemTags = new HashSet<>();
+    private WeatheringCopper.WeatherState weatherState;
+    private boolean waxed;
+    private String texture;
+    private List<RechiseledBlockBuilderImpl> connectionGroup;
 
     public RechiseledBlockBuilderImpl(RechiseledRegistrationImpl registration, String identifier){
         super(registration, identifier);
+    }
+
+    public WeatheringCopper.WeatherState getWeatherState(){
+        return this.weatherState;
+    }
+
+    public void setWeatherState(WeatheringCopper.WeatherState weatherState){
+        this.checkMutable();
+        this.weatherState = weatherState;
+    }
+
+    public boolean isWaxed(){
+        return this.waxed;
+    }
+
+    public void setWaxed(boolean waxed){
+        this.checkMutable();
+        this.waxed = waxed;
+    }
+
+    public String getTexture(){
+        return this.texture == null ? this.identifier : this.texture;
+    }
+
+    public void setTexture(String texture){
+        this.checkMutable();
+        this.texture = texture;
+    }
+
+    public List<RechiseledBlockBuilderImpl> getConnectionGroup(){
+        return this.connectionGroup == null ? List.of(this) : this.connectionGroup;
+    }
+
+    public void setConnectionGroup(List<RechiseledBlockBuilderImpl> connectionGroup){
+        this.checkMutable();
+        this.connectionGroup = connectionGroup;
     }
 
     public boolean hasStairs(){
@@ -61,6 +105,12 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
 
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, ResourceLocation identifier){
+        if(this.weatherState != null){
+            if(specification == BlockSpecification.BASIC)
+                return new RechiseledWeatheringBlock(this.weatherState, connecting, properties);
+            if(specification == BlockSpecification.PILLAR)
+                return new RechiseledWeatheringPillarBlock(this.weatherState, connecting, properties);
+        }
         if(specification == BlockSpecification.BASIC)
             return new RechiseledBlock(connecting, properties);
         if(specification == BlockSpecification.PILLAR)
