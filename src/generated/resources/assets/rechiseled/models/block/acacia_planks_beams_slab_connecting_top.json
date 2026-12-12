@@ -81,8 +81,17 @@
                   "type": "fusion:or",
                   "predicates": [
                     {
-                      "type": "fusion:match_block",
-                      "block": "rechiseled:acacia_planks_beams_connecting"
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:or",
+                          "predicates": []
+                        },
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:acacia_planks_beams_connecting"
+                        }
+                      ]
                     },
                     {
                       "type": "fusion:match_state",
@@ -105,8 +114,17 @@
                   }
                 },
                 {
-                  "type": "fusion:match_block",
-                  "block": "rechiseled:acacia_planks_beams_stairs_connecting"
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:or",
+                      "predicates": []
+                    },
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:acacia_planks_beams_stairs_connecting"
+                    }
+                  ]
                 }
               ]
             }
@@ -121,8 +139,17 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:acacia_planks_beams_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:or",
+                  "predicates": []
+                },
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:acacia_planks_beams_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -136,8 +163,17 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:acacia_planks_beams_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:or",
+              "predicates": []
+            },
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:acacia_planks_beams_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",

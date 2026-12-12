@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "rechiseled:exposed_copper_block_shafts_slab_connecting"
+    },
+    {
+      "item": "minecraft:honeycomb"
+    }
+  ],
+  "result": {
+    "id": "rechiseled:waxed_exposed_copper_block_shafts_slab_connecting"
+  }
+}
