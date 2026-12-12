@@ -95,6 +95,8 @@ public class Rechiseled implements ModInitializer {
     private static void registerGenerators(){
         GeneratorRegistrationHandler handler = GeneratorRegistrationHandler.get(MODID);
         handler.addProvider(RechiseledTextureProvider::new);
+        handler.addProvider(RechiseledCopperTextureProvider::new);
+        handler.addGenerator(RechiseledDataMapGenerator::new);
         handler.addGenerator(RechiseledAtlasSourceGenerator::new);
         //noinspection Convert2MethodRef
         handler.addGenerator(cache -> new RechiseledItemInfoGenerator(cache));

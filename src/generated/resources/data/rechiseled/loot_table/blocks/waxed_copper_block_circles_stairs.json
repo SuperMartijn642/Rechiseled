@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "type": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "rechiseled:waxed_copper_block_circles_stairs",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}
