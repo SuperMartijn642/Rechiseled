@@ -5355,6 +5355,2106 @@
     "friction": 0.2
   },
   {
+    "block": "rechiseled:exposed_copper_block_bars",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_bars_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_bars_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_bars_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_bars_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_bars_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_bars",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_bars_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_bars_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_bars_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_bars_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_bars_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_bars",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_bars_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_bars_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_bars_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_bars_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_bars_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_bars",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_bars_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_bars_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_bars_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_bars_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_bars_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_bars",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_bars_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_bars_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_bars_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_bars_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_bars_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_bars",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_bars_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_bars_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_bars_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_bars_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_bars_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_bars",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_bars_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_bars_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_bars_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_bars_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_bars_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_circles",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_circles_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_circles_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_circles_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_circles_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_circles_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_circles",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_circles_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_circles_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_circles_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_circles_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_circles_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_circles",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_circles_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_circles_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_circles_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_circles_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_circles_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_circles",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_circles_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_circles_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_circles_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_circles_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_circles_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_circles",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_circles_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_circles_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_circles_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_circles_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_circles_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_circles",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_circles_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_circles_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_circles_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_circles_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_circles_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_circles",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_circles_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_circles_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_circles_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_circles_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_circles_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_cone",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_cone_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_cone_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_cone",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_cone_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_cone_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_cone",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_cone_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_cone_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_cone",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_cone_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_cone_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_cone",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_cone_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_cone_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_cone",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_cone_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_cone_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_cone",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_cone_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_cone_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_gears",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_gears_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_gears_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_gears_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_gears_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_gears_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_gears",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_gears_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_gears_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_gears_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_gears_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_gears_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_gears",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_gears_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_gears_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_gears_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_gears_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_gears_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_gears",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_gears_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_gears_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_gears_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_gears_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_gears_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_gears",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_gears_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_gears_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_gears_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_gears_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_gears_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_gears",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_gears_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_gears_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_gears_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_gears_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_gears_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_gears",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_gears_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_gears_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_gears_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_gears_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_gears_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_lines",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_lines_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_lines_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_lines_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_lines_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_lines_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_lines",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_lines_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_lines_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_lines_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_lines_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_lines_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_lines",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_lines_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_lines_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_lines_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_lines_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_lines_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_lines",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_lines_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_lines_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_lines_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_lines_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_lines_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_lines",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_lines_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_lines_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_lines_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_lines_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_lines_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_lines",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_lines_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_lines_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_lines_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_lines_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_lines_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_lines",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_lines_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_lines_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_lines_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_lines_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_lines_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pattern",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pattern_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pattern_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pattern_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pattern_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pattern_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pattern",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pattern_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pattern_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pattern_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pattern_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pattern_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pattern",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pattern_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pattern_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pattern_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pattern_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pattern_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pattern",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pattern_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pattern_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pattern_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pattern_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pattern_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pattern",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pattern_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pattern_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pattern_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pattern_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pattern_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pattern",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pattern_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pattern_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pattern_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pattern_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pattern_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pattern",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pattern_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pattern_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pattern_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pattern_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pattern_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pillar",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pillar_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pillar_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pillar_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pillar_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_pillar_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pillar",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pillar_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pillar_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pillar_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pillar_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_pillar_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pillar",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pillar_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pillar_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pillar_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pillar_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_pillar_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pillar",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pillar_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pillar_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pillar_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pillar_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_pillar_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pillar",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pillar_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pillar_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pillar_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pillar_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_pillar_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pillar",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pillar_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pillar_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pillar_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pillar_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_pillar_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pillar",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pillar_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pillar_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pillar_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pillar_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_pillar_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_polished",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_polished_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_polished_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_polished_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_polished_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_polished_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_polished",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_polished_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_polished_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_polished_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_polished_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_polished_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_polished",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_polished_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_polished_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_polished_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_polished_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_polished_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_polished",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_polished_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_polished_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_polished_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_polished_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_polished_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_polished",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_polished_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_polished_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_polished_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_polished_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_polished_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_polished",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_polished_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_polished_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_polished_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_polished_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_polished_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_polished",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_polished_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_polished_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_polished_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_polished_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_polished_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_shafts",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_shafts_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_shafts_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_shafts_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_shafts_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_shafts_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_shafts",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_shafts_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_shafts_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_shafts_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_shafts_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_shafts_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_shafts",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_shafts_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_shafts_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_shafts_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_shafts_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_shafts_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_shafts",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_shafts_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_shafts_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_shafts_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_shafts_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_shafts_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_shafts",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_shafts_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_shafts_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_shafts_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_shafts_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_shafts_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_shafts",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_shafts_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_shafts_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_shafts_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_shafts_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_shafts_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_shafts",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_shafts_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_shafts_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_shafts_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_shafts_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_shafts_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_small_bricks",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_small_bricks_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_small_bricks_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_small_bricks_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_small_bricks_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_small_bricks_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_small_bricks",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_small_bricks_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_small_bricks_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_small_bricks_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_small_bricks_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_small_bricks_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_small_bricks",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_small_bricks_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_small_bricks_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_small_bricks_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_small_bricks_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_small_bricks",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_small_bricks_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_small_bricks_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_small_bricks_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_small_bricks_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_small_bricks_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_small_bricks",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_small_bricks_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_small_bricks_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_small_bricks_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_small_bricks_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_small_bricks",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_small_bricks_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_small_bricks_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_small_bricks_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_small_bricks",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_connecting",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs_connecting",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_smooth",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_smooth_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:exposed_copper_block_smooth_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_smooth",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_smooth_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:weathered_copper_block_smooth_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_smooth",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_smooth_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:oxidized_copper_block_smooth_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_smooth",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_smooth_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_copper_block_smooth_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_smooth",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_smooth_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_exposed_copper_block_smooth_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_smooth",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_smooth_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_weathered_copper_block_smooth_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_smooth",
+    "mass": 9000.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_smooth_stairs",
+    "mass": 6750.0,
+    "friction": 0.2
+  },
+  {
+    "block": "rechiseled:waxed_oxidized_copper_block_smooth_slab",
+    "mass": 4500.0,
+    "friction": 0.2
+  },
+  {
     "block": "rechiseled:crimson_planks_beams",
     "mass": 500.0,
     "friction": 0.5

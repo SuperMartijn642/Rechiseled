@@ -1,0 +1,31 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "type": "minecraft:survives_explosion"
+        }
+      ],
+      "functions": [
+        {
+          "condition": {
+            "blocks": "rechiseled:waxed_oxidized_copper_block_pillar_slab",
+            "state": {
+              "type": "double"
+            },
+            "type": "minecraft:match_block"
+          },
+          "count": 2,
+          "type": "minecraft:set_count"
+        }
+      ],
+      "entries": [
+        {
+          "name": "rechiseled:waxed_oxidized_copper_block_pillar_slab",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}
