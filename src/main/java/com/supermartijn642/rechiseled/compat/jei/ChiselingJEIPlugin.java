@@ -5,7 +5,7 @@ import com.supermartijn642.rechiseled.api.chiseling.ChiselingRecipe;
 import com.supermartijn642.rechiseled.api.chiseling.ChiselingRecipeManager;
 import mezz.jei.api.IModPlugin;
 import mezz.jei.api.JeiPlugin;
-import mezz.jei.api.recipe.RecipeType;
+import mezz.jei.api.recipe.types.IRecipeType;
 import mezz.jei.api.registration.IRecipeCatalystRegistration;
 import mezz.jei.api.registration.IRecipeCategoryRegistration;
 import mezz.jei.api.registration.IRecipeRegistration;
@@ -17,7 +17,7 @@ import net.minecraft.resources.ResourceLocation;
 @JeiPlugin
 public class ChiselingJEIPlugin implements IModPlugin {
 
-    public static final RecipeType<ChiselingRecipe> CHISELING_RECIPE_TYPE = RecipeType.create(Rechiseled.MODID, "chiseling", ChiselingRecipe.class);
+    public static final IRecipeType<ChiselingRecipe> CHISELING_RECIPE_TYPE = IRecipeType.create(Rechiseled.MODID, "chiseling", ChiselingRecipe.class);
 
     @Override
     public ResourceLocation getPluginUid(){
@@ -36,6 +36,6 @@ public class ChiselingJEIPlugin implements IModPlugin {
 
     @Override
     public void registerRecipeCatalysts(IRecipeCatalystRegistration registration){
-        registration.addRecipeCatalyst(Rechiseled.chisel, CHISELING_RECIPE_TYPE);
+        registration.addCraftingStation(CHISELING_RECIPE_TYPE, Rechiseled.chisel);
     }
 }

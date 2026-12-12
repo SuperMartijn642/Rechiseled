@@ -18,8 +18,8 @@ import mezz.jei.api.ingredients.ITypedIngredient;
 import mezz.jei.api.recipe.IFocus;
 import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.RecipeIngredientRole;
-import mezz.jei.api.recipe.RecipeType;
 import mezz.jei.api.recipe.category.IRecipeCategory;
+import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.Item;
@@ -43,7 +43,7 @@ public class ChiselingRecipeCategory implements IRecipeCategory<ChiselingRecipe>
     }
 
     @Override
-    public RecipeType<ChiselingRecipe> getRecipeType(){
+    public IRecipeType<ChiselingRecipe> getRecipeType(){
         return ChiselingJEIPlugin.CHISELING_RECIPE_TYPE;
     }
 
@@ -112,7 +112,7 @@ public class ChiselingRecipeCategory implements IRecipeCategory<ChiselingRecipe>
 
         // Input slot
         IRecipeSlotBuilder input = recipeLayoutBuilder.addSlot(RecipeIngredientRole.INPUT, 1, 28).addRichTooltipCallback(tooltip);
-        inputs.forEach(input::addItemLike);
+        inputs.forEach(input::add);
         if(inputs.stream().anyMatch(focusedInputs::contains))
             input.setBackground(this.focussedSlot, -1, -1);
         else
@@ -121,7 +121,7 @@ public class ChiselingRecipeCategory implements IRecipeCategory<ChiselingRecipe>
         // Output slots
         for(List<Item> items : outputs){
             IRecipeSlotBuilder output = recipeLayoutBuilder.addSlot(RecipeIngredientRole.OUTPUT, 0, 0).addRichTooltipCallback(tooltip);
-            items.forEach(output::addItemLike);
+            items.forEach(output::add);
             if(items.stream().anyMatch(focusedOutputs::contains))
                 output.setBackground(this.focussedSlot, -1, -1);
         }
