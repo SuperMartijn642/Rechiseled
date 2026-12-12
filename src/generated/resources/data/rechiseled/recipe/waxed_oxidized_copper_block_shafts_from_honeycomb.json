@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "waxed_oxidized_copper_block_shafts",
+  "ingredients": [
+    "rechiseled:oxidized_copper_block_shafts",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "rechiseled:waxed_oxidized_copper_block_shafts"
+  }
+}

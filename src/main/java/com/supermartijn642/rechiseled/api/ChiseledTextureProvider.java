@@ -40,6 +40,7 @@ public abstract class ChiseledTextureProvider implements DataProvider {
     private final DataGenerator generator;
     private final ExistingFileHelper existingFileHelper;
     private final Map<Pair<Identifier,Identifier>,PaletteMap> textures = new HashMap<>();
+    private final Map<String,RecoloredTexture> recoloredTextures = new HashMap<>();
     private final Set<String> outputLocations = new HashSet<>();
     private final List<String> oakPlankSuffixes;
 
@@ -83,6 +84,20 @@ public abstract class ChiseledTextureProvider implements DataProvider {
                     Path textureMetadataPath = path.resolve("assets/" + this.modid + "/textures/" + outputLocation + ".png.mcmeta");
                     tasks.add(DataProvider.saveStable(cache, targetTexture.right(), textureMetadataPath));
                 }
+            }
+        }
+        for(Map.Entry<String,RecoloredTexture> entry : this.recoloredTextures.entrySet()){
+            Pair<BufferedImage,JsonObject> texture = this.loadTexture(entry.getValue().texture());
+            Pair<BufferedImage,JsonObject> palette = this.loadTexture(entry.getValue().palette());
+            String outputLocation = entry.getKey();
+
+            TextureMappingTool.applyPalette(texture.left(), palette.left(), new Random(entry.getValue().seed().hashCode()));
+
+            Path texturePath = path.resolve("assets/" + this.modid + "/textures/" + outputLocation + ".png");
+            tasks.add(saveTexture(cache, texture.left(), texturePath));
+            if(texture.right() != null){
+                Path textureMetadataPath = path.resolve("assets/" + this.modid + "/textures/" + outputLocation + ".png.mcmeta");
+                tasks.add(DataProvider.saveStable(cache, texture.right(), textureMetadataPath));
             }
         }
         return CompletableFuture.allOf(tasks.toArray(CompletableFuture[]::new));
@@ -214,6 +229,37 @@ public abstract class ChiseledTextureProvider implements DataProvider {
         for(String suffix : this.oakPlankSuffixes){
             paletteMap.applyToTexture(Rechiseled.identifier("block/oak_planks" + suffix), outputLocation + suffix);
         }
+    }
+
+    /**
+     * Recolors the given texture with the colors of the given palette texture. The colors of both
+     * textures are sorted from dark to light and matched by their share of pixels, i.e. the darkest
+     * 10% of the texture will get the darkest 10% of the palette's colors. A small random part of the
+     * pixels is shifted one color lighter or darker.
+     * <p>
+     * The recolored texture will be saved at <i>assets/<b>modid</b>/textures/<b>outputLocation</b>.png</i>.
+     * @param texture        the texture to recolor
+     * @param palette        the texture to take the colors from
+     * @param seed           seed for the random color shifts, such that the result is the same every time
+     * @param outputLocation location to save the recolored texture at
+     * @throws IllegalArgumentException when {@code outputLocation.trim()} is {@code null} or empty
+     * @throws IllegalStateException    when {@code texture} or {@code palette} does not exist, or when there is already a texture to be generated for {@code outputLocation}
+     */
+    protected void recolorTexture(Identifier texture, Identifier palette, String seed, String outputLocation){
+        if(!this.validateTexture(texture))
+            throw new IllegalStateException("Could not find texture '" + texture + "'!");
+        if(!this.validateTexture(palette))
+            throw new IllegalStateException("Could not find texture '" + palette + "'!");
+        if(outputLocation == null || outputLocation.trim().isEmpty())
+            throw new IllegalArgumentException("Output location must not be empty!");
+        if(!this.outputLocations.add(outputLocation))
+            throw new IllegalStateException("Two or more textures have the same output location: " + outputLocation);
+
+        this.recoloredTextures.put(outputLocation.toLowerCase(Locale.ROOT).trim(), new RecoloredTexture(texture, palette, seed));
+        this.trackTexture(outputLocation);
+    }
+
+    private record RecoloredTexture(Identifier texture, Identifier palette, String seed) {
     }
 
     protected class PaletteMap {

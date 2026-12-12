@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "waxed_exposed_copper_block_lines_stairs_connecting",
+  "ingredients": [
+    "rechiseled:exposed_copper_block_lines_stairs_connecting",
+    "minecraft:honeycomb"
+  ],
+  "result": {
+    "id": "rechiseled:waxed_exposed_copper_block_lines_stairs_connecting"
+  }
+}

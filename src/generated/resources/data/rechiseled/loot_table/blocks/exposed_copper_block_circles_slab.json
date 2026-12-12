@@ -1,0 +1,31 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "type": "minecraft:survives_explosion"
+        }
+      ],
+      "functions": [
+        {
+          "condition": {
+            "blocks": "rechiseled:exposed_copper_block_circles_slab",
+            "state": {
+              "type": "double"
+            },
+            "type": "minecraft:match_block"
+          },
+          "count": 2,
+          "type": "minecraft:set_count"
+        }
+      ],
+      "entries": [
+        {
+          "name": "rechiseled:exposed_copper_block_circles_slab",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "conditions": [
+        {
+          "type": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "name": "rechiseled:oxidized_copper_block_bars",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}

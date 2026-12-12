@@ -5,12 +5,23 @@ import com.supermartijn642.rechiseled.api.BaseChiselingRecipes;
 import com.supermartijn642.rechiseled.api.blocks.BlockSpecification;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledBlockBuilder;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledBlockType;
+import com.supermartijn642.rechiseled.registration.RechiseledBlockBuilderImpl;
+import net.minecraft.resources.Identifier;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.WeatheringCopper;
+import net.minecraft.world.level.block.WeatheringCopperCollection;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 
 /**
@@ -240,18 +251,35 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType COBBLESTONE_WORN_STRIPES = create("cobblestone_worn_stripes", "Weathered Cobblestone Stripes").configure(COBBLESTONE_CONFIGURER).build();
     // Copper block
     private static final Consumer<BlockProperties> COPPER_BLOCK_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.COLOR_ORANGE).requiresCorrectTool().destroyTime(3.0F).explosionResistance(6.0F).sound(SoundType.COPPER);
-    private static final Consumer<RechiseledBlockBuilder> COPPER_BLOCK_CONFIGURER = b -> b.properties(COPPER_BLOCK_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.COPPER_BLOCK.weathering().unaffected()).recipe(BaseChiselingRecipes.COPPER_BLOCK).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("copper_block")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("copper_block_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("copper_block_slabs")));
-    public static final RechiseledBlockType COPPER_BLOCK_BARS = create("copper_block_bars", "Copper Bars Block").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_CIRCLES = create("copper_block_circles", "Copper Block Circles").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_CONE = create("copper_block_cone", "Copper Cone Block").configure(COPPER_BLOCK_CONFIGURER).noConnectingVariant().build();
-    public static final RechiseledBlockType COPPER_BLOCK_GEARS = create("copper_block_gears", "Copper Block Gears").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_LINES = create("copper_block_lines", "Copper Block Lines").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_PATTERN = create("copper_block_pattern", "Copper Block Pattern").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_PILLAR = create("copper_block_pillar", "Copper Block Pillar").configure(COPPER_BLOCK_CONFIGURER).specification(BlockSpecification.PILLAR).build();
-    public static final RechiseledBlockType COPPER_BLOCK_POLISHED = create("copper_block_polished", "Polished Block of Copper").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_SHAFTS = create("copper_block_shafts", "Copper Shafts Block").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_SMALL_BRICKS = create("copper_block_small_bricks", "Small Copper Bricks").configure(COPPER_BLOCK_CONFIGURER).build();
-    public static final RechiseledBlockType COPPER_BLOCK_SMOOTH = create("copper_block_smooth", "Smooth Block of Copper").configure(COPPER_BLOCK_CONFIGURER).noConnectingVariant().build();
+    private static final WeatheringCopperCollection<CopperStage> COPPER_BLOCK_STAGES = new WeatheringCopperCollection<>(
+        new WeatheringCopperCollection.ByState<>(
+            new CopperStage(WeatheringCopper.WeatherState.UNAFFECTED, false, BaseChiselingRecipes.COPPER_BLOCK, ""),
+            new CopperStage(WeatheringCopper.WeatherState.EXPOSED, false, BaseChiselingRecipes.EXPOSED_COPPER_BLOCK, "Exposed "),
+            new CopperStage(WeatheringCopper.WeatherState.WEATHERED, false, BaseChiselingRecipes.WEATHERED_COPPER_BLOCK, "Weathered "),
+            new CopperStage(WeatheringCopper.WeatherState.OXIDIZED, false, BaseChiselingRecipes.OXIDIZED_COPPER_BLOCK, "Oxidized ")
+        ),
+        new WeatheringCopperCollection.ByState<>(
+            new CopperStage(WeatheringCopper.WeatherState.UNAFFECTED, true, BaseChiselingRecipes.WAXED_COPPER_BLOCK, "Waxed "),
+            new CopperStage(WeatheringCopper.WeatherState.EXPOSED, true, BaseChiselingRecipes.WAXED_EXPOSED_COPPER_BLOCK, "Waxed Exposed "),
+            new CopperStage(WeatheringCopper.WeatherState.WEATHERED, true, BaseChiselingRecipes.WAXED_WEATHERED_COPPER_BLOCK, "Waxed Weathered "),
+            new CopperStage(WeatheringCopper.WeatherState.OXIDIZED, true, BaseChiselingRecipes.WAXED_OXIDIZED_COPPER_BLOCK, "Waxed Oxidized ")
+        )
+    );
+    private static final WeatheringCopperCollection.ByState<MapColor> COPPER_BLOCK_MAP_COLORS = new WeatheringCopperCollection.ByState<>(MapColor.COLOR_ORANGE, MapColor.TERRACOTTA_LIGHT_GRAY, MapColor.WARPED_STEM, MapColor.WARPED_NYLIUM);
+    private static final List<CopperShape> COPPER_BLOCK_SHAPES = new ArrayList<>();
+    public static final RechiseledBlockType COPPER_BLOCK_BARS = copper("copper_block_bars", "Copper Bars Block", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_CIRCLES = copper("copper_block_circles", "Copper Block Circles", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_CONE = copper("copper_block_cone", "Copper Cone Block", RechiseledBlockBuilder::noConnectingVariant);
+    public static final RechiseledBlockType COPPER_BLOCK_GEARS = copper("copper_block_gears", "Copper Block Gears", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_LINES = copper("copper_block_lines", "Copper Block Lines", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_PATTERN = copper("copper_block_pattern", "Copper Block Pattern", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_PILLAR = copper("copper_block_pillar", "Copper Block Pillar", b -> b.specification(BlockSpecification.PILLAR));
+    public static final RechiseledBlockType COPPER_BLOCK_POLISHED = copper("copper_block_polished", "Polished Block of Copper", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_SHAFTS = copper("copper_block_shafts", "Copper Shafts Block", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_SMALL_BRICKS = copper("copper_block_small_bricks", "Small Copper Bricks", b -> {});
+    public static final RechiseledBlockType COPPER_BLOCK_SMOOTH = copper("copper_block_smooth", "Smooth Block of Copper", RechiseledBlockBuilder::noConnectingVariant);
+    private static final List<WeatheringCopperCollection<RechiseledBlockType>> COPPER_BLOCKS = createCopperStages();
+    private static Map<Block,Block> copperOxidations, copperOxidationReversals, copperWaxings, copperWaxingReversals;
     // Crimson planks
     private static final Consumer<BlockProperties> CRIMSON_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.CRIMSON_STEM).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.NETHER_WOOD);
     private static final Consumer<RechiseledBlockBuilder> CRIMSON_PLANKS_CONFIGURER = b -> b.properties(CRIMSON_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.CRIMSON_PLANKS).recipe(BaseChiselingRecipes.CRIMSON_PLANKS).blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location()).itemAndBlockTag(Rechiseled.identifier("crimson_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("crimson_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("crimson_planks_slabs")));
@@ -843,7 +871,127 @@ public class RechiseledBlocks {
         return Rechiseled.REGISTRATION.block(identifier).translation(translation);
     }
 
+    private static RechiseledBlockType copper(String identifier, String translation, Consumer<RechiseledBlockBuilder> configurer){
+        List<RechiseledBlockBuilderImpl> connectionGroup = new ArrayList<>();
+        RechiseledBlockType unaffected = copperStage(COPPER_BLOCK_STAGES.weathering().unaffected(), identifier, translation, configurer, connectionGroup);
+        COPPER_BLOCK_SHAPES.add(new CopperShape(identifier, translation, configurer, connectionGroup, unaffected));
+        return unaffected;
+    }
+
+    private static RechiseledBlockType copperStage(CopperStage stage, String identifier, String translation, Consumer<RechiseledBlockBuilder> configurer, List<RechiseledBlockBuilderImpl> connectionGroup){
+        String prefix = stage.prefix();
+        RechiseledBlockBuilderImpl builder = (RechiseledBlockBuilderImpl)create(prefix + identifier, stage.translation() + translation);
+        builder.properties(COPPER_BLOCK_BLOCK_PROPERTIES.andThen(p -> p.mapColor(COPPER_BLOCK_MAP_COLORS.pick(stage.weatherState()))))
+            .miningTagsFrom(() -> Blocks.COPPER_BLOCK.weathering().unaffected())
+            .recipe(stage.recipe())
+            .blockTag(BlockTags.BLOCKS_MOTION_NO_LEAVES.location())
+            .blockTag(BlockTags.COPPER.location())
+            .itemAndBlockTag(Rechiseled.identifier(prefix + "copper_block"))
+            .withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier(prefix + "copper_block_stairs")))
+            .withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier(prefix + "copper_block_slabs")))
+            .configure(configurer);
+        // Waxed blocks don't weather and look the same as their unwaxed stage
+        if(stage.waxed())
+            builder.setTexture(WeatheringCopperCollection.PREFIXES.weathering().pick(stage.weatherState()) + identifier);
+        else
+            builder.setWeatherState(stage.weatherState());
+        builder.setConnectionGroup(connectionGroup);
+        connectionGroup.add(builder);
+        return builder.build();
+    }
+
+    private static List<WeatheringCopperCollection<RechiseledBlockType>> createCopperStages(){
+        // Create the other stages after all unaffected blocks, one stage at a time, such that the creative tab lists them per stage
+        WeatheringCopperCollection<List<RechiseledBlockType>> stages = COPPER_BLOCK_STAGES.map(stage -> {
+            List<RechiseledBlockType> types = new ArrayList<>();
+            for(CopperShape shape : COPPER_BLOCK_SHAPES)
+                types.add(!stage.waxed() && stage.weatherState() == WeatheringCopper.WeatherState.UNAFFECTED ? shape.unaffected() : copperStage(stage, shape.identifier(), shape.translation(), shape.configurer(), shape.connectionGroup()));
+            return types;
+        });
+
+        // Group the stages per shape
+        List<WeatheringCopperCollection<RechiseledBlockType>> blocks = new ArrayList<>();
+        for(int i = 0; i < COPPER_BLOCK_SHAPES.size(); i++){
+            int shape = i;
+            blocks.add(stages.map(types -> types.get(shape)));
+        }
+        return blocks;
+    }
+
+    public static void forEachCopperOxidationPair(BiConsumer<Block,Block> consumer){
+        for(WeatheringCopperCollection<RechiseledBlockType> blocks : COPPER_BLOCKS)
+            blocks.weathering().progressMapping((block, next) -> forEachVariantPair(block, next, consumer));
+    }
+
+    public static void forEachCopperWaxingPair(BiConsumer<Block,Block> consumer){
+        for(WeatheringCopperCollection<RechiseledBlockType> blocks : COPPER_BLOCKS)
+            blocks.zipUnwaxedWaxed((block, waxed) -> forEachVariantPair(block, waxed, consumer));
+    }
+
+    private static void forEachVariantPair(RechiseledBlockType first, RechiseledBlockType second, BiConsumer<Block,Block> consumer){
+        if(first.hasRegularVariant())
+            consumer.accept(first.getRegularBlock(), second.getRegularBlock());
+        if(first.hasConnectingVariant())
+            consumer.accept(first.getConnectingBlock(), second.getConnectingBlock());
+        if(first.hasRegularStairs())
+            consumer.accept(first.getRegularStairs(), second.getRegularStairs());
+        if(first.hasConnectingStairs())
+            consumer.accept(first.getConnectingStairs(), second.getConnectingStairs());
+        if(first.hasRegularSlab())
+            consumer.accept(first.getRegularSlab(), second.getRegularSlab());
+        if(first.hasConnectingSlab())
+            consumer.accept(first.getConnectingSlab(), second.getConnectingSlab());
+    }
+
+    private static void createCopperMaps(){
+        if(copperOxidations != null)
+            return;
+        Map<Block,Block> oxidations = new HashMap<>(), oxidationReversals = new HashMap<>(), waxings = new HashMap<>(), waxingReversals = new HashMap<>();
+        forEachCopperOxidationPair((block, next) -> {
+            oxidations.put(block, next);
+            oxidationReversals.put(next, block);
+        });
+        forEachCopperWaxingPair((block, waxed) -> {
+            waxings.put(block, waxed);
+            waxingReversals.put(waxed, block);
+        });
+        copperOxidationReversals = oxidationReversals;
+        copperWaxings = waxings;
+        copperWaxingReversals = waxingReversals;
+        copperOxidations = oxidations;
+    }
+
+    public static Optional<Block> getNextOxidation(Block block){
+        createCopperMaps();
+        return Optional.ofNullable(copperOxidations.get(block));
+    }
+
+    public static Optional<Block> getPreviousOxidation(Block block){
+        createCopperMaps();
+        return Optional.ofNullable(copperOxidationReversals.get(block));
+    }
+
+    public static Optional<Block> getWaxed(Block block){
+        createCopperMaps();
+        return Optional.ofNullable(copperWaxings.get(block));
+    }
+
+    public static Optional<Block> getUnwaxed(Block block){
+        createCopperMaps();
+        return Optional.ofNullable(copperWaxingReversals.get(block));
+    }
+
     public static void init(){
         // Cause this class to be initialized
+    }
+
+    private record CopperStage(WeatheringCopper.WeatherState weatherState, boolean waxed, Identifier recipe, String translation) {
+
+        String prefix(){
+            return (this.waxed ? WeatheringCopperCollection.PREFIXES.waxed() : WeatheringCopperCollection.PREFIXES.weathering()).pick(this.weatherState);
+        }
+    }
+
+    private record CopperShape(String identifier, String translation, Consumer<RechiseledBlockBuilder> configurer, List<RechiseledBlockBuilderImpl> connectionGroup, RechiseledBlockType unaffected) {
     }
 }

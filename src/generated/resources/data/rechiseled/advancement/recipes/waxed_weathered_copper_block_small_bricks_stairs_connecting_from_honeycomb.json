@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:recipes/root",
+  "display": {
+    "icon": {
+      "id": "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting"
+    },
+    "title": {
+      "translate": "rechiseled.advancement.recipes/waxed_weathered_copper_block_small_bricks_stairs_connecting_from_honeycomb.title"
+    },
+    "description": {
+      "translate": "rechiseled.advancement.recipes/waxed_weathered_copper_block_small_bricks_stairs_connecting_from_honeycomb.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting_from_honeycomb"
+      }
+    },
+    "recipe_condition": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "rechiseled:weathered_copper_block_small_bricks_stairs_connecting"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "recipe_condition"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting_from_honeycomb"
+    ]
+  }
+}
