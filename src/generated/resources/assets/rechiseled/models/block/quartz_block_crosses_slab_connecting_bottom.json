@@ -1,70 +1,11 @@
 {
   "parent": "minecraft:block/slab",
   "textures": {
-    "top": "rechiseled:block/quartz_block_crosses",
+    "side": "rechiseled:block/quartz_block_crosses",
     "bottom": "rechiseled:block/quartz_block_crosses",
-    "side": "rechiseled:block/quartz_block_crosses"
+    "top": "rechiseled:block/quartz_block_crosses"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "block": "rechiseled:quartz_block_crosses_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "block": "rechiseled:quartz_block_crosses_stairs_connecting",
-          "properties": {
-            "half": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:quartz_block_crosses_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:quartz_block_crosses_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:quartz_block_crosses_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:quartz_block_crosses_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -117,8 +58,13 @@
                 {
                   "predicates": [
                     {
-                      "block": "rechiseled:quartz_block_crosses_connecting",
-                      "type": "fusion:match_block"
+                      "predicates": [
+                        {
+                          "block": "rechiseled:quartz_block_crosses_connecting",
+                          "type": "fusion:match_block"
+                        }
+                      ],
+                      "type": "fusion:or"
                     },
                     {
                       "block": "rechiseled:quartz_block_crosses_slab_connecting",
@@ -142,14 +88,88 @@
                   "type": "fusion:match_state"
                 },
                 {
-                  "block": "rechiseled:quartz_block_crosses_stairs_connecting",
-                  "type": "fusion:match_block"
+                  "predicates": [
+                    {
+                      "block": "rechiseled:quartz_block_crosses_stairs_connecting",
+                      "type": "fusion:match_block"
+                    }
+                  ],
+                  "type": "fusion:or"
                 }
               ],
               "type": "fusion:or"
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:quartz_block_crosses_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:quartz_block_crosses_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:quartz_block_crosses_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:quartz_block_crosses_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "block": "rechiseled:quartz_block_crosses_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "block": "rechiseled:quartz_block_crosses_stairs_connecting",
+          "properties": {
+            "half": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

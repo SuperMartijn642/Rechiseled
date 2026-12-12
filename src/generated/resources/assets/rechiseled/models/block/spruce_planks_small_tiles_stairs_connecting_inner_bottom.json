@@ -1,71 +1,23 @@
 {
   "parent": "minecraft:block/inner_stairs",
   "textures": {
-    "top": "rechiseled:block/spruce_planks_small_tiles",
+    "side": "rechiseled:block/spruce_planks_small_tiles",
     "bottom": "rechiseled:block/spruce_planks_small_tiles",
-    "side": "rechiseled:block/spruce_planks_small_tiles"
+    "top": "rechiseled:block/spruce_planks_small_tiles"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "block": "rechiseled:spruce_planks_small_tiles_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:spruce_planks_small_tiles_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:spruce_planks_small_tiles_slab_connecting",
-          "type": "fusion:match_block"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:spruce_planks_small_tiles_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:spruce_planks_small_tiles_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:spruce_planks_small_tiles_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:spruce_planks_small_tiles_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
           "predicates": [
             {
-              "block": "rechiseled:spruce_planks_small_tiles_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:spruce_planks_small_tiles_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:spruce_planks_small_tiles_slab_connecting",
@@ -80,8 +32,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:spruce_planks_small_tiles_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:spruce_planks_small_tiles_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "predicates": [
@@ -128,6 +85,84 @@
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:spruce_planks_small_tiles_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:spruce_planks_small_tiles_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:spruce_planks_small_tiles_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:spruce_planks_small_tiles_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:spruce_planks_small_tiles_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:spruce_planks_small_tiles_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:spruce_planks_small_tiles_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"

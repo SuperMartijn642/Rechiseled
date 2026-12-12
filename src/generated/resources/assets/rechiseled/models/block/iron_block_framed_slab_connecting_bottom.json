@@ -1,70 +1,11 @@
 {
   "parent": "minecraft:block/slab",
   "textures": {
-    "top": "rechiseled:block/iron_block_framed",
+    "side": "rechiseled:block/iron_block_framed",
     "bottom": "rechiseled:block/iron_block_framed",
-    "side": "rechiseled:block/iron_block_framed"
+    "top": "rechiseled:block/iron_block_framed"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "block": "rechiseled:iron_block_framed_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "block": "rechiseled:iron_block_framed_stairs_connecting",
-          "properties": {
-            "half": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:iron_block_framed_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:iron_block_framed_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:iron_block_framed_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:iron_block_framed_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
@@ -117,8 +58,13 @@
                 {
                   "predicates": [
                     {
-                      "block": "rechiseled:iron_block_framed_connecting",
-                      "type": "fusion:match_block"
+                      "predicates": [
+                        {
+                          "block": "rechiseled:iron_block_framed_connecting",
+                          "type": "fusion:match_block"
+                        }
+                      ],
+                      "type": "fusion:or"
                     },
                     {
                       "block": "rechiseled:iron_block_framed_slab_connecting",
@@ -142,14 +88,88 @@
                   "type": "fusion:match_state"
                 },
                 {
-                  "block": "rechiseled:iron_block_framed_stairs_connecting",
-                  "type": "fusion:match_block"
+                  "predicates": [
+                    {
+                      "block": "rechiseled:iron_block_framed_stairs_connecting",
+                      "type": "fusion:match_block"
+                    }
+                  ],
+                  "type": "fusion:or"
                 }
               ],
               "type": "fusion:or"
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:iron_block_framed_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:iron_block_framed_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:iron_block_framed_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:iron_block_framed_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "block": "rechiseled:iron_block_framed_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "block": "rechiseled:iron_block_framed_stairs_connecting",
+          "properties": {
+            "half": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

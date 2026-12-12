@@ -1,71 +1,23 @@
 {
   "parent": "rechiseled:block/inner_stairs_top",
   "textures": {
-    "top": "rechiseled:block/prismarine_bricks_polished",
+    "side": "rechiseled:block/prismarine_bricks_polished",
     "bottom": "rechiseled:block/prismarine_bricks_polished",
-    "side": "rechiseled:block/prismarine_bricks_polished"
+    "top": "rechiseled:block/prismarine_bricks_polished"
   },
   "connections": {
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:prismarine_bricks_polished_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:prismarine_bricks_polished_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:prismarine_bricks_polished_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:prismarine_bricks_polished_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "bottom": {
-      "predicates": [
-        {
-          "block": "rechiseled:prismarine_bricks_polished_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:prismarine_bricks_polished_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:prismarine_bricks_polished_slab_connecting",
-          "type": "fusion:match_block"
-        }
-      ],
-      "type": "fusion:or"
-    },
     "side": {
       "predicates": [
         {
           "predicates": [
             {
-              "block": "rechiseled:prismarine_bricks_polished_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:prismarine_bricks_polished_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:prismarine_bricks_polished_slab_connecting",
@@ -80,8 +32,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:prismarine_bricks_polished_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:prismarine_bricks_polished_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "predicates": [
@@ -128,6 +85,84 @@
             }
           ],
           "type": "fusion:and"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "bottom": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:prismarine_bricks_polished_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:prismarine_bricks_polished_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:prismarine_bricks_polished_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:prismarine_bricks_polished_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:prismarine_bricks_polished_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:prismarine_bricks_polished_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:prismarine_bricks_polished_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

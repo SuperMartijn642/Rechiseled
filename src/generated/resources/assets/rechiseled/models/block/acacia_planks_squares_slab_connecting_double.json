@@ -1,25 +1,29 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "down": "rechiseled:block/acacia_planks_squares",
-    "north": "#side",
-    "particle": "#side",
     "side": "rechiseled:block/acacia_planks_squares",
-    "up": "rechiseled:block/acacia_planks_squares",
-    "east": "#side",
+    "particle": "#side",
+    "north": "#side",
+    "down": "rechiseled:block/acacia_planks_squares",
+    "west": "#side",
     "south": "#side",
-    "west": "#side"
+    "east": "#side",
+    "up": "rechiseled:block/acacia_planks_squares"
   },
   "connections": {
-    "east": "#side",
-    "north": "#side",
+    "west": "#side",
     "up": {
       "predicates": [
         {
           "predicates": [
             {
-              "block": "rechiseled:acacia_planks_squares_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:acacia_planks_squares_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:acacia_planks_squares_slab_connecting",
@@ -34,8 +38,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:acacia_planks_squares_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:acacia_planks_squares_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "block": "rechiseled:acacia_planks_squares_slab_connecting",
@@ -49,50 +58,21 @@
       ],
       "type": "fusion:or"
     },
-    "west": "#side",
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:acacia_planks_squares_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:acacia_planks_squares_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:acacia_planks_squares_stairs_connecting",
-          "type": "fusion:match_block"
-        },
-        {
-          "block": "rechiseled:acacia_planks_squares_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
+    "north": "#side",
+    "east": "#side",
+    "south": "#side",
     "side": {
       "predicates": [
         {
           "predicates": [
             {
-              "block": "rechiseled:acacia_planks_squares_connecting",
-              "type": "fusion:match_block"
+              "predicates": [
+                {
+                  "block": "rechiseled:acacia_planks_squares_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
             },
             {
               "block": "rechiseled:acacia_planks_squares_slab_connecting",
@@ -107,8 +87,13 @@
           "type": "fusion:or"
         },
         {
-          "block": "rechiseled:acacia_planks_squares_stairs_connecting",
-          "type": "fusion:match_block"
+          "predicates": [
+            {
+              "block": "rechiseled:acacia_planks_squares_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
         },
         {
           "predicates": [
@@ -157,7 +142,52 @@
       ],
       "type": "fusion:or"
     },
-    "south": "#side"
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:acacia_planks_squares_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:acacia_planks_squares_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:acacia_planks_squares_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:acacia_planks_squares_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"
