@@ -26,6 +26,18 @@ public class MinecraftServerMixin {
         ChiselingRecipeManagerImpl.get(false).clearRecipes();
     }
 
+    @Inject(
+        method = "run",
+        at = @At(
+            value = "INVOKE",
+            target = "Lnet/minecraft/server/MinecraftServer;initServer()Z",
+            shift = At.Shift.AFTER
+        )
+    )
+    private void afterInitServer(CallbackInfo ci){
+        ChiselingRecipeManagerImpl.ensureRecipesLoaded();
+    }
+
     @ModifyVariable(
         method = "updateSelectedPacks",
         at = @At("STORE"),

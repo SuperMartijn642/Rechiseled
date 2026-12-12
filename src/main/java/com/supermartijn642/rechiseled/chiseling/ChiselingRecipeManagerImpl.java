@@ -42,14 +42,14 @@ public class ChiselingRecipeManagerImpl implements ChiselingRecipeManager {
     @Override
     public List<ChiselingRecipe> getAllRecipes(){
         if(this.recipes == null)
-            throw new IllegalStateException("Recipes can only be queried when in a game!");
+            throw new IllegalStateException("Chiseling recipes were never loaded! Another mod probably replaced or cancelled 'MinecraftServer#updateSelectedPacks'!");
         return this.recipes;
     }
 
     @Override
     public @Nullable ChiselingRecipe getRecipeForItem(IItemProvider item){
         if(this.recipes == null)
-            throw new IllegalStateException("Recipes can only be queried when in a game!");
+            throw new IllegalStateException("Chiseling recipes were never loaded! Another mod probably replaced or cancelled 'MinecraftServer#updateSelectedPacks'!");
         for(ChiselingRecipe recipe : this.recipes){
             if(recipe.contains(item))
                 return recipe;
@@ -135,6 +135,13 @@ public class ChiselingRecipeManagerImpl implements ChiselingRecipeManager {
                 }
             }
         }
+    }
+
+    public static void ensureRecipesLoaded(){
+        if(SERVER.recipes != null)
+            return;
+        Rechiseled.LOGGER.error("Chiseling recipes were not loaded when the server resources finished loading! Another mod likely replaced or cancelled 'MinecraftServer#updateSelectedPacks'. Loading chiseling recipes now instead.");
+        loadRecipes();
     }
 
     public static void loadRecipes(){
