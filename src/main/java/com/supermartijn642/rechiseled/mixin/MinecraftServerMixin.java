@@ -14,6 +14,18 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public class MinecraftServerMixin {
 
     @Inject(
+        method = "runServer",
+        at = @At(
+            value = "INVOKE",
+            target = "Lnet/minecraft/server/MinecraftServer;initServer()Z",
+            shift = At.Shift.AFTER
+        )
+    )
+    private void afterInitServer(CallbackInfo ci){
+        ChiselingRecipeManagerImpl.ensureRecipesLoaded();
+    }
+
+    @Inject(
         method = "stopServer",
         at = @At("TAIL")
     )
