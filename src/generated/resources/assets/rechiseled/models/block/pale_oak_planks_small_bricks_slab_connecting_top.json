@@ -81,8 +81,13 @@
                   "type": "fusion:or",
                   "predicates": [
                     {
-                      "type": "fusion:match_block",
-                      "block": "rechiseled:pale_oak_planks_small_bricks_connecting"
+                      "type": "fusion:or",
+                      "predicates": [
+                        {
+                          "type": "fusion:match_block",
+                          "block": "rechiseled:pale_oak_planks_small_bricks_connecting"
+                        }
+                      ]
                     },
                     {
                       "type": "fusion:match_state",
@@ -105,8 +110,13 @@
                   }
                 },
                 {
-                  "type": "fusion:match_block",
-                  "block": "rechiseled:pale_oak_planks_small_bricks_stairs_connecting"
+                  "type": "fusion:or",
+                  "predicates": [
+                    {
+                      "type": "fusion:match_block",
+                      "block": "rechiseled:pale_oak_planks_small_bricks_stairs_connecting"
+                    }
+                  ]
                 }
               ]
             }
@@ -121,8 +131,13 @@
           "type": "fusion:or",
           "predicates": [
             {
-              "type": "fusion:match_block",
-              "block": "rechiseled:pale_oak_planks_small_bricks_connecting"
+              "type": "fusion:or",
+              "predicates": [
+                {
+                  "type": "fusion:match_block",
+                  "block": "rechiseled:pale_oak_planks_small_bricks_connecting"
+                }
+              ]
             },
             {
               "type": "fusion:match_state",
@@ -136,8 +151,13 @@
           ]
         },
         {
-          "type": "fusion:match_block",
-          "block": "rechiseled:pale_oak_planks_small_bricks_stairs_connecting"
+          "type": "fusion:or",
+          "predicates": [
+            {
+              "type": "fusion:match_block",
+              "block": "rechiseled:pale_oak_planks_small_bricks_stairs_connecting"
+            }
+          ]
         },
         {
           "type": "fusion:match_state",
