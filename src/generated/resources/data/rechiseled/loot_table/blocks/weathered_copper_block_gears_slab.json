@@ -1,0 +1,33 @@
+{
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "functions": [
+        {
+          "conditions": [
+            {
+              "block": "rechiseled:weathered_copper_block_gears_slab",
+              "properties": {
+                "type": "double"
+              },
+              "condition": "minecraft:block_state_property"
+            }
+          ],
+          "count": 2.0,
+          "function": "minecraft:set_count"
+        }
+      ],
+      "entries": [
+        {
+          "name": "rechiseled:weathered_copper_block_gears_slab",
+          "type": "minecraft:item"
+        }
+      ]
+    }
+  ]
+}
