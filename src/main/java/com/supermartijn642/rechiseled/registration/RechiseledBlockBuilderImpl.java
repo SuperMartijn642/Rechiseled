@@ -6,6 +6,7 @@ import com.supermartijn642.rechiseled.api.blocks.*;
 import com.supermartijn642.rechiseled.blocks.*;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.WeatheringCopper;
 
 import java.util.HashSet;
@@ -101,9 +102,14 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, ResourceLocation identifier){
         if(specification == BlockSpecification.BASIC){
+            RechiseledBlock block;
             if(this.weatherState != null)
-                return new RechiseledWeatheringBlock(this.weatherState, connecting, properties);
-            return this.waxed ? new RechiseledWaxedBlock(connecting, properties) : new RechiseledBlock(connecting, properties);
+                block = new RechiseledWeatheringBlock(this.weatherState, connecting, properties);
+            else
+                block = this.waxed ? new RechiseledWaxedBlock(connecting, properties) : new RechiseledBlock(connecting, properties);
+            // Chiseled obsidian can be used as a nether portal frame
+            block.setPortalFrame(this.getMiningTagsBlock() == Blocks.OBSIDIAN);
+            return block;
         }
         if(specification == BlockSpecification.PILLAR){
             if(this.weatherState != null)
@@ -282,14 +288,20 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     @Override
     public RechiseledBlockBuilder blockTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsBlockTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsBlockTags.add(identifier);
+        else
+            this.noStairsSlabsBlockTags.add(identifier);
         return this.blockTag(identifier);
     }
 
     @Override
     public RechiseledBlockBuilder itemTag(ResourceLocation identifier, boolean includeStairsAndSlabs){
         this.checkMutable();
-        this.stairsSlabsItemTags.add(identifier);
+        if(includeStairsAndSlabs)
+            this.stairsSlabsItemTags.add(identifier);
+        else
+            this.noStairsSlabsItemTags.add(identifier);
         return this.itemTag(identifier);
     }
 
