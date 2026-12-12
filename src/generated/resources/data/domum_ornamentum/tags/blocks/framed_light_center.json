@@ -1,0 +1,77 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rechiseled:glowstone_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_crushed",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_crushed_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_smooth_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:glowstone_tiles_connecting",
+      "required": false
+    }
+  ]
+}

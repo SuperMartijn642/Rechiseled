@@ -1,0 +1,1429 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rechiseled:amethyst_block_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_bordered_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_bordered_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_cut",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_cut_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_edged",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_edged_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_jewel",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_shiny",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_shiny_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:amethyst_block_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_bordered_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_bordered_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_chiseled_piglin",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_patterned",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_patterned_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:basalt_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_diagonal_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_diagonal_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:blackstone_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_bundled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_connecting_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_cracked",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_decorated",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_decorated_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_decorated_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_inverted_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_inverted_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_patterned",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_patterned_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_rib",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_skull",
+      "required": false
+    },
+    {
+      "id": "rechiseled:bone_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_carved",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_carved_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_circles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_circles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_compacted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_compacted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_ovals",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_ovals_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:coal_block_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_bars",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_bars_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_circles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_circles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_cone",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_gears",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_gears_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_lines",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_lines_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_shafts",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_shafts_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:copper_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_chiseled_cubes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_chiseled_cubes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_connecting_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_grid",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_grid_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_jewel_block",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_jewel_block_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_rhombuses",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_rhombuses_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_shiny",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_shiny_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_shiny_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:diamond_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_bordered_crosses",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_bordered_crosses_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_bordered_plating",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_bordered_plating_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_clovers",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_clovers_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_crosses",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_crystal",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_crystal_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_patterned",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_patterned_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_patterned_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_patterned_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_plating",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_striped",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_striped_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_waxed",
+      "required": false
+    },
+    {
+      "id": "rechiseled:emerald_block_waxed_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_lines",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_lines_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_scales",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_scales_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_striped",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_striped_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:gold_block_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_connecting_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_framed",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_framed_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_gears",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_gears_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_lines",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_lines_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_patterned",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_patterned_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_pipes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_pipes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_plated",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_processed",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_processed_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_pulverized",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_reinforced",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_sheets",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:iron_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_cobbled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_connecting_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_crushed",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_decorated",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_decorated_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_glossy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_glossy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_inverted_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_inverted_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_mosaic_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_scales",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_scales_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_swirling",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:lapis_block_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_compacted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_compacted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_decorated",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_decorated_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_indented",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_indented_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_meteoric",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_patterned",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_patterned_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherite_block_smooth",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_dented",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_dented_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:netherrack_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_chiseled",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_chiseled_circles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_chiseled_circles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_chiseled_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_chiseled_creeper",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_chiseled_skeleton",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_dark",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_dark_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_pillars",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_pillars_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_spots",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_spots_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:obsidian_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_chiseled_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_chiseled_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_chiseled_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_connecting_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_crosses",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_crosses_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_rows",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_rows_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_scales",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_scales_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:quartz_block_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_bordered_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_brick_bordered",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_chiseled_clovers",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_chiseled_clovers_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_circles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_circles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_compressed",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_compressed_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_crushed",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_patterned",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_patterned_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_pillar",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_pillar_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_polished",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_polished_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_scales",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_scales_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:redstone_block_smooth",
+      "required": false
+    }
+  ]
+}

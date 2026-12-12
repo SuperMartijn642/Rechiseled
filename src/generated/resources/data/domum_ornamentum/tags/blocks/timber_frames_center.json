@@ -1,0 +1,1485 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "rechiseled:acacia_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:acacia_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:birch_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:cherry_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:crimson_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:dark_oak_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:jungle_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:mangrove_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:oak_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:spruce_planks_woven_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_beams",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_beams_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_brick_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_brick_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_brick_paving",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_brick_paving_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_crate",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_crate_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_diagonal_stripes",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_diagonal_stripes_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_diagonal_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_diagonal_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_dotted",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_dotted_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_flooring",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_flooring_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_large_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_large_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_mosaic",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_pattern",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_pattern_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_rotated_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_rotated_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_small_bricks",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_small_bricks_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_small_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_small_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_squares",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_squares_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_tiles",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_tiles_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_wavy",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_wavy_connecting",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_woven",
+      "required": false
+    },
+    {
+      "id": "rechiseled:warped_planks_woven_connecting",
+      "required": false
+    }
+  ]
+}
