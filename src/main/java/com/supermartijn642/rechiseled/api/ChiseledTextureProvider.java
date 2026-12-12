@@ -88,7 +88,7 @@ public abstract class ChiseledTextureProvider implements DataProvider {
         return CompletableFuture.allOf(tasks.toArray(CompletableFuture[]::new));
     }
 
-    private Pair<BufferedImage,JsonObject> loadTexture(ResourceLocation location){
+    protected Pair<BufferedImage,JsonObject> loadTexture(ResourceLocation location){
         if(!this.existingFileHelper.exists(location, PackType.CLIENT_RESOURCES, ".png", "textures"))
             throw new IllegalStateException("Could not find existing texture: " + location);
 
@@ -124,7 +124,7 @@ public abstract class ChiseledTextureProvider implements DataProvider {
     }
 
     @SuppressWarnings("UnstableApiUsage")
-    private static CompletableFuture<?> saveTexture(CachedOutput cache, BufferedImage image, Path path){
+    protected static CompletableFuture<?> saveTexture(CachedOutput cache, BufferedImage image, Path path){
         return CompletableFuture.runAsync(() -> {
             try{
                 ByteArrayOutputStream byteStream = new ByteArrayOutputStream();
@@ -141,7 +141,7 @@ public abstract class ChiseledTextureProvider implements DataProvider {
         return this.existingFileHelper.exists(texture, PackType.CLIENT_RESOURCES, ".png", "textures");
     }
 
-    private void trackTexture(String outputLocation){
+    protected void trackTexture(String outputLocation){
         this.existingFileHelper.trackGenerated(ResourceLocation.fromNamespaceAndPath(this.modid, outputLocation), PackType.CLIENT_RESOURCES, ".png", "textures");
     }
 
