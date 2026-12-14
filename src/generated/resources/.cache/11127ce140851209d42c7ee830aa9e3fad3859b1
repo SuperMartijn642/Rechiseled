@@ -1,4 +1,4 @@
-// 1.21.3	2026-12-13T17:52:50.0246051	Core Lib Generators
+// 1.21.3	2026-12-14T05:01:29.6552056	Core Lib Generators
 cb05af4e8ac7e3897cb791b405f61bd2332564fa assets/minecraft/atlases/blocks.json
 6e360e1b0a77fa58f410338708454a83081843be assets/rechiseled/blockstates/acacia_planks_beams.json
 13ca1be21c1f1d13ceb05a96e2bdf9a33d866cda assets/rechiseled/blockstates/acacia_planks_beams_connecting.json
@@ -13040,13 +13040,19 @@ a3abf20ada3997c9b626d478ec616ce07d49f666 assets/rechiseled/models/item/weathered
 3dace5f8e2d9f3b7e63c8dbf15a8233a88f09db0 assets/rechiseled/models/item/weathered_copper_block_smooth.json
 a40bf26c6ca3a65cae64c06966d47895507e64a7 assets/rechiseled/models/item/weathered_copper_block_smooth_slab.json
 50acfa301ce8df0d21dbc05b531780db577a9dd4 assets/rechiseled/models/item/weathered_copper_block_smooth_stairs.json
+680617b3314718885697d4b1477c34b453bdb733 data/minecraft/tags/block/beacon_base_blocks.json
+1ecbeeb0ac01ccb39c36433d7cf6e1fe6031476b data/minecraft/tags/block/crystal_sound_blocks.json
 830b5615290d75b91446753db5146759c491bddb data/minecraft/tags/block/dirt.json
+23e4971ef7009453e6cd64cf8cb01adc07f6b28e data/minecraft/tags/block/dragon_immune.json
+2d97b4561f90a793d72c0e61cca10b54d724f5de data/minecraft/tags/block/guarded_by_piglins.json
+6be00ed85d642246a155522ba04cfb412ce3aed1 data/minecraft/tags/block/infiniburn_overworld.json
 050c33917a459150cf23b428b5ece6c4dc2a9964 data/minecraft/tags/block/mineable/axe.json
 ea2292f21c5916b0dd1d792fbbb47829410553da data/minecraft/tags/block/mineable/pickaxe.json
 830b5615290d75b91446753db5146759c491bddb data/minecraft/tags/block/mineable/shovel.json
 a72740e38345f884333a224c2640cf1da6e32110 data/minecraft/tags/block/needs_diamond_tool.json
 6b7f941a3feed22816ef84f8fd570dc8ad73077a data/minecraft/tags/block/needs_iron_tool.json
 a62a5cafa26bfa646bce8f237c1b276096c8716c data/minecraft/tags/block/needs_stone_tool.json
+1ecbeeb0ac01ccb39c36433d7cf6e1fe6031476b data/minecraft/tags/block/vibration_resonators.json
 8dec923b22f91abdd74d9197d630434811499d09 data/neoforge/data_maps/block/oxidizables.json
 ef8da2cab10ee391cda17e8af7e48eae87d8ed38 data/neoforge/data_maps/block/waxables.json
 c524265b34efd32773e0cf90e25dad96d444c4b0 data/rechiseled/advancement/recipes/misc/chisel.json
