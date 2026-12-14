@@ -14,6 +14,7 @@ import net.minecraft.data.DataGenerator;
 import net.minecraft.data.DataProvider;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.PackType;
+import net.minecraft.server.packs.resources.Resource;
 import net.minecraftforge.common.data.ExistingFileHelper;
 
 import javax.imageio.ImageIO;
@@ -21,6 +22,7 @@ import java.awt.*;
 import java.awt.image.BufferedImage;
 import java.io.BufferedReader;
 import java.io.ByteArrayOutputStream;
+import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.file.Path;
@@ -92,11 +94,16 @@ public abstract class ChiseledTextureProvider implements DataProvider {
         if(!this.existingFileHelper.exists(location, PackType.CLIENT_RESOURCES, ".png", "textures"))
             throw new IllegalStateException("Could not find existing texture: " + location);
 
-        // Get the metadata
-        boolean hasMetadata = this.existingFileHelper.exists(location, PackType.CLIENT_RESOURCES, ".png.mcmeta", "textures");
+        // Get the metadata, Forge always disables validation in 1.21.4, so ExistingFileHelper#exists returns true for any file
+        Resource metadataResource;
+        try{
+            metadataResource = this.existingFileHelper.getResource(location, PackType.CLIENT_RESOURCES, ".png.mcmeta", "textures");
+        }catch(FileNotFoundException e){
+            metadataResource = null;
+        }
         JsonObject metadata = null;
-        if(hasMetadata){
-            try(BufferedReader reader = this.existingFileHelper.getResource(location, PackType.CLIENT_RESOURCES, ".png.mcmeta", "textures").openAsReader()){
+        if(metadataResource != null){
+            try(BufferedReader reader = metadataResource.openAsReader()){
                 metadata = GSON.fromJson(reader, JsonObject.class);
             }catch(Exception e){
                 throw new RuntimeException("Encountered an exception when trying to load texture metadata: " + location, e);
