@@ -1,3 +1,15 @@
+### Rechiseled 1.3.0
+- Chiseled blocks now weigh the same as their source block in Valkyrien Skies
+- Added a keybind to open the chisel and a belt slot for it with Curios and Trinkets
+- Added exposed, weathered, oxidized and waxed versions of all copper blocks
+- Chiseled blocks now keep functions of their source block like beacon bases and portal frames
+- Fixed filter dropdown in the chisel screen not opening on left click
+- Fixed in-world chiseling ignoring claim protection from mods like FTB Chunks
+- Fixed vanilla dark prismarine stairs and slabs not being chiselable
+- Fixed chisel all dropping items when only armor or offhand slots were empty
+- Fixed machines like clickers not being able to chisel blocks by left-clicking with the chisel
+- Fixed being unable to join worlds when another mod prevents chiseling recipes from loading
+
 ## Update to Minecraft 26.3
 
 ### Rechiseled 1.2.6
