@@ -1,3 +1,12 @@
+### Rechiseled 1.3.0
+- Added a keybind to open the chisel and a belt slot for it with Curios and Trinkets
+- Fixed swapping with number keys in the chisel screen deleting or duplicating items
+- Fixed stairs showing up in the Building Blocks creative tab
+- Fixed in-world chiseling ignoring claim protection from mods like FTB Chunks
+- Fixed chisel all dropping items when only armor or offhand slots were empty
+- Fixed machines like clickers not being able to chisel blocks by left-clicking with the chisel
+- Fixed being unable to join worlds when another mod prevents chiseling recipes from loading
+
 ### Rechiseled 1.2.6b
 - Fixed crash with Had Enough Items
 
