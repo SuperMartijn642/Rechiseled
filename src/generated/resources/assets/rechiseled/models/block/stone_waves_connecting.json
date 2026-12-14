@@ -1,15 +1,61 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/stone_waves",
     "particle": "rechiseled:block/stone_waves",
     "west": "rechiseled:block/stone_waves",
     "up": "rechiseled:block/stone_waves",
     "north": "rechiseled:block/stone_waves",
     "east": "rechiseled:block/stone_waves",
-    "south": "rechiseled:block/stone_waves",
-    "down": "rechiseled:block/stone_waves"
+    "south": "rechiseled:block/stone_waves"
   },
   "connections": {
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:stone_waves_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:stone_waves_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:stone_waves_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:stone_waves_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "west": "#side",
     "up": {
       "predicates": [
@@ -137,52 +183,6 @@
             }
           ],
           "type": "fusion:and"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "predicates": [
-                {
-                  "block": "rechiseled:stone_waves_connecting",
-                  "type": "fusion:match_block"
-                }
-              ],
-              "type": "fusion:or"
-            },
-            {
-              "block": "rechiseled:stone_waves_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:stone_waves_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:stone_waves_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

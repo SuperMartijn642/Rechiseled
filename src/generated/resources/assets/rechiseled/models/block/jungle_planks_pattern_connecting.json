@@ -1,15 +1,61 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/jungle_planks_pattern",
     "particle": "rechiseled:block/jungle_planks_pattern",
     "west": "rechiseled:block/jungle_planks_pattern",
     "up": "rechiseled:block/jungle_planks_pattern",
     "north": "rechiseled:block/jungle_planks_pattern",
     "east": "rechiseled:block/jungle_planks_pattern",
-    "south": "rechiseled:block/jungle_planks_pattern",
-    "down": "rechiseled:block/jungle_planks_pattern"
+    "south": "rechiseled:block/jungle_planks_pattern"
   },
   "connections": {
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:jungle_planks_pattern_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:jungle_planks_pattern_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:jungle_planks_pattern_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:jungle_planks_pattern_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "west": "#side",
     "up": {
       "predicates": [
@@ -137,52 +183,6 @@
             }
           ],
           "type": "fusion:and"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "predicates": [
-                {
-                  "block": "rechiseled:jungle_planks_pattern_connecting",
-                  "type": "fusion:match_block"
-                }
-              ],
-              "type": "fusion:or"
-            },
-            {
-              "block": "rechiseled:jungle_planks_pattern_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:jungle_planks_pattern_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:jungle_planks_pattern_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

@@ -1,15 +1,61 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/cobbled_deepslate_pulverized",
     "particle": "rechiseled:block/cobbled_deepslate_pulverized",
     "west": "rechiseled:block/cobbled_deepslate_pulverized",
     "up": "rechiseled:block/cobbled_deepslate_pulverized",
     "north": "rechiseled:block/cobbled_deepslate_pulverized",
     "east": "rechiseled:block/cobbled_deepslate_pulverized",
-    "south": "rechiseled:block/cobbled_deepslate_pulverized",
-    "down": "rechiseled:block/cobbled_deepslate_pulverized"
+    "south": "rechiseled:block/cobbled_deepslate_pulverized"
   },
   "connections": {
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:cobbled_deepslate_pulverized_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:cobbled_deepslate_pulverized_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:cobbled_deepslate_pulverized_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:cobbled_deepslate_pulverized_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "west": "#side",
     "up": {
       "predicates": [
@@ -137,52 +183,6 @@
             }
           ],
           "type": "fusion:and"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "predicates": [
-                {
-                  "block": "rechiseled:cobbled_deepslate_pulverized_connecting",
-                  "type": "fusion:match_block"
-                }
-              ],
-              "type": "fusion:or"
-            },
-            {
-              "block": "rechiseled:cobbled_deepslate_pulverized_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:cobbled_deepslate_pulverized_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:cobbled_deepslate_pulverized_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

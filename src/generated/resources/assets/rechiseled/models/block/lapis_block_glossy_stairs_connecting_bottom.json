@@ -1,11 +1,43 @@
 {
   "parent": "minecraft:block/stairs",
   "textures": {
+    "top": "rechiseled:block/lapis_block_glossy",
     "side": "rechiseled:block/lapis_block_glossy",
-    "bottom": "rechiseled:block/lapis_block_glossy",
-    "top": "rechiseled:block/lapis_block_glossy"
+    "bottom": "rechiseled:block/lapis_block_glossy"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:lapis_block_glossy_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:lapis_block_glossy_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:lapis_block_glossy_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -131,38 +163,6 @@
             ]
           },
           "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:lapis_block_glossy_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:lapis_block_glossy_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:lapis_block_glossy_slab_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"

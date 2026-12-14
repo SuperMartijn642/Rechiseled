@@ -1,15 +1,61 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/bone_block_bordered",
     "particle": "rechiseled:block/bone_block_bordered",
     "west": "rechiseled:block/bone_block_bordered",
     "up": "rechiseled:block/bone_block_bordered",
     "north": "rechiseled:block/bone_block_bordered",
     "east": "rechiseled:block/bone_block_bordered",
-    "south": "rechiseled:block/bone_block_bordered",
-    "down": "rechiseled:block/bone_block_bordered"
+    "south": "rechiseled:block/bone_block_bordered"
   },
   "connections": {
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:bone_block_bordered_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:bone_block_bordered_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:bone_block_bordered_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:bone_block_bordered_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "west": "#side",
     "up": {
       "predicates": [
@@ -137,52 +183,6 @@
             }
           ],
           "type": "fusion:and"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "predicates": [
-                {
-                  "block": "rechiseled:bone_block_bordered_connecting",
-                  "type": "fusion:match_block"
-                }
-              ],
-              "type": "fusion:or"
-            },
-            {
-              "block": "rechiseled:bone_block_bordered_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:bone_block_bordered_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:bone_block_bordered_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

@@ -1,11 +1,34 @@
 {
   "parent": "minecraft:block/slab",
   "textures": {
+    "top": "rechiseled:block/bone_block_pillar_end",
     "side": "rechiseled:block/bone_block_pillar_side",
-    "bottom": "rechiseled:block/bone_block_pillar_end",
-    "top": "rechiseled:block/bone_block_pillar_end"
+    "bottom": "rechiseled:block/bone_block_pillar_end"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "block": "rechiseled:bone_block_pillar_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "block": "rechiseled:bone_block_pillar_stairs_connecting",
+          "properties": {
+            "half": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -143,29 +166,6 @@
           "block": "rechiseled:bone_block_pillar_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "block": "rechiseled:bone_block_pillar_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "block": "rechiseled:bone_block_pillar_stairs_connecting",
-          "properties": {
-            "half": [
               "bottom"
             ]
           },

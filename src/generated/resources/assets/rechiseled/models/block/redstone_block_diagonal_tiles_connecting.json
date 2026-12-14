@@ -1,15 +1,61 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/redstone_block_diagonal_tiles",
     "particle": "rechiseled:block/redstone_block_diagonal_tiles",
     "west": "rechiseled:block/redstone_block_diagonal_tiles",
     "up": "rechiseled:block/redstone_block_diagonal_tiles",
     "north": "rechiseled:block/redstone_block_diagonal_tiles",
     "east": "rechiseled:block/redstone_block_diagonal_tiles",
-    "south": "rechiseled:block/redstone_block_diagonal_tiles",
-    "down": "rechiseled:block/redstone_block_diagonal_tiles"
+    "south": "rechiseled:block/redstone_block_diagonal_tiles"
   },
   "connections": {
+    "down": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:redstone_block_diagonal_tiles_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:redstone_block_diagonal_tiles_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:redstone_block_diagonal_tiles_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:redstone_block_diagonal_tiles_slab_connecting",
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "west": "#side",
     "up": {
       "predicates": [
@@ -137,52 +183,6 @@
             }
           ],
           "type": "fusion:and"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "down": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "predicates": [
-                {
-                  "block": "rechiseled:redstone_block_diagonal_tiles_connecting",
-                  "type": "fusion:match_block"
-                }
-              ],
-              "type": "fusion:or"
-            },
-            {
-              "block": "rechiseled:redstone_block_diagonal_tiles_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:redstone_block_diagonal_tiles_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:redstone_block_diagonal_tiles_slab_connecting",
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

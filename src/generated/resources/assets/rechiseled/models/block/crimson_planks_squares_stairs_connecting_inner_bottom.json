@@ -1,11 +1,43 @@
 {
   "parent": "minecraft:block/inner_stairs",
   "textures": {
+    "top": "rechiseled:block/crimson_planks_squares",
     "side": "rechiseled:block/crimson_planks_squares",
-    "bottom": "rechiseled:block/crimson_planks_squares",
-    "top": "rechiseled:block/crimson_planks_squares"
+    "bottom": "rechiseled:block/crimson_planks_squares"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:crimson_planks_squares_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:crimson_planks_squares_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:crimson_planks_squares_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -131,38 +163,6 @@
             ]
           },
           "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:crimson_planks_squares_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:crimson_planks_squares_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:crimson_planks_squares_slab_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"

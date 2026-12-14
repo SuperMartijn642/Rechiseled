@@ -1,11 +1,43 @@
 {
   "parent": "minecraft:block/stairs",
   "textures": {
+    "top": "rechiseled:block/amethyst_block_edged",
     "side": "rechiseled:block/amethyst_block_edged",
-    "bottom": "rechiseled:block/amethyst_block_edged",
-    "top": "rechiseled:block/amethyst_block_edged"
+    "bottom": "rechiseled:block/amethyst_block_edged"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_edged_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_edged_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:amethyst_block_edged_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -131,38 +163,6 @@
             ]
           },
           "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:amethyst_block_edged_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:amethyst_block_edged_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:amethyst_block_edged_slab_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"

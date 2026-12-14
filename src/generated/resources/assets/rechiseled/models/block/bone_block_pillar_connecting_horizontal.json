@@ -1,6 +1,7 @@
 {
   "parent": "rechiseled:block/bone_block_pillar_connecting",
   "connections": {
+    "down": "#all",
     "west": "#all",
     "up": "#all",
     "all": {
@@ -8,8 +9,7 @@
     },
     "north": "#all",
     "east": "#all",
-    "south": "#all",
-    "down": "#all"
+    "south": "#all"
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

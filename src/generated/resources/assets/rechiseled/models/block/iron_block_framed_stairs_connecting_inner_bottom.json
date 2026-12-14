@@ -1,11 +1,43 @@
 {
   "parent": "minecraft:block/inner_stairs",
   "textures": {
+    "top": "rechiseled:block/iron_block_framed",
     "side": "rechiseled:block/iron_block_framed",
-    "bottom": "rechiseled:block/iron_block_framed",
-    "top": "rechiseled:block/iron_block_framed"
+    "bottom": "rechiseled:block/iron_block_framed"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:iron_block_framed_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:iron_block_framed_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:iron_block_framed_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -131,38 +163,6 @@
             ]
           },
           "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:iron_block_framed_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:iron_block_framed_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:iron_block_framed_slab_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"

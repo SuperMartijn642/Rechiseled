@@ -1,11 +1,57 @@
 {
   "parent": "rechiseled:block/stairs_top",
   "textures": {
+    "top": "rechiseled:block/spruce_planks_diagonal_stripes",
     "side": "rechiseled:block/spruce_planks_diagonal_stripes",
-    "bottom": "rechiseled:block/spruce_planks_diagonal_stripes",
-    "top": "rechiseled:block/spruce_planks_diagonal_stripes"
+    "bottom": "rechiseled:block/spruce_planks_diagonal_stripes"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:spruce_planks_diagonal_stripes_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "block": "rechiseled:spruce_planks_diagonal_stripes_slab_connecting",
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:spruce_planks_diagonal_stripes_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "block": "rechiseled:spruce_planks_diagonal_stripes_slab_connecting",
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -117,52 +163,6 @@
             }
           ],
           "type": "fusion:or"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "predicates": [
-                {
-                  "block": "rechiseled:spruce_planks_diagonal_stripes_connecting",
-                  "type": "fusion:match_block"
-                }
-              ],
-              "type": "fusion:or"
-            },
-            {
-              "block": "rechiseled:spruce_planks_diagonal_stripes_slab_connecting",
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:spruce_planks_diagonal_stripes_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "block": "rechiseled:spruce_planks_diagonal_stripes_slab_connecting",
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

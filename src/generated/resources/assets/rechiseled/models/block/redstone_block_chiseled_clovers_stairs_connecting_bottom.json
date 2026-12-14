@@ -1,11 +1,43 @@
 {
   "parent": "minecraft:block/stairs",
   "textures": {
+    "top": "rechiseled:block/redstone_block_chiseled_clovers",
     "side": "rechiseled:block/redstone_block_chiseled_clovers",
-    "bottom": "rechiseled:block/redstone_block_chiseled_clovers",
-    "top": "rechiseled:block/redstone_block_chiseled_clovers"
+    "bottom": "rechiseled:block/redstone_block_chiseled_clovers"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:redstone_block_chiseled_clovers_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:redstone_block_chiseled_clovers_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:redstone_block_chiseled_clovers_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -131,38 +163,6 @@
             ]
           },
           "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:redstone_block_chiseled_clovers_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:redstone_block_chiseled_clovers_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:redstone_block_chiseled_clovers_slab_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"

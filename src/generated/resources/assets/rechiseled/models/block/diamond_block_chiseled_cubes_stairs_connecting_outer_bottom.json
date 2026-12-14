@@ -1,11 +1,43 @@
 {
   "parent": "minecraft:block/outer_stairs",
   "textures": {
+    "top": "rechiseled:block/diamond_block_chiseled_cubes",
     "side": "rechiseled:block/diamond_block_chiseled_cubes",
-    "bottom": "rechiseled:block/diamond_block_chiseled_cubes",
-    "top": "rechiseled:block/diamond_block_chiseled_cubes"
+    "bottom": "rechiseled:block/diamond_block_chiseled_cubes"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:diamond_block_chiseled_cubes_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:diamond_block_chiseled_cubes_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:diamond_block_chiseled_cubes_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -131,38 +163,6 @@
             ]
           },
           "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:diamond_block_chiseled_cubes_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:diamond_block_chiseled_cubes_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:diamond_block_chiseled_cubes_slab_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"

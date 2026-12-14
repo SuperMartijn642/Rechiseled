@@ -1,11 +1,131 @@
 {
   "parent": "rechiseled:block/outer_stairs_top",
   "textures": {
+    "top": "rechiseled:block/copper_block_small_bricks",
     "side": "rechiseled:block/copper_block_small_bricks",
-    "bottom": "rechiseled:block/copper_block_small_bricks",
-    "top": "rechiseled:block/copper_block_small_bricks"
+    "bottom": "rechiseled:block/copper_block_small_bricks"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "predicates": [
+            {
+              "predicates": [
+                {
+                  "block": "rechiseled:copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                },
+                {
+                  "block": "rechiseled:exposed_copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                },
+                {
+                  "block": "rechiseled:weathered_copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                },
+                {
+                  "block": "rechiseled:oxidized_copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                },
+                {
+                  "block": "rechiseled:waxed_copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                },
+                {
+                  "block": "rechiseled:waxed_exposed_copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                },
+                {
+                  "block": "rechiseled:waxed_weathered_copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                },
+                {
+                  "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_connecting",
+                  "type": "fusion:match_block"
+                }
+              ],
+              "type": "fusion:or"
+            },
+            {
+              "blocks": [
+                "rechiseled:copper_block_small_bricks_slab_connecting",
+                "rechiseled:exposed_copper_block_small_bricks_slab_connecting",
+                "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
+                "rechiseled:waxed_copper_block_small_bricks_slab_connecting",
+                "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
+                "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting",
+                "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting",
+                "rechiseled:weathered_copper_block_small_bricks_slab_connecting"
+              ],
+              "properties": {
+                "type": [
+                  "double"
+                ]
+              },
+              "type": "fusion:match_state"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:exposed_copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:weathered_copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:oxidized_copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:waxed_copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:waxed_exposed_copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            },
+            {
+              "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "blocks": [
+            "rechiseled:copper_block_small_bricks_slab_connecting",
+            "rechiseled:exposed_copper_block_small_bricks_slab_connecting",
+            "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting",
+            "rechiseled:weathered_copper_block_small_bricks_slab_connecting"
+          ],
+          "properties": {
+            "type": [
+              "top"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -284,126 +404,6 @@
             }
           ],
           "type": "fusion:or"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "predicates": [
-            {
-              "predicates": [
-                {
-                  "block": "rechiseled:copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                },
-                {
-                  "block": "rechiseled:exposed_copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                },
-                {
-                  "block": "rechiseled:weathered_copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                },
-                {
-                  "block": "rechiseled:oxidized_copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                },
-                {
-                  "block": "rechiseled:waxed_copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                },
-                {
-                  "block": "rechiseled:waxed_exposed_copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                },
-                {
-                  "block": "rechiseled:waxed_weathered_copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                },
-                {
-                  "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_connecting",
-                  "type": "fusion:match_block"
-                }
-              ],
-              "type": "fusion:or"
-            },
-            {
-              "blocks": [
-                "rechiseled:copper_block_small_bricks_slab_connecting",
-                "rechiseled:exposed_copper_block_small_bricks_slab_connecting",
-                "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
-                "rechiseled:waxed_copper_block_small_bricks_slab_connecting",
-                "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
-                "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting",
-                "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting",
-                "rechiseled:weathered_copper_block_small_bricks_slab_connecting"
-              ],
-              "properties": {
-                "type": [
-                  "double"
-                ]
-              },
-              "type": "fusion:match_state"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:exposed_copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:weathered_copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:oxidized_copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:waxed_copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:waxed_exposed_copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            },
-            {
-              "block": "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "blocks": [
-            "rechiseled:copper_block_small_bricks_slab_connecting",
-            "rechiseled:exposed_copper_block_small_bricks_slab_connecting",
-            "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting",
-            "rechiseled:weathered_copper_block_small_bricks_slab_connecting"
-          ],
-          "properties": {
-            "type": [
-              "top"
-            ]
-          },
-          "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"

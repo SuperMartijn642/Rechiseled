@@ -1,11 +1,43 @@
 {
   "parent": "minecraft:block/inner_stairs",
   "textures": {
+    "top": "rechiseled:block/netherite_block_pillar_end",
     "side": "rechiseled:block/netherite_block_pillar_side",
-    "bottom": "rechiseled:block/netherite_block_pillar_end",
-    "top": "rechiseled:block/netherite_block_pillar_end"
+    "bottom": "rechiseled:block/netherite_block_pillar_end"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "block": "rechiseled:netherite_block_pillar_connecting",
+          "properties": {
+            "axis": [
+              "y"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:netherite_block_pillar_stairs_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        },
+        {
+          "predicates": [
+            {
+              "block": "rechiseled:netherite_block_pillar_slab_connecting",
+              "type": "fusion:match_block"
+            }
+          ],
+          "type": "fusion:or"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "side": {
       "predicates": [
         {
@@ -131,38 +163,6 @@
             ]
           },
           "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "block": "rechiseled:netherite_block_pillar_connecting",
-          "properties": {
-            "axis": [
-              "y"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:netherite_block_pillar_stairs_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
-        },
-        {
-          "predicates": [
-            {
-              "block": "rechiseled:netherite_block_pillar_slab_connecting",
-              "type": "fusion:match_block"
-            }
-          ],
-          "type": "fusion:or"
         }
       ],
       "type": "fusion:or"
