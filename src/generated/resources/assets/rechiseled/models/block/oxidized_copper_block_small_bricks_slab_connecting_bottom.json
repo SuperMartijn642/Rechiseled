@@ -1,11 +1,52 @@
 {
   "parent": "minecraft:block/slab",
   "textures": {
-    "bottom": "rechiseled:block/oxidized_copper_block_small_bricks",
     "top": "rechiseled:block/oxidized_copper_block_small_bricks",
+    "bottom": "rechiseled:block/oxidized_copper_block_small_bricks",
     "side": "rechiseled:block/oxidized_copper_block_small_bricks"
   },
   "connections": {
+    "top": {
+      "predicates": [
+        {
+          "blocks": [
+            "rechiseled:copper_block_small_bricks_slab_connecting",
+            "rechiseled:exposed_copper_block_small_bricks_slab_connecting",
+            "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting",
+            "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting",
+            "rechiseled:weathered_copper_block_small_bricks_slab_connecting"
+          ],
+          "properties": {
+            "type": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        },
+        {
+          "blocks": [
+            "rechiseled:copper_block_small_bricks_stairs_connecting",
+            "rechiseled:exposed_copper_block_small_bricks_stairs_connecting",
+            "rechiseled:oxidized_copper_block_small_bricks_stairs_connecting",
+            "rechiseled:waxed_copper_block_small_bricks_stairs_connecting",
+            "rechiseled:waxed_exposed_copper_block_small_bricks_stairs_connecting",
+            "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs_connecting",
+            "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting",
+            "rechiseled:weathered_copper_block_small_bricks_stairs_connecting"
+          ],
+          "properties": {
+            "half": [
+              "bottom"
+            ]
+          },
+          "type": "fusion:match_state"
+        }
+      ],
+      "type": "fusion:or"
+    },
     "bottom": {
       "predicates": [
         {
@@ -118,47 +159,6 @@
           ],
           "properties": {
             "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        }
-      ],
-      "type": "fusion:or"
-    },
-    "top": {
-      "predicates": [
-        {
-          "blocks": [
-            "rechiseled:copper_block_small_bricks_slab_connecting",
-            "rechiseled:exposed_copper_block_small_bricks_slab_connecting",
-            "rechiseled:oxidized_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_exposed_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_oxidized_copper_block_small_bricks_slab_connecting",
-            "rechiseled:waxed_weathered_copper_block_small_bricks_slab_connecting",
-            "rechiseled:weathered_copper_block_small_bricks_slab_connecting"
-          ],
-          "properties": {
-            "type": [
-              "bottom"
-            ]
-          },
-          "type": "fusion:match_state"
-        },
-        {
-          "blocks": [
-            "rechiseled:copper_block_small_bricks_stairs_connecting",
-            "rechiseled:exposed_copper_block_small_bricks_stairs_connecting",
-            "rechiseled:oxidized_copper_block_small_bricks_stairs_connecting",
-            "rechiseled:waxed_copper_block_small_bricks_stairs_connecting",
-            "rechiseled:waxed_exposed_copper_block_small_bricks_stairs_connecting",
-            "rechiseled:waxed_oxidized_copper_block_small_bricks_stairs_connecting",
-            "rechiseled:waxed_weathered_copper_block_small_bricks_stairs_connecting",
-            "rechiseled:weathered_copper_block_small_bricks_stairs_connecting"
-          ],
-          "properties": {
-            "half": [
               "bottom"
             ]
           },

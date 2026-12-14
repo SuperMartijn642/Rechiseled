@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/gold_block_bordered",
-    "north": "rechiseled:block/gold_block_bordered",
-    "east": "rechiseled:block/gold_block_bordered",
-    "south": "rechiseled:block/gold_block_bordered",
-    "down": "rechiseled:block/gold_block_bordered",
+    "west": "rechiseled:block/gold_block_bordered",
     "particle": "rechiseled:block/gold_block_bordered",
-    "west": "rechiseled:block/gold_block_bordered"
+    "down": "rechiseled:block/gold_block_bordered",
+    "south": "rechiseled:block/gold_block_bordered",
+    "east": "rechiseled:block/gold_block_bordered",
+    "north": "rechiseled:block/gold_block_bordered",
+    "up": "rechiseled:block/gold_block_bordered"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:gold_block_bordered_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:gold_block_bordered_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

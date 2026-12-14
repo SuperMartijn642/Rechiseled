@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/bone_block_connecting_end",
-    "north": "rechiseled:block/bone_block_connecting_side",
-    "east": "rechiseled:block/bone_block_connecting_side",
-    "south": "rechiseled:block/bone_block_connecting_side",
-    "down": "rechiseled:block/bone_block_connecting_end",
+    "west": "rechiseled:block/bone_block_connecting_side",
     "particle": "rechiseled:block/bone_block_connecting_side",
-    "west": "rechiseled:block/bone_block_connecting_side"
+    "down": "rechiseled:block/bone_block_connecting_end",
+    "south": "rechiseled:block/bone_block_connecting_side",
+    "east": "rechiseled:block/bone_block_connecting_side",
+    "north": "rechiseled:block/bone_block_connecting_side",
+    "up": "rechiseled:block/bone_block_connecting_end"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -43,7 +44,7 @@
           "block": "rechiseled:bone_block_connecting_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -51,9 +52,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -130,7 +128,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -163,15 +164,14 @@
           "block": "rechiseled:bone_block_connecting_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

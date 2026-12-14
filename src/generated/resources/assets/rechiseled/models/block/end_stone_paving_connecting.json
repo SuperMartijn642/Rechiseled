@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/end_stone_paving",
-    "north": "rechiseled:block/end_stone_paving",
-    "east": "rechiseled:block/end_stone_paving",
-    "south": "rechiseled:block/end_stone_paving",
-    "down": "rechiseled:block/end_stone_paving",
+    "west": "rechiseled:block/end_stone_paving",
     "particle": "rechiseled:block/end_stone_paving",
-    "west": "rechiseled:block/end_stone_paving"
+    "down": "rechiseled:block/end_stone_paving",
+    "south": "rechiseled:block/end_stone_paving",
+    "east": "rechiseled:block/end_stone_paving",
+    "north": "rechiseled:block/end_stone_paving",
+    "up": "rechiseled:block/end_stone_paving"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:end_stone_paving_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:end_stone_paving_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

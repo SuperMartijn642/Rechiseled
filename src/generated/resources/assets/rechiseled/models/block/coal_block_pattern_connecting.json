@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/coal_block_pattern",
-    "north": "rechiseled:block/coal_block_pattern",
-    "east": "rechiseled:block/coal_block_pattern",
-    "south": "rechiseled:block/coal_block_pattern",
-    "down": "rechiseled:block/coal_block_pattern",
+    "west": "rechiseled:block/coal_block_pattern",
     "particle": "rechiseled:block/coal_block_pattern",
-    "west": "rechiseled:block/coal_block_pattern"
+    "down": "rechiseled:block/coal_block_pattern",
+    "south": "rechiseled:block/coal_block_pattern",
+    "east": "rechiseled:block/coal_block_pattern",
+    "north": "rechiseled:block/coal_block_pattern",
+    "up": "rechiseled:block/coal_block_pattern"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:coal_block_pattern_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:coal_block_pattern_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

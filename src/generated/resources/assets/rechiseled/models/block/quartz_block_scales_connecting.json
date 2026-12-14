@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/quartz_block_scales",
-    "north": "rechiseled:block/quartz_block_scales",
-    "east": "rechiseled:block/quartz_block_scales",
-    "south": "rechiseled:block/quartz_block_scales",
-    "down": "rechiseled:block/quartz_block_scales",
+    "west": "rechiseled:block/quartz_block_scales",
     "particle": "rechiseled:block/quartz_block_scales",
-    "west": "rechiseled:block/quartz_block_scales"
+    "down": "rechiseled:block/quartz_block_scales",
+    "south": "rechiseled:block/quartz_block_scales",
+    "east": "rechiseled:block/quartz_block_scales",
+    "north": "rechiseled:block/quartz_block_scales",
+    "up": "rechiseled:block/quartz_block_scales"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:quartz_block_scales_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:quartz_block_scales_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

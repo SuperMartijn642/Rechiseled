@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/stone_waves",
-    "north": "rechiseled:block/stone_waves",
-    "east": "rechiseled:block/stone_waves",
-    "south": "rechiseled:block/stone_waves",
-    "down": "rechiseled:block/stone_waves",
+    "west": "rechiseled:block/stone_waves",
     "particle": "rechiseled:block/stone_waves",
-    "west": "rechiseled:block/stone_waves"
+    "down": "rechiseled:block/stone_waves",
+    "south": "rechiseled:block/stone_waves",
+    "east": "rechiseled:block/stone_waves",
+    "north": "rechiseled:block/stone_waves",
+    "up": "rechiseled:block/stone_waves"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:stone_waves_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:stone_waves_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

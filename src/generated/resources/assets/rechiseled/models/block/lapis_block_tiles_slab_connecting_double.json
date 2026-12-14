@@ -1,17 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "down": "rechiseled:block/lapis_block_tiles",
-    "west": "#side",
-    "south": "#side",
-    "east": "#side",
-    "up": "rechiseled:block/lapis_block_tiles",
-    "side": "rechiseled:block/lapis_block_tiles",
     "particle": "#side",
+    "side": "rechiseled:block/lapis_block_tiles",
+    "up": "rechiseled:block/lapis_block_tiles",
+    "east": "#side",
+    "south": "#side",
+    "west": "#side",
+    "down": "rechiseled:block/lapis_block_tiles",
     "north": "#side"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -39,7 +40,7 @@
           "block": "rechiseled:lapis_block_tiles_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -47,9 +48,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -121,7 +119,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -149,15 +150,14 @@
           "block": "rechiseled:lapis_block_tiles_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

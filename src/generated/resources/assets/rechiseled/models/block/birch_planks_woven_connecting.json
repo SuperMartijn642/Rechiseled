@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/birch_planks_woven",
-    "north": "rechiseled:block/birch_planks_woven",
-    "east": "rechiseled:block/birch_planks_woven",
-    "south": "rechiseled:block/birch_planks_woven",
-    "down": "rechiseled:block/birch_planks_woven",
+    "west": "rechiseled:block/birch_planks_woven",
     "particle": "rechiseled:block/birch_planks_woven",
-    "west": "rechiseled:block/birch_planks_woven"
+    "down": "rechiseled:block/birch_planks_woven",
+    "south": "rechiseled:block/birch_planks_woven",
+    "east": "rechiseled:block/birch_planks_woven",
+    "north": "rechiseled:block/birch_planks_woven",
+    "up": "rechiseled:block/birch_planks_woven"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:birch_planks_woven_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:birch_planks_woven_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

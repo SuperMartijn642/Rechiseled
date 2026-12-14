@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/exposed_copper_block_lines",
-    "north": "rechiseled:block/exposed_copper_block_lines",
-    "east": "rechiseled:block/exposed_copper_block_lines",
-    "south": "rechiseled:block/exposed_copper_block_lines",
-    "down": "rechiseled:block/exposed_copper_block_lines",
+    "west": "rechiseled:block/exposed_copper_block_lines",
     "particle": "rechiseled:block/exposed_copper_block_lines",
-    "west": "rechiseled:block/exposed_copper_block_lines"
+    "down": "rechiseled:block/exposed_copper_block_lines",
+    "south": "rechiseled:block/exposed_copper_block_lines",
+    "east": "rechiseled:block/exposed_copper_block_lines",
+    "north": "rechiseled:block/exposed_copper_block_lines",
+    "up": "rechiseled:block/exposed_copper_block_lines"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -122,7 +123,7 @@
           ],
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -130,9 +131,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -297,7 +295,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -409,15 +410,14 @@
           ],
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

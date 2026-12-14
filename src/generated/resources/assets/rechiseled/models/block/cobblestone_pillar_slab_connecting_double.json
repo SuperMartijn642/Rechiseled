@@ -1,17 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "down": "rechiseled:block/cobblestone_pillar_end",
-    "west": "#side",
-    "south": "#side",
-    "east": "#side",
-    "up": "rechiseled:block/cobblestone_pillar_end",
-    "side": "rechiseled:block/cobblestone_pillar_side",
     "particle": "#side",
+    "side": "rechiseled:block/cobblestone_pillar_side",
+    "up": "rechiseled:block/cobblestone_pillar_end",
+    "east": "#side",
+    "south": "#side",
+    "west": "#side",
+    "down": "rechiseled:block/cobblestone_pillar_end",
     "north": "#side"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -44,7 +45,7 @@
           "block": "rechiseled:cobblestone_pillar_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -52,9 +53,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -131,7 +129,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -164,15 +165,14 @@
           "block": "rechiseled:cobblestone_pillar_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

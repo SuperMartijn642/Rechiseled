@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/prismarine_bricks_squares",
-    "north": "rechiseled:block/prismarine_bricks_squares",
-    "east": "rechiseled:block/prismarine_bricks_squares",
-    "south": "rechiseled:block/prismarine_bricks_squares",
-    "down": "rechiseled:block/prismarine_bricks_squares",
+    "west": "rechiseled:block/prismarine_bricks_squares",
     "particle": "rechiseled:block/prismarine_bricks_squares",
-    "west": "rechiseled:block/prismarine_bricks_squares"
+    "down": "rechiseled:block/prismarine_bricks_squares",
+    "south": "rechiseled:block/prismarine_bricks_squares",
+    "east": "rechiseled:block/prismarine_bricks_squares",
+    "north": "rechiseled:block/prismarine_bricks_squares",
+    "up": "rechiseled:block/prismarine_bricks_squares"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:prismarine_bricks_squares_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:prismarine_bricks_squares_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

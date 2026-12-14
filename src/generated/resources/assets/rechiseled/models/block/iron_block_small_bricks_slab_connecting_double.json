@@ -1,17 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "down": "rechiseled:block/iron_block_small_bricks",
-    "west": "#side",
-    "south": "#side",
-    "east": "#side",
-    "up": "rechiseled:block/iron_block_small_bricks",
-    "side": "rechiseled:block/iron_block_small_bricks",
     "particle": "#side",
+    "side": "rechiseled:block/iron_block_small_bricks",
+    "up": "rechiseled:block/iron_block_small_bricks",
+    "east": "#side",
+    "south": "#side",
+    "west": "#side",
+    "down": "rechiseled:block/iron_block_small_bricks",
     "north": "#side"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -39,7 +40,7 @@
           "block": "rechiseled:iron_block_small_bricks_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -47,9 +48,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -121,7 +119,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -149,15 +150,14 @@
           "block": "rechiseled:iron_block_small_bricks_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

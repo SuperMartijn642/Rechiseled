@@ -1,16 +1,17 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
-    "up": "rechiseled:block/jungle_planks_bricks",
-    "north": "rechiseled:block/jungle_planks_bricks",
-    "east": "rechiseled:block/jungle_planks_bricks",
-    "south": "rechiseled:block/jungle_planks_bricks",
-    "down": "rechiseled:block/jungle_planks_bricks",
+    "west": "rechiseled:block/jungle_planks_bricks",
     "particle": "rechiseled:block/jungle_planks_bricks",
-    "west": "rechiseled:block/jungle_planks_bricks"
+    "down": "rechiseled:block/jungle_planks_bricks",
+    "south": "rechiseled:block/jungle_planks_bricks",
+    "east": "rechiseled:block/jungle_planks_bricks",
+    "north": "rechiseled:block/jungle_planks_bricks",
+    "up": "rechiseled:block/jungle_planks_bricks"
   },
   "connections": {
-    "up": {
+    "west": "#side",
+    "down": {
       "predicates": [
         {
           "predicates": [
@@ -38,7 +39,7 @@
           "block": "rechiseled:jungle_planks_bricks_slab_connecting",
           "properties": {
             "type": [
-              "top"
+              "bottom"
             ]
           },
           "type": "fusion:match_state"
@@ -46,9 +47,6 @@
       ],
       "type": "fusion:or"
     },
-    "north": "#side",
-    "east": "#side",
-    "south": "#side",
     "side": {
       "predicates": [
         {
@@ -120,7 +118,10 @@
       ],
       "type": "fusion:or"
     },
-    "down": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
+    "up": {
       "predicates": [
         {
           "predicates": [
@@ -148,15 +149,14 @@
           "block": "rechiseled:jungle_planks_bricks_slab_connecting",
           "properties": {
             "type": [
-              "bottom"
+              "top"
             ]
           },
           "type": "fusion:match_state"
         }
       ],
       "type": "fusion:or"
-    },
-    "west": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"
