@@ -1,16 +1,19 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/cobblestone_dented",
     "north": "#side",
     "particle": "#side",
     "side": "rechiseled:block/cobblestone_dented",
     "up": "rechiseled:block/cobblestone_dented",
     "east": "#side",
     "south": "#side",
-    "west": "#side",
-    "down": "rechiseled:block/cobblestone_dented"
+    "west": "#side"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -184,10 +187,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

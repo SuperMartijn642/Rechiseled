@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/end_stone_squares",
+    "north": "rechiseled:block/end_stone_squares",
     "up": "rechiseled:block/end_stone_squares",
     "west": "rechiseled:block/end_stone_squares",
     "particle": "rechiseled:block/end_stone_squares",
     "down": "rechiseled:block/end_stone_squares",
-    "south": "rechiseled:block/end_stone_squares",
-    "east": "rechiseled:block/end_stone_squares",
-    "north": "rechiseled:block/end_stone_squares"
+    "south": "rechiseled:block/end_stone_squares"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

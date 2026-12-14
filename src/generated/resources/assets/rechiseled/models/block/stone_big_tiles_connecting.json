@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/stone_big_tiles",
+    "north": "rechiseled:block/stone_big_tiles",
     "up": "rechiseled:block/stone_big_tiles",
     "west": "rechiseled:block/stone_big_tiles",
     "particle": "rechiseled:block/stone_big_tiles",
     "down": "rechiseled:block/stone_big_tiles",
-    "south": "rechiseled:block/stone_big_tiles",
-    "east": "rechiseled:block/stone_big_tiles",
-    "north": "rechiseled:block/stone_big_tiles"
+    "south": "rechiseled:block/stone_big_tiles"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

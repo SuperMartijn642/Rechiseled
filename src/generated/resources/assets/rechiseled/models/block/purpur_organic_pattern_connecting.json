@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/purpur_organic_pattern",
+    "north": "rechiseled:block/purpur_organic_pattern",
     "up": "rechiseled:block/purpur_organic_pattern",
     "west": "rechiseled:block/purpur_organic_pattern",
     "particle": "rechiseled:block/purpur_organic_pattern",
     "down": "rechiseled:block/purpur_organic_pattern",
-    "south": "rechiseled:block/purpur_organic_pattern",
-    "east": "rechiseled:block/purpur_organic_pattern",
-    "north": "rechiseled:block/purpur_organic_pattern"
+    "south": "rechiseled:block/purpur_organic_pattern"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

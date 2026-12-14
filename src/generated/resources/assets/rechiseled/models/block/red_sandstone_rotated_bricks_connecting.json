@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/red_sandstone_rotated_bricks",
+    "north": "rechiseled:block/red_sandstone_rotated_bricks",
     "up": "rechiseled:block/red_sandstone_rotated_bricks",
     "west": "rechiseled:block/red_sandstone_rotated_bricks",
     "particle": "rechiseled:block/red_sandstone_rotated_bricks",
     "down": "rechiseled:block/red_sandstone_rotated_bricks",
-    "south": "rechiseled:block/red_sandstone_rotated_bricks",
-    "east": "rechiseled:block/red_sandstone_rotated_bricks",
-    "north": "rechiseled:block/red_sandstone_rotated_bricks"
+    "south": "rechiseled:block/red_sandstone_rotated_bricks"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

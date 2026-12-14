@@ -1,16 +1,19 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/jungle_planks_beams",
     "north": "#side",
     "particle": "#side",
     "side": "rechiseled:block/jungle_planks_beams",
     "up": "rechiseled:block/jungle_planks_beams",
     "east": "#side",
     "south": "#side",
-    "west": "#side",
-    "down": "rechiseled:block/jungle_planks_beams"
+    "west": "#side"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -184,10 +187,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

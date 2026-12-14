@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/emerald_block_waxed",
+    "north": "rechiseled:block/emerald_block_waxed",
     "up": "rechiseled:block/emerald_block_waxed",
     "west": "rechiseled:block/emerald_block_waxed",
     "particle": "rechiseled:block/emerald_block_waxed",
     "down": "rechiseled:block/emerald_block_waxed",
-    "south": "rechiseled:block/emerald_block_waxed",
-    "east": "rechiseled:block/emerald_block_waxed",
-    "north": "rechiseled:block/emerald_block_waxed"
+    "south": "rechiseled:block/emerald_block_waxed"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/mossy_cobblestone_squares",
+    "north": "rechiseled:block/mossy_cobblestone_squares",
     "up": "rechiseled:block/mossy_cobblestone_squares",
     "west": "rechiseled:block/mossy_cobblestone_squares",
     "particle": "rechiseled:block/mossy_cobblestone_squares",
     "down": "rechiseled:block/mossy_cobblestone_squares",
-    "south": "rechiseled:block/mossy_cobblestone_squares",
-    "east": "rechiseled:block/mossy_cobblestone_squares",
-    "north": "rechiseled:block/mossy_cobblestone_squares"
+    "south": "rechiseled:block/mossy_cobblestone_squares"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

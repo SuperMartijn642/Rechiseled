@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/acacia_planks_dotted",
+    "north": "rechiseled:block/acacia_planks_dotted",
     "up": "rechiseled:block/acacia_planks_dotted",
     "west": "rechiseled:block/acacia_planks_dotted",
     "particle": "rechiseled:block/acacia_planks_dotted",
     "down": "rechiseled:block/acacia_planks_dotted",
-    "south": "rechiseled:block/acacia_planks_dotted",
-    "east": "rechiseled:block/acacia_planks_dotted",
-    "north": "rechiseled:block/acacia_planks_dotted"
+    "south": "rechiseled:block/acacia_planks_dotted"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

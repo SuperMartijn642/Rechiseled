@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/diorite_squares",
+    "north": "rechiseled:block/diorite_squares",
     "up": "rechiseled:block/diorite_squares",
     "west": "rechiseled:block/diorite_squares",
     "particle": "rechiseled:block/diorite_squares",
     "down": "rechiseled:block/diorite_squares",
-    "south": "rechiseled:block/diorite_squares",
-    "east": "rechiseled:block/diorite_squares",
-    "north": "rechiseled:block/diorite_squares"
+    "south": "rechiseled:block/diorite_squares"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

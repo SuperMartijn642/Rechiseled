@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/cobblestone_paving",
+    "north": "rechiseled:block/cobblestone_paving",
     "up": "rechiseled:block/cobblestone_paving",
     "west": "rechiseled:block/cobblestone_paving",
     "particle": "rechiseled:block/cobblestone_paving",
     "down": "rechiseled:block/cobblestone_paving",
-    "south": "rechiseled:block/cobblestone_paving",
-    "east": "rechiseled:block/cobblestone_paving",
-    "north": "rechiseled:block/cobblestone_paving"
+    "south": "rechiseled:block/cobblestone_paving"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

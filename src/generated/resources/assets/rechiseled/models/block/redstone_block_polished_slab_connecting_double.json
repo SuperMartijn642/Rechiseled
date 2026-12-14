@@ -1,16 +1,19 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/redstone_block_polished",
     "north": "#side",
     "particle": "#side",
     "side": "rechiseled:block/redstone_block_polished",
     "up": "rechiseled:block/redstone_block_polished",
     "east": "#side",
     "south": "#side",
-    "west": "#side",
-    "down": "rechiseled:block/redstone_block_polished"
+    "west": "#side"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -184,10 +187,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

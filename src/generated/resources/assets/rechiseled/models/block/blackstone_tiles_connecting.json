@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/blackstone_tiles",
+    "north": "rechiseled:block/blackstone_tiles",
     "up": "rechiseled:block/blackstone_tiles",
     "west": "rechiseled:block/blackstone_tiles",
     "particle": "rechiseled:block/blackstone_tiles",
     "down": "rechiseled:block/blackstone_tiles",
-    "south": "rechiseled:block/blackstone_tiles",
-    "east": "rechiseled:block/blackstone_tiles",
-    "north": "rechiseled:block/blackstone_tiles"
+    "south": "rechiseled:block/blackstone_tiles"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

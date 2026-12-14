@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/lapis_block_inverted_tiles",
+    "north": "rechiseled:block/lapis_block_inverted_tiles",
     "up": "rechiseled:block/lapis_block_inverted_tiles",
     "west": "rechiseled:block/lapis_block_inverted_tiles",
     "particle": "rechiseled:block/lapis_block_inverted_tiles",
     "down": "rechiseled:block/lapis_block_inverted_tiles",
-    "south": "rechiseled:block/lapis_block_inverted_tiles",
-    "east": "rechiseled:block/lapis_block_inverted_tiles",
-    "north": "rechiseled:block/lapis_block_inverted_tiles"
+    "south": "rechiseled:block/lapis_block_inverted_tiles"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

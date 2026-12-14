@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/dark_prismarine_fabric",
+    "north": "rechiseled:block/dark_prismarine_fabric",
     "up": "rechiseled:block/dark_prismarine_fabric",
     "west": "rechiseled:block/dark_prismarine_fabric",
     "particle": "rechiseled:block/dark_prismarine_fabric",
     "down": "rechiseled:block/dark_prismarine_fabric",
-    "south": "rechiseled:block/dark_prismarine_fabric",
-    "east": "rechiseled:block/dark_prismarine_fabric",
-    "north": "rechiseled:block/dark_prismarine_fabric"
+    "south": "rechiseled:block/dark_prismarine_fabric"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

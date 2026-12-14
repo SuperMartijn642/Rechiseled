@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/diamond_block_shiny_bordered",
+    "north": "rechiseled:block/diamond_block_shiny_bordered",
     "up": "rechiseled:block/diamond_block_shiny_bordered",
     "west": "rechiseled:block/diamond_block_shiny_bordered",
     "particle": "rechiseled:block/diamond_block_shiny_bordered",
     "down": "rechiseled:block/diamond_block_shiny_bordered",
-    "south": "rechiseled:block/diamond_block_shiny_bordered",
-    "east": "rechiseled:block/diamond_block_shiny_bordered",
-    "north": "rechiseled:block/diamond_block_shiny_bordered"
+    "south": "rechiseled:block/diamond_block_shiny_bordered"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

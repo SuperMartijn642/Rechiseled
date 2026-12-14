@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/weathered_copper_block_small_bricks",
+    "north": "rechiseled:block/weathered_copper_block_small_bricks",
     "up": "rechiseled:block/weathered_copper_block_small_bricks",
     "west": "rechiseled:block/weathered_copper_block_small_bricks",
     "particle": "rechiseled:block/weathered_copper_block_small_bricks",
     "down": "rechiseled:block/weathered_copper_block_small_bricks",
-    "south": "rechiseled:block/weathered_copper_block_small_bricks",
-    "east": "rechiseled:block/weathered_copper_block_small_bricks",
-    "north": "rechiseled:block/weathered_copper_block_small_bricks"
+    "south": "rechiseled:block/weathered_copper_block_small_bricks"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -414,10 +417,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

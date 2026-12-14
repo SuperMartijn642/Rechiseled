@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/obsidian_bricks",
+    "north": "rechiseled:block/obsidian_bricks",
     "up": "rechiseled:block/obsidian_bricks",
     "west": "rechiseled:block/obsidian_bricks",
     "particle": "rechiseled:block/obsidian_bricks",
     "down": "rechiseled:block/obsidian_bricks",
-    "south": "rechiseled:block/obsidian_bricks",
-    "east": "rechiseled:block/obsidian_bricks",
-    "north": "rechiseled:block/obsidian_bricks"
+    "south": "rechiseled:block/obsidian_bricks"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

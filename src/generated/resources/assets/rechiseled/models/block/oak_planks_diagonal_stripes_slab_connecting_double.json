@@ -1,16 +1,19 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/oak_planks_diagonal_stripes",
     "north": "#side",
     "particle": "#side",
     "side": "rechiseled:block/oak_planks_diagonal_stripes",
     "up": "rechiseled:block/oak_planks_diagonal_stripes",
     "east": "#side",
     "south": "#side",
-    "west": "#side",
-    "down": "rechiseled:block/oak_planks_diagonal_stripes"
+    "west": "#side"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -184,10 +187,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

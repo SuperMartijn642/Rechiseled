@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/redstone_block_small_tiles",
+    "north": "rechiseled:block/redstone_block_small_tiles",
     "up": "rechiseled:block/redstone_block_small_tiles",
     "west": "rechiseled:block/redstone_block_small_tiles",
     "particle": "rechiseled:block/redstone_block_small_tiles",
     "down": "rechiseled:block/redstone_block_small_tiles",
-    "south": "rechiseled:block/redstone_block_small_tiles",
-    "east": "rechiseled:block/redstone_block_small_tiles",
-    "north": "rechiseled:block/redstone_block_small_tiles"
+    "south": "rechiseled:block/redstone_block_small_tiles"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

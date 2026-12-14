@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/oxidized_copper_block_lines",
+    "north": "rechiseled:block/oxidized_copper_block_lines",
     "up": "rechiseled:block/oxidized_copper_block_lines",
     "west": "rechiseled:block/oxidized_copper_block_lines",
     "particle": "rechiseled:block/oxidized_copper_block_lines",
     "down": "rechiseled:block/oxidized_copper_block_lines",
-    "south": "rechiseled:block/oxidized_copper_block_lines",
-    "east": "rechiseled:block/oxidized_copper_block_lines",
-    "north": "rechiseled:block/oxidized_copper_block_lines"
+    "south": "rechiseled:block/oxidized_copper_block_lines"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -414,10 +417,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

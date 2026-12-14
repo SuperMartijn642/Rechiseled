@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/lapis_block_mosaic",
+    "north": "rechiseled:block/lapis_block_mosaic",
     "up": "rechiseled:block/lapis_block_mosaic",
     "west": "rechiseled:block/lapis_block_mosaic",
     "particle": "rechiseled:block/lapis_block_mosaic",
     "down": "rechiseled:block/lapis_block_mosaic",
-    "south": "rechiseled:block/lapis_block_mosaic",
-    "east": "rechiseled:block/lapis_block_mosaic",
-    "north": "rechiseled:block/lapis_block_mosaic"
+    "south": "rechiseled:block/lapis_block_mosaic"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

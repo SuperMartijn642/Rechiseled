@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/nether_bricks_beams",
+    "north": "rechiseled:block/nether_bricks_beams",
     "up": "rechiseled:block/nether_bricks_beams",
     "west": "rechiseled:block/nether_bricks_beams",
     "particle": "rechiseled:block/nether_bricks_beams",
     "down": "rechiseled:block/nether_bricks_beams",
-    "south": "rechiseled:block/nether_bricks_beams",
-    "east": "rechiseled:block/nether_bricks_beams",
-    "north": "rechiseled:block/nether_bricks_beams"
+    "south": "rechiseled:block/nether_bricks_beams"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

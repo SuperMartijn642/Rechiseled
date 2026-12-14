@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/sandstone_brick_paving",
+    "north": "rechiseled:block/sandstone_brick_paving",
     "up": "rechiseled:block/sandstone_brick_paving",
     "west": "rechiseled:block/sandstone_brick_paving",
     "particle": "rechiseled:block/sandstone_brick_paving",
     "down": "rechiseled:block/sandstone_brick_paving",
-    "south": "rechiseled:block/sandstone_brick_paving",
-    "east": "rechiseled:block/sandstone_brick_paving",
-    "north": "rechiseled:block/sandstone_brick_paving"
+    "south": "rechiseled:block/sandstone_brick_paving"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

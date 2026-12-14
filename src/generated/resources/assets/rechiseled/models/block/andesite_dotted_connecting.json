@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/andesite_dotted",
+    "north": "rechiseled:block/andesite_dotted",
     "up": "rechiseled:block/andesite_dotted",
     "west": "rechiseled:block/andesite_dotted",
     "particle": "rechiseled:block/andesite_dotted",
     "down": "rechiseled:block/andesite_dotted",
-    "south": "rechiseled:block/andesite_dotted",
-    "east": "rechiseled:block/andesite_dotted",
-    "north": "rechiseled:block/andesite_dotted"
+    "south": "rechiseled:block/andesite_dotted"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

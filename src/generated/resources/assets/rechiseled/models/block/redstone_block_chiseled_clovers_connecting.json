@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/redstone_block_chiseled_clovers",
+    "north": "rechiseled:block/redstone_block_chiseled_clovers",
     "up": "rechiseled:block/redstone_block_chiseled_clovers",
     "west": "rechiseled:block/redstone_block_chiseled_clovers",
     "particle": "rechiseled:block/redstone_block_chiseled_clovers",
     "down": "rechiseled:block/redstone_block_chiseled_clovers",
-    "south": "rechiseled:block/redstone_block_chiseled_clovers",
-    "east": "rechiseled:block/redstone_block_chiseled_clovers",
-    "north": "rechiseled:block/redstone_block_chiseled_clovers"
+    "south": "rechiseled:block/redstone_block_chiseled_clovers"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

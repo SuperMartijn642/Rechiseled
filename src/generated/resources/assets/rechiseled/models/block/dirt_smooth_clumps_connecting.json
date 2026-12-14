@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/dirt_smooth_clumps",
+    "north": "rechiseled:block/dirt_smooth_clumps",
     "up": "rechiseled:block/dirt_smooth_clumps",
     "west": "rechiseled:block/dirt_smooth_clumps",
     "particle": "rechiseled:block/dirt_smooth_clumps",
     "down": "rechiseled:block/dirt_smooth_clumps",
-    "south": "rechiseled:block/dirt_smooth_clumps",
-    "east": "rechiseled:block/dirt_smooth_clumps",
-    "north": "rechiseled:block/dirt_smooth_clumps"
+    "south": "rechiseled:block/dirt_smooth_clumps"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

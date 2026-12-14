@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/cobbled_deepslate_bricks",
+    "north": "rechiseled:block/cobbled_deepslate_bricks",
     "up": "rechiseled:block/cobbled_deepslate_bricks",
     "west": "rechiseled:block/cobbled_deepslate_bricks",
     "particle": "rechiseled:block/cobbled_deepslate_bricks",
     "down": "rechiseled:block/cobbled_deepslate_bricks",
-    "south": "rechiseled:block/cobbled_deepslate_bricks",
-    "east": "rechiseled:block/cobbled_deepslate_bricks",
-    "north": "rechiseled:block/cobbled_deepslate_bricks"
+    "south": "rechiseled:block/cobbled_deepslate_bricks"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

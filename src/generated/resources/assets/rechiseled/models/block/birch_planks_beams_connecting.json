@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/birch_planks_beams",
+    "north": "rechiseled:block/birch_planks_beams",
     "up": "rechiseled:block/birch_planks_beams",
     "west": "rechiseled:block/birch_planks_beams",
     "particle": "rechiseled:block/birch_planks_beams",
     "down": "rechiseled:block/birch_planks_beams",
-    "south": "rechiseled:block/birch_planks_beams",
-    "east": "rechiseled:block/birch_planks_beams",
-    "north": "rechiseled:block/birch_planks_beams"
+    "south": "rechiseled:block/birch_planks_beams"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

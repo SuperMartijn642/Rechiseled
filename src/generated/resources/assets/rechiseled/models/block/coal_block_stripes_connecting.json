@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/coal_block_stripes",
+    "north": "rechiseled:block/coal_block_stripes",
     "up": "rechiseled:block/coal_block_stripes",
     "west": "rechiseled:block/coal_block_stripes",
     "particle": "rechiseled:block/coal_block_stripes",
     "down": "rechiseled:block/coal_block_stripes",
-    "south": "rechiseled:block/coal_block_stripes",
-    "east": "rechiseled:block/coal_block_stripes",
-    "north": "rechiseled:block/coal_block_stripes"
+    "south": "rechiseled:block/coal_block_stripes"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

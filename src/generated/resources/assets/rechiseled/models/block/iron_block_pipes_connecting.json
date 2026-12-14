@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/iron_block_pipes",
+    "north": "rechiseled:block/iron_block_pipes",
     "up": "rechiseled:block/iron_block_pipes",
     "west": "rechiseled:block/iron_block_pipes",
     "particle": "rechiseled:block/iron_block_pipes",
     "down": "rechiseled:block/iron_block_pipes",
-    "south": "rechiseled:block/iron_block_pipes",
-    "east": "rechiseled:block/iron_block_pipes",
-    "north": "rechiseled:block/iron_block_pipes"
+    "south": "rechiseled:block/iron_block_pipes"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

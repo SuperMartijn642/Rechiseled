@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/amethyst_block_edged",
+    "north": "rechiseled:block/amethyst_block_edged",
     "up": "rechiseled:block/amethyst_block_edged",
     "west": "rechiseled:block/amethyst_block_edged",
     "particle": "rechiseled:block/amethyst_block_edged",
     "down": "rechiseled:block/amethyst_block_edged",
-    "south": "rechiseled:block/amethyst_block_edged",
-    "east": "rechiseled:block/amethyst_block_edged",
-    "north": "rechiseled:block/amethyst_block_edged"
+    "south": "rechiseled:block/amethyst_block_edged"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

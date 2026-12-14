@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/netherite_block_indented",
+    "north": "rechiseled:block/netherite_block_indented",
     "up": "rechiseled:block/netherite_block_indented",
     "west": "rechiseled:block/netherite_block_indented",
     "particle": "rechiseled:block/netherite_block_indented",
     "down": "rechiseled:block/netherite_block_indented",
-    "south": "rechiseled:block/netherite_block_indented",
-    "east": "rechiseled:block/netherite_block_indented",
-    "north": "rechiseled:block/netherite_block_indented"
+    "south": "rechiseled:block/netherite_block_indented"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

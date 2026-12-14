@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/glowstone_brick_pattern",
+    "north": "rechiseled:block/glowstone_brick_pattern",
     "up": "rechiseled:block/glowstone_brick_pattern",
     "west": "rechiseled:block/glowstone_brick_pattern",
     "particle": "rechiseled:block/glowstone_brick_pattern",
     "down": "rechiseled:block/glowstone_brick_pattern",
-    "south": "rechiseled:block/glowstone_brick_pattern",
-    "east": "rechiseled:block/glowstone_brick_pattern",
-    "north": "rechiseled:block/glowstone_brick_pattern"
+    "south": "rechiseled:block/glowstone_brick_pattern"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

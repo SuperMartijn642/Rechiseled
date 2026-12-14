@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/basalt_pattern",
+    "north": "rechiseled:block/basalt_pattern",
     "up": "rechiseled:block/basalt_pattern",
     "west": "rechiseled:block/basalt_pattern",
     "particle": "rechiseled:block/basalt_pattern",
     "down": "rechiseled:block/basalt_pattern",
-    "south": "rechiseled:block/basalt_pattern",
-    "east": "rechiseled:block/basalt_pattern",
-    "north": "rechiseled:block/basalt_pattern"
+    "south": "rechiseled:block/basalt_pattern"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

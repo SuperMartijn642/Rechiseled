@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/warped_planks_beams",
+    "north": "rechiseled:block/warped_planks_beams",
     "up": "rechiseled:block/warped_planks_beams",
     "west": "rechiseled:block/warped_planks_beams",
     "particle": "rechiseled:block/warped_planks_beams",
     "down": "rechiseled:block/warped_planks_beams",
-    "south": "rechiseled:block/warped_planks_beams",
-    "east": "rechiseled:block/warped_planks_beams",
-    "north": "rechiseled:block/warped_planks_beams"
+    "south": "rechiseled:block/warped_planks_beams"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

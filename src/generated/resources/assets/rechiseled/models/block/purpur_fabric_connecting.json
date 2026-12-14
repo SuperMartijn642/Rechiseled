@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/purpur_fabric",
+    "north": "rechiseled:block/purpur_fabric",
     "up": "rechiseled:block/purpur_fabric",
     "west": "rechiseled:block/purpur_fabric",
     "particle": "rechiseled:block/purpur_fabric",
     "down": "rechiseled:block/purpur_fabric",
-    "south": "rechiseled:block/purpur_fabric",
-    "east": "rechiseled:block/purpur_fabric",
-    "north": "rechiseled:block/purpur_fabric"
+    "south": "rechiseled:block/purpur_fabric"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

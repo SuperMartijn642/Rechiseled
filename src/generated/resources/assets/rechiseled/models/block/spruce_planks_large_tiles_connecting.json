@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/spruce_planks_large_tiles",
+    "north": "rechiseled:block/spruce_planks_large_tiles",
     "up": "rechiseled:block/spruce_planks_large_tiles",
     "west": "rechiseled:block/spruce_planks_large_tiles",
     "particle": "rechiseled:block/spruce_planks_large_tiles",
     "down": "rechiseled:block/spruce_planks_large_tiles",
-    "south": "rechiseled:block/spruce_planks_large_tiles",
-    "east": "rechiseled:block/spruce_planks_large_tiles",
-    "north": "rechiseled:block/spruce_planks_large_tiles"
+    "south": "rechiseled:block/spruce_planks_large_tiles"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

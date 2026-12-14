@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/spruce_planks_wavy",
+    "north": "rechiseled:block/spruce_planks_wavy",
     "up": "rechiseled:block/spruce_planks_wavy",
     "west": "rechiseled:block/spruce_planks_wavy",
     "particle": "rechiseled:block/spruce_planks_wavy",
     "down": "rechiseled:block/spruce_planks_wavy",
-    "south": "rechiseled:block/spruce_planks_wavy",
-    "east": "rechiseled:block/spruce_planks_wavy",
-    "north": "rechiseled:block/spruce_planks_wavy"
+    "south": "rechiseled:block/spruce_planks_wavy"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

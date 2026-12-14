@@ -1,16 +1,19 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "down": "rechiseled:block/weathered_copper_block_bars",
     "north": "#side",
     "particle": "#side",
     "side": "rechiseled:block/weathered_copper_block_bars",
     "up": "rechiseled:block/weathered_copper_block_bars",
     "east": "#side",
     "south": "#side",
-    "west": "#side",
-    "down": "rechiseled:block/weathered_copper_block_bars"
+    "west": "#side"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -415,10 +418,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

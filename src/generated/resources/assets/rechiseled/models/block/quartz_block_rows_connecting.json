@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/quartz_block_rows",
+    "north": "rechiseled:block/quartz_block_rows",
     "up": "rechiseled:block/quartz_block_rows",
     "west": "rechiseled:block/quartz_block_rows",
     "particle": "rechiseled:block/quartz_block_rows",
     "down": "rechiseled:block/quartz_block_rows",
-    "south": "rechiseled:block/quartz_block_rows",
-    "east": "rechiseled:block/quartz_block_rows",
-    "north": "rechiseled:block/quartz_block_rows"
+    "south": "rechiseled:block/quartz_block_rows"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"

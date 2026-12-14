@@ -1,15 +1,18 @@
 {
   "parent": "minecraft:block/cube",
   "textures": {
+    "east": "rechiseled:block/netherrack_tiles",
+    "north": "rechiseled:block/netherrack_tiles",
     "up": "rechiseled:block/netherrack_tiles",
     "west": "rechiseled:block/netherrack_tiles",
     "particle": "rechiseled:block/netherrack_tiles",
     "down": "rechiseled:block/netherrack_tiles",
-    "south": "rechiseled:block/netherrack_tiles",
-    "east": "rechiseled:block/netherrack_tiles",
-    "north": "rechiseled:block/netherrack_tiles"
+    "south": "rechiseled:block/netherrack_tiles"
   },
   "connections": {
+    "south": "#side",
+    "east": "#side",
+    "north": "#side",
     "up": {
       "predicates": [
         {
@@ -183,10 +186,7 @@
         }
       ],
       "type": "fusion:or"
-    },
-    "south": "#side",
-    "east": "#side",
-    "north": "#side"
+    }
   },
   "loader": "fusion:model",
   "type": "fusion:connecting"
