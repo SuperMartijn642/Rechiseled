@@ -96,7 +96,7 @@ public class ChiselItem extends BaseItem {
             return false;
         if(level.isClientSide()){
             Rechiseled.CHANNEL.sendToServer(new PacketChiselBlocks(pos, side, isShift));
-            player.playSound(level.getBlockState(pos).getSoundType().getHitSound());
+            level.getBlockState(pos).getSounds(level).hitSound().ifPresent(sound -> player.playSound(sound));
         }else{
             if(ForgeEventFactory.onLeftClickBlock(player, pos, side, ServerboundPlayerActionPacket.Action.START_DESTROY_BLOCK) == null)
                 return false;

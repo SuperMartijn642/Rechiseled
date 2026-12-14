@@ -10,6 +10,8 @@
 - Fixed machines like clickers not being able to chisel blocks by left-clicking with the chisel
 - Fixed being unable to join worlds when another mod prevents chiseling recipes from loading
 
+## Update to Minecraft 26.4
+
 ## Update to Minecraft 26.3
 
 ### Rechiseled 1.2.6

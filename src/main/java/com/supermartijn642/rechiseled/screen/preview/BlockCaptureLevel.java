@@ -16,7 +16,6 @@ import net.minecraft.world.level.ColorResolver;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.LightLayer;
 import net.minecraft.world.level.biome.Biome;
-import net.minecraft.world.level.biome.BiomeManager;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
@@ -91,11 +90,6 @@ public class BlockCaptureLevel implements LevelReader, BlockAndTintGetter {
     }
 
     @Override
-    public BiomeManager getBiomeManager(){
-        return null;
-    }
-
-    @Override
     public CardinalLighting cardinalLighting(){
         return CardinalLighting.DEFAULT;
     }
@@ -108,8 +102,8 @@ public class BlockCaptureLevel implements LevelReader, BlockAndTintGetter {
     }
 
     @Override
-    public Holder<Biome> getUncachedNoiseBiome(int i, int j, int k){
-        return ClientUtils.getWorld().getUncachedNoiseBiome(0, 0, 0);
+    public Holder<Biome> getUncachedBiome(int i, int j, int k){
+        return ClientUtils.getWorld().getUncachedBiome(0, 0, 0);
     }
 
     @Override
