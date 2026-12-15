@@ -1,14 +1,11 @@
 package com.supermartijn642.rechiseled.blocks;
 
 import com.supermartijn642.core.block.BlockProperties;
-import com.supermartijn642.rechiseled.RechiseledBlocks;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.block.WeatheringCopper;
 import net.minecraft.world.level.block.state.BlockState;
-
-import java.util.Optional;
 
 public class RechiseledWeatheringPillarBlock extends RechiseledPillarBlock implements WeatheringCopper {
 
@@ -26,12 +23,7 @@ public class RechiseledWeatheringPillarBlock extends RechiseledPillarBlock imple
 
     @Override
     protected boolean isRandomlyTicking(BlockState state){
-        return RechiseledBlocks.getNextOxidation(state.getBlock()).isPresent();
-    }
-
-    @Override
-    public Optional<BlockState> getNext(BlockState state){
-        return RechiseledBlocks.getNextOxidation(state.getBlock()).map(block -> block.withPropertiesOf(state));
+        return WeatheringCopper.getNext(state.getBlock()).isPresent();
     }
 
     @Override

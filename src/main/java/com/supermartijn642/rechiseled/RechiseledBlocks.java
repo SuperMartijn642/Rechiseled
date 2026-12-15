@@ -6,6 +6,7 @@ import com.supermartijn642.rechiseled.api.blocks.BlockSpecification;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledBlockBuilder;
 import com.supermartijn642.rechiseled.api.blocks.RechiseledBlockType;
 import com.supermartijn642.rechiseled.registration.RechiseledBlockBuilderImpl;
+import net.fabricmc.fabric.api.registry.OxidizableBlocksRegistry;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.world.level.block.Block;
@@ -16,10 +17,7 @@ import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
-import java.util.Optional;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 
@@ -273,7 +271,6 @@ public class RechiseledBlocks {
     public static final RechiseledBlockType COPPER_BLOCK_SMALL_BRICKS = copper("copper_block_small_bricks", "Small Copper Bricks", b -> {});
     public static final RechiseledBlockType COPPER_BLOCK_SMOOTH = copper("copper_block_smooth", "Smooth Block of Copper", RechiseledBlockBuilder::noConnectingVariant);
     private static final List<RechiseledBlockType[]> COPPER_BLOCKS = createCopperStages();
-    private static Map<Block,Block> copperOxidations, copperOxidationReversals, copperWaxings, copperWaxingReversals;
     // Crimson planks
     private static final Consumer<BlockProperties> CRIMSON_PLANKS_BLOCK_PROPERTIES = p -> p.mapColor(MapColor.CRIMSON_STEM).instrument(NoteBlockInstrument.BASS).destroyTime(2.0F).explosionResistance(3.0F).sound(SoundType.NETHER_WOOD);
     private static final Consumer<RechiseledBlockBuilder> CRIMSON_PLANKS_CONFIGURER = b -> b.properties(CRIMSON_PLANKS_BLOCK_PROPERTIES).miningTagsFrom(() -> Blocks.CRIMSON_PLANKS).recipe(BaseChiselingRecipes.CRIMSON_PLANKS).itemAndBlockTag(Rechiseled.identifier("crimson_planks")).withStairs(s -> s.itemAndBlockTag(Rechiseled.identifier("crimson_planks_stairs"))).withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier("crimson_planks_slabs")));
@@ -860,10 +857,9 @@ public class RechiseledBlocks {
             .withSlabs(s -> s.itemAndBlockTag(Rechiseled.identifier(stage.prefix() + "copper_block_slabs")))
             .configure(configurer);
         // Waxed blocks don't weather and look the same as their unwaxed stage
-        if(stage.waxed()){
-            builder.setWaxed(true);
+        if(stage.waxed())
             builder.setTexture(stage.texturePrefix() + identifier);
-        }else
+        else
             builder.setWeatherState(stage.weatherState());
         builder.setConnectionGroup(connectionGroup);
         connectionGroup.add(builder);
@@ -888,82 +884,30 @@ public class RechiseledBlocks {
         return blocks;
     }
 
-    private static void forEachCopperOxidationPair(BiConsumer<Block,Block> consumer){
+    public static void registerCopperPairs(){
         for(RechiseledBlockType[] types : COPPER_BLOCKS){
             // Unaffected, exposed, weathered, and oxidized
             for(int stage = 0; stage < 3; stage++)
-                forEachVariantPair(types[stage], types[stage + 1], consumer);
-        }
-    }
-
-    private static void forEachCopperWaxingPair(BiConsumer<Block,Block> consumer){
-        for(RechiseledBlockType[] types : COPPER_BLOCKS){
+                registerVariantPairs(types[stage], types[stage + 1], OxidizableBlocksRegistry::registerOxidizableBlockPair);
             // Unwaxed stages are followed by their waxed counterparts
             for(int stage = 0; stage < 4; stage++)
-                forEachVariantPair(types[stage], types[stage + 4], consumer);
+                registerVariantPairs(types[stage], types[stage + 4], OxidizableBlocksRegistry::registerWaxableBlockPair);
         }
     }
 
-    private static void forEachVariantPair(RechiseledBlockType first, RechiseledBlockType second, BiConsumer<Block,Block> consumer){
+    private static void registerVariantPairs(RechiseledBlockType first, RechiseledBlockType second, BiConsumer<Block,Block> registerer){
         if(first.hasRegularVariant())
-            consumer.accept(first.getRegularBlock(), second.getRegularBlock());
+            registerer.accept(first.getRegularBlock(), second.getRegularBlock());
         if(first.hasConnectingVariant())
-            consumer.accept(first.getConnectingBlock(), second.getConnectingBlock());
+            registerer.accept(first.getConnectingBlock(), second.getConnectingBlock());
         if(first.hasRegularStairs())
-            consumer.accept(first.getRegularStairs(), second.getRegularStairs());
+            registerer.accept(first.getRegularStairs(), second.getRegularStairs());
         if(first.hasConnectingStairs())
-            consumer.accept(first.getConnectingStairs(), second.getConnectingStairs());
+            registerer.accept(first.getConnectingStairs(), second.getConnectingStairs());
         if(first.hasRegularSlab())
-            consumer.accept(first.getRegularSlab(), second.getRegularSlab());
+            registerer.accept(first.getRegularSlab(), second.getRegularSlab());
         if(first.hasConnectingSlab())
-            consumer.accept(first.getConnectingSlab(), second.getConnectingSlab());
-    }
-
-    private static synchronized void createCopperMaps(){
-        if(copperOxidations != null)
-            return;
-        Map<Block,Block> oxidations = new HashMap<>(), oxidationReversals = new HashMap<>(), waxings = new HashMap<>(), waxingReversals = new HashMap<>();
-        forEachCopperOxidationPair((block, next) -> {
-            oxidations.put(block, next);
-            oxidationReversals.put(next, block);
-        });
-        forEachCopperWaxingPair((block, waxed) -> {
-            waxings.put(block, waxed);
-            waxingReversals.put(waxed, block);
-        });
-        copperOxidationReversals = oxidationReversals;
-        copperWaxings = waxings;
-        copperWaxingReversals = waxingReversals;
-        copperOxidations = oxidations;
-    }
-
-    public static Optional<Block> getNextOxidation(Block block){
-        createCopperMaps();
-        return Optional.ofNullable(copperOxidations.get(block));
-    }
-
-    public static Optional<Block> getPreviousOxidation(Block block){
-        createCopperMaps();
-        return Optional.ofNullable(copperOxidationReversals.get(block));
-    }
-
-    public static Block getFirstOxidation(Block block){
-        Optional<Block> previous = getPreviousOxidation(block);
-        while(previous.isPresent()){
-            block = previous.get();
-            previous = getPreviousOxidation(block);
-        }
-        return block;
-    }
-
-    public static Optional<Block> getWaxed(Block block){
-        createCopperMaps();
-        return Optional.ofNullable(copperWaxings.get(block));
-    }
-
-    public static Optional<Block> getUnwaxed(Block block){
-        createCopperMaps();
-        return Optional.ofNullable(copperWaxingReversals.get(block));
+            registerer.accept(first.getConnectingSlab(), second.getConnectingSlab());
     }
 
     public static void init(){

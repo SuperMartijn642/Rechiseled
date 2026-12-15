@@ -31,7 +31,6 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     private BlockModelType modelType;
     private final Set<ResourceLocation> stairsSlabsBlockTags = new HashSet<>(), stairsSlabsItemTags = new HashSet<>();
     private WeatheringCopper.WeatherState weatherState;
-    private boolean waxed;
     private String texture;
     private List<RechiseledBlockBuilderImpl> connectionGroup;
 
@@ -46,15 +45,6 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
     public void setWeatherState(WeatheringCopper.WeatherState weatherState){
         this.checkMutable();
         this.weatherState = weatherState;
-    }
-
-    public boolean isWaxed(){
-        return this.waxed;
-    }
-
-    public void setWaxed(boolean waxed){
-        this.checkMutable();
-        this.waxed = waxed;
     }
 
     public String getTexture(){
@@ -105,16 +95,10 @@ public class RechiseledBlockBuilderImpl extends RechiseledCommonBlockBuilderImpl
 
     @Override
     protected Block createBlock(BlockSpecification specification, Block parent, boolean connecting, BlockProperties properties, ResourceLocation identifier){
-        if(this.weatherState != null){
-            if(specification == BlockSpecification.BASIC)
-                return new RechiseledWeatheringBlock(this.weatherState, connecting, properties);
-            if(specification == BlockSpecification.PILLAR)
-                return new RechiseledWeatheringPillarBlock(this.weatherState, connecting, properties);
-        }
         if(specification == BlockSpecification.BASIC)
-            return new RechiseledBlock(connecting, properties);
+            return this.weatherState == null ? new RechiseledBlock(connecting, properties) : new RechiseledWeatheringBlock(this.weatherState, connecting, properties);
         if(specification == BlockSpecification.PILLAR)
-            return new RechiseledPillarBlock(connecting, properties);
+            return this.weatherState == null ? new RechiseledPillarBlock(connecting, properties) : new RechiseledWeatheringPillarBlock(this.weatherState, connecting, properties);
         if(specification == BlockSpecification.GLASS)
             return new RechiseledGlassBlock(connecting, properties);
         if(specification == BlockSpecification.GLASS_PILLAR)
