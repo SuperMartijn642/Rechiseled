@@ -1,3 +1,6 @@
+### Rechiseled 1.3.0.1
+- Fixed crash on dedicated server
+
 ### Rechiseled 1.3.0
 - Added a keybind to open the chisel and a belt slot for it with Curios and Trinkets
 - Chiseled blocks now keep functions of their source block like beacon bases and portal frames
