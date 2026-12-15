@@ -20,7 +20,7 @@ public class PortalShapeMixin {
     private static final TagKey<Block> NETHER_PORTAL_FRAME = TagKey.create(Registries.BLOCK, new ResourceLocation("minecraft", "nether_portal_frame"));
 
     @ModifyReturnValue(
-        method = "lambda$static$0",
+        method = "method_30487",
         at = @At("RETURN")
     )
     private static boolean frame(boolean valid, BlockState state, BlockGetter level, BlockPos pos){
