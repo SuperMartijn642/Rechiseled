@@ -1,3 +1,6 @@
+### Rechiseled 1.3.0.1
+- Fixed crash on dedicated server
+
 ### Rechiseled 1.3.0
 - Chiseled blocks now weigh the same as their source block in Valkyrien Skies
 - Added a keybind to open the chisel and a belt slot for it with Curios and Trinkets
