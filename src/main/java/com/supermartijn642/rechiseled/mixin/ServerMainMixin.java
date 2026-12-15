@@ -17,7 +17,7 @@ public class ServerMainMixin {
         method = "main",
         at = @At(
             value = "INVOKE",
-            target = "Lnet/minecraft/world/level/storage/LevelStorageSource;createDefault(Ljava/nio/file/Path;)Lnet/minecraft/world/level/storage/LevelStorageSource;"
+            target = "Lnet/minecraft/world/storage/SaveFormat;createDefault(Ljava/nio/file/Path;)Lnet/minecraft/world/storage/SaveFormat;"
         )
     )
     private static void finalizePlugins(CallbackInfo ci){
