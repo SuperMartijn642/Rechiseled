@@ -19,7 +19,7 @@ public class PortalShapeMixin {
     private static final TagKey<Block> NETHER_PORTAL_FRAME = TagKey.create(Registries.BLOCK, ResourceLocation.withDefaultNamespace("nether_portal_frame"));
 
     @Inject(
-        method = "lambda$static$0",
+        method = "method_30487",
         at = @At("HEAD"),
         cancellable = true
     )
